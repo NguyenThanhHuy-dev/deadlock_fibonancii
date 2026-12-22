@@ -1,40 +1,144 @@
 ---
 import '../styles/global.css';
-import { ui, type Lang } from '../i18n';
+import Icon from '../components/Icon.astro';
+import SiteSearch from '../components/SiteSearch.astro';
+import { base, navFor } from '../components/nav';
+import meta from '../data/meta.json';
+import { langs, ui, type Lang } from '../i18n';
 
 interface Props { lang: Lang; title: string; path: string }
 const { lang, title, path } = Astro.props;
 const t = ui[lang];
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const other: Lang = lang === 'en' ? 'vi' : 'en';
+const nav = navFor(lang);
+const section = path.split('/')[0];
+const group = nav.find((g) => g.pages.some((p) => p.key === section));
+const sectionPage = group?.pages.find((p) => p.key === section);
+const detail = path.split('/').filter(Boolean).length > 1;
+const current = (key: string) => (key === section ? (detail ? 'true' : 'page') : undefined);
+const home = `${base}/${lang}/`;
 ---
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#14120f" />
     <link rel="icon" href="data:," />
     <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
-    <header>
-      <a class="brand" href={`${base}/${lang}/`}>{t.siteName}</a>
-      <nav aria-label={t.nav}>
-        {(['heroes', 'items', 'tiers', 'map', 'patches'] as const).map((key) => (
-          <a href={`${base}/${lang}/${key}/`} aria-current={path.startsWith(`${key}/`) ? 'page' : undefined}>{t[key]}</a>
+    <header class="site-header">
+      <div class="bar">
+        <a class="brand" href={home}><Icon name="logo" /><span>{t.siteName}</span></a>
+        <nav class="top-nav" aria-label={t.nav}>
+          {nav.map((g) => g.pages.length === 1 ? (
+            <a class="top-link" href={g.pages[0].href} aria-current={current(g.pages[0].key)}>{g.label}</a>
+          ) : (
+            <details class="menu-group" name="nav-group">
+              <summary class="top-link" data-current={g === group ? '' : undefined}>{g.label}<Icon name="arrow" class="chevron" /></summary>
+              <ul>
+                {g.pages.map((p) => (
+                  <li><a href={p.href} aria-current={current(p.key)}><Icon name={p.icon} />{p.label}</a></li>
+                ))}
+              </ul>
+            </details>
+          ))}
+        </nav>
+        <button type="button" class="btn search-button" data-search aria-label={t.search} aria-keyshortcuts="/">
+          <Icon name="search" /><span>{t.search}</span><kbd aria-hidden="true">/</kbd>
+        </button>
+        <div class="lang" role="group" aria-label={t.language}>
+          {(['vi', 'en'] as const).map((l) => (
+            <a href={`${base}/${l}/${path}`} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={ui[l].languageName}>{l.toUpperCase()}</a>
+          ))}
+        </div>
+        <button type="button" class="btn menu-button" data-menu aria-label={t.menu} aria-haspopup="dialog"><Icon name="menu" /></button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      {path && (
+        <nav class="crumbs" aria-label={t.breadcrumb}>
+          <ol>
+            <li><a href={home}>{t.home}</a></li>
+            {group && group.label !== sectionPage!.label && <li>{group.label}</li>}
+            {detail && sectionPage && <li><a href={sectionPage.href}>{sectionPage.label}</a></li>}
+            <li aria-current="page">{!detail && sectionPage ? sectionPage.label : title}</li>
+          </ol>
+        </nav>
+      )}
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <nav aria-label={t.footerNav}>
+        {nav.map((g) => (
+          <div>
+            <p class="t-ui"><strong>{g.label}</strong></p>
+            <ul>{g.pages.map((p) => <li><a href={p.href} aria-current={current(p.key)}>{p.label}</a></li>)}</ul>
+          </div>
         ))}
       </nav>
-      <a class="lang" id="lang" href={`${base}/${other}/${path}`} hreflang={other} lang={other} data-lang={other}>{t.switchTo}</a>
-    </header>
-    <main id="main"><slot /></main>
-    <footer>
+      <p>{t.gameVersion} {meta.game.version} · <time datetime={meta.game.date}>{meta.game.date}</time>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.</p>
       <p>{t.license} <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
       <p>{t.disclaimer}</p>
     </footer>
+
+    <a class="btn to-top" href="#top" aria-label={t.backToTop} title={t.backToTop} hidden><Icon name="arrow" /></a>
+
+    <nav class="bottom-nav" aria-label={t.quickNav}>
+      <a href={home} aria-current={path === '' ? 'page' : undefined}><Icon name="home" />{t.home}</a>
+      <a href={`${home}heroes/`} aria-current={current('heroes')}><Icon name="heroes" />{t.heroes}</a>
+      <a href={`${home}items/`} aria-current={current('items')}><Icon name="items" />{t.items}</a>
+      <button type="button" data-menu aria-haspopup="dialog" data-current={section && !['heroes', 'items'].includes(section) ? '' : undefined}><Icon name="menu" />{t.more}</button>
+    </nav>
+
+    <dialog id="menu" class="sheet" aria-label={t.menu}>
+      <div class="sheet-head">
+        <p class="t-h3">{t.menu}</p>
+        <form method="dialog"><button class="btn">{t.close}</button></form>
+      </div>
+      <nav aria-label={t.nav}>
+        <ul><li><a href={home} aria-current={path === '' ? 'page' : undefined}><Icon name="home" />{t.home}</a></li></ul>
+        {nav.map((g) => (
+          <Fragment>
+            <p class="t-meta">{g.label}</p>
+            <ul>{g.pages.map((p) => <li><a href={p.href} aria-current={current(p.key)}><Icon name={p.icon} />{p.label}</a></li>)}</ul>
+          </Fragment>
+        ))}
+      </nav>
+    </dialog>
+    <SiteSearch lang={lang} />
+
     <script>
-      const link = document.getElementById('lang')!;
-      link.addEventListener('click', () => localStorage.setItem('lang', link.dataset.lang!));
+      for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-lang]'))
+        link.addEventListener('click', () => {
+          localStorage.setItem('lang', link.dataset.lang!);
+          link.href = link.href.split(/[?#]/)[0] + location.search + location.hash;
+        });
+
+      const menu = document.getElementById('menu') as HTMLDialogElement;
+      for (const button of document.querySelectorAll('[data-menu]')) button.addEventListener('click', () => menu.showModal());
+      menu.addEventListener('click', (e) => { if (e.target === menu || (e.target as Element).closest('a')) menu.close(); });
+
+      const groups = [...document.querySelectorAll<HTMLDetailsElement>('.menu-group')];
+      for (const group of groups) {
+        group.addEventListener('focusout', (e) => { if (e.relatedTarget && !group.contains(e.relatedTarget as Node)) group.open = false; });
+        group.addEventListener('keydown', (e) => {
+          if (e.key !== 'Escape' || !group.open) return;
+          group.open = false;
+          group.querySelector('summary')!.focus();
+        });
+      }
+      document.addEventListener('click', (e) => {
+        for (const group of groups) if (!group.contains(e.target as Node)) group.open = false;
+      });
+
+      const toTop = document.querySelector<HTMLElement>('.to-top')!;
+      const toggle = () => { toTop.hidden = scrollY < innerHeight; };
+      addEventListener('scroll', toggle, { passive: true });
+      toggle();
     </script>
   </body>
 </html>

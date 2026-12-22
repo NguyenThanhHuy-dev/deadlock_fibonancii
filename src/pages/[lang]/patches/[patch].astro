@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PatchView from '../../../components/PatchView.astro';
+import { patchPath } from '../../../components/PatchPath';
+import patches from '../../../data/patches.json';
+import { langs, type Lang } from '../../../i18n';
+
+export const getStaticPaths = () =>
+  langs.flatMap((lang) => patches.map((p, index) => ({ params: { lang, patch: patchPath(p).split('/')[1] }, props: { index } })));
+
+const lang = Astro.params.lang as Lang;
+const { index } = Astro.props;
+---
+<Base lang={lang} title={patches[index].title} path={patchPath(patches[index])}>
+  <PatchView lang={lang} index={index} />
+</Base>

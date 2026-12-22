@@ -12,6 +12,10 @@ const lang = Astro.params.lang as Lang;
 const t = mapUi[lang];
 const points: Record<string, number[][]> = map.points;
 const clock = (m: number) => `${m}:00`;
+const groups = ['area', 'structure', 'shop', 'camp', 'event'] as const;
+const all = entries.flatMap((e) => points[e.key]);
+// Distance to the closest other marker: a pin's hit area grows with zoom up to 44px without covering its neighbour.
+const near = ([x, y]: number[]) => Math.min(...all.filter(([a, b]) => a !== x || b !== y).map(([a, b]) => Math.hypot(a - x, b - y)));
 const checked = '2026-12-22';
 const wiki = [
   ['Cursed Apple (map)', 'Cursed_Apple'], ['Walker', 'Walker'], ['Mid-Boss', 'Midboss'], ['Soul Urn', 'Soul_Urn'],
@@ -23,37 +27,57 @@ const wiki = [
   {meta.patch.date > checked && <p role="note"><strong>{ui[lang].outdated}</strong></p>}
   <DataSource lang={lang} />
   <p>{t.intro}</p>
+
   <div class="times" role="group" aria-label={t.timeFilter}>
     <span>{t.timeFilter}</span>
-    {times.map((m) => <button type="button" data-time={m} aria-pressed={String(m === times.at(-1))}>{clock(m)}</button>)}
+    {times.map((m) => <button type="button" class="btn" data-time={m} aria-pressed={String(m === times.at(-1))}>{clock(m)}</button>)}
   </div>
-  <p role="status">{t.timeNote} <span id="now">{clock(times.at(-1)!)}</span></p>
+  <p role="status" class="t-meta">{t.timeNote} <span id="now">{clock(times.at(-1)!)}</span></p>
 
-  <div class="viewer">
-    <div class="scroll">
-      <div class="map">
-        <img src={map.image} alt={t.imageAlt} width="1024" height="1024" />
-        {entries.map((e, i) => points[e.key].map(([x, y], n) => (
-          <button type="button" class={`pin ${e.group}`} style={`left:${x * 100}%;top:${y * 100}%`} data-key={e.key} data-from={e.from}
-            aria-label={`${i + 1}. ${e.name}`} aria-controls="info" aria-pressed="false" title={e.name}
-            tabindex={n ? -1 : undefined} aria-hidden={n ? 'true' : undefined}>{i + 1}</button>
-        )))}
+  <div class="layout">
+    <div class="main">
+      <div class="viewport" id="viewport">
+        <div class="map">
+          <img src={map.image} alt={t.imageAlt} width="1024" height="1024" />
+          {entries.map((e, i) => points[e.key].map(([x, y], n) => (
+            <button type="button" class={`pin ${e.group}`} style={`left:${x * 100}%;top:${y * 100}%;--near:${near([x, y]).toFixed(4)}`} data-key={e.key} data-from={e.from}
+              aria-label={`${i + 1}. ${e.name}`} aria-controls="info" aria-pressed="false" title={e.name}
+              tabindex={n ? -1 : undefined} aria-hidden={n ? 'true' : undefined}><span>{i + 1}</span></button>
+          )))}
+        </div>
+      </div>
+      <div class="zoom" role="group" aria-label={t.zoom}>
+        <button type="button" class="btn" id="out" aria-label={t.zoomOut}>−</button>
+        <output id="level" class="t-ui">100%</output>
+        <button type="button" class="btn" id="in" aria-label={t.zoomIn}>+</button>
+        <a class="btn" href="#list">{t.toList}</a>
       </div>
     </div>
-    <div id="info" class="info" aria-live="polite" hidden>
-      <div></div>
-      <button type="button" id="close">{t.close}</button>
-    </div>
+
+    <aside class="side">
+      <p id="hint" class="hint">{t.pickHint}</p>
+      <div id="info" class="info" aria-live="polite" hidden>
+        <div></div>
+        <button type="button" class="btn" id="close">{t.close}</button>
+      </div>
+      <div class="legend">
+        <h2 class="t-h3">{t.legend}</h2>
+        <ul>{groups.map((g) => <li><i class={g} aria-hidden="true"></i>{t[g]}</li>)}</ul>
+      </div>
+    </aside>
   </div>
 
-  <h2>{t.list}</h2>
+  <h2 id="list">{t.list}</h2>
   <ol class="list">
-    {entries.map((e) => (
+    {entries.map((e, i) => (
       <li id={e.key} class={e.group} data-from={e.from}>
-        <h3 lang="en">{e.name}</h3>
-        <p>{e[lang]}</p>
-        {e.time && <p><strong>{e.time[lang]}</strong></p>}
-        <p class="later" hidden>{t.notYet} {clock(e.from)}</p>
+        <div class="entry">
+          <h3><span class="num">{i + 1}</span> <span lang="en">{e.name}</span></h3>
+          <p>{e[lang]}</p>
+          {e.time && <p><strong>{e.time[lang]}</strong></p>}
+          <p class="later" hidden>{t.notYet} {clock(e.from)}</p>
+        </div>
+        <button type="button" class="btn locate" data-key={e.key}>{t.showOnMap}</button>
       </li>
     ))}
   </ol>
@@ -70,32 +94,84 @@ const wiki = [
 <script>
   const pins = [...document.querySelectorAll<HTMLButtonElement>('.pin')];
   const info = document.getElementById('info')!;
+  const viewport = document.getElementById('viewport')!;
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-time]')];
   let opener: HTMLButtonElement | undefined;
+  let selected: string | undefined;
+
+  // Selection and time live in the URL, so reload, back and the language switch keep them.
+  function save() {
+    const url = new URL(location.href);
+    const time = buttons.find((b) => b.getAttribute('aria-pressed') === 'true')!;
+    if (time === buttons.at(-1)) url.searchParams.delete('t'); else url.searchParams.set('t', time.dataset.time!);
+    if (selected) url.searchParams.set('p', selected); else url.searchParams.delete('p');
+    history.replaceState(null, '', url);
+  }
 
   function show(key?: string) {
+    selected = key;
     info.hidden = !key;
+    document.getElementById('hint')!.hidden = !!key;
     for (const pin of pins) pin.setAttribute('aria-pressed', String(pin.dataset.key === key));
+    save();
     if (!key) return;
-    const copy = document.getElementById(key)!.cloneNode(true) as HTMLElement;
-    const number = pins.find((p) => p.dataset.key === key)!.textContent;
-    copy.querySelector('h3')!.prepend(`${number}. `);
+    const copy = document.querySelector(`#${key} .entry`)!.cloneNode(true) as HTMLElement;
     info.firstElementChild!.replaceChildren(...copy.children);
   }
-  for (const pin of pins) pin.addEventListener('click', () => { opener = pin; show(pin.dataset.key); });
+  for (const pin of pins) pin.addEventListener('click', () => {
+    opener = pin;
+    show(pin.dataset.key);
+    info.scrollIntoView({ block: 'nearest' });
+  });
   const close = () => { show(); opener?.focus(); };
   document.getElementById('close')!.addEventListener('click', close);
-  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !info.hidden) close(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !info.hidden && !document.querySelector('dialog[open]')) close(); });
 
-  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-time]')];
-  for (const button of buttons) button.addEventListener('click', () => {
+  function setTime(button: HTMLButtonElement) {
     const now = Number(button.dataset.time);
     for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
     for (const pin of pins) pin.hidden = Number(pin.dataset.from) > now;
-    for (const li of document.querySelectorAll<HTMLElement>('.list li'))
-      li.querySelector<HTMLElement>('.later')!.hidden = Number(li.dataset.from) <= now;
+    for (const li of document.querySelectorAll<HTMLElement>('.list li')) {
+      const later = Number(li.dataset.from) > now;
+      li.querySelector<HTMLElement>('.later')!.hidden = !later;
+      li.querySelector<HTMLElement>('.locate')!.hidden = later;
+    }
     document.getElementById('now')!.textContent = `${now}:00`;
-    show();
+    show(pins.some((p) => !p.hidden && p.dataset.key === selected) ? selected : undefined);
+  }
+  for (const button of buttons) button.addEventListener('click', () => setTime(button));
+
+  const levels = [1, 1.5, 2, 3, 4];
+  let level = matchMedia('(min-width: 48rem)').matches ? 0 : 2; // phones start at 200% so pins separate
+  function zoom(next: number) {
+    const before = viewport.scrollWidth;
+    const centre = [viewport.scrollLeft, viewport.scrollTop].map((v) => (v + viewport.clientWidth / 2) / before);
+    level = next;
+    viewport.style.setProperty('--zoom', String(levels[level]));
+    viewport.scrollLeft = centre[0] * viewport.scrollWidth - viewport.clientWidth / 2;
+    viewport.scrollTop = centre[1] * viewport.scrollWidth - viewport.clientWidth / 2;
+    document.getElementById('level')!.textContent = `${levels[level] * 100}%`;
+    (document.getElementById('out') as HTMLButtonElement).disabled = level === 0;
+    (document.getElementById('in') as HTMLButtonElement).disabled = level === levels.length - 1;
+  }
+  document.getElementById('out')!.addEventListener('click', () => zoom(level - 1));
+  document.getElementById('in')!.addEventListener('click', () => zoom(level + 1));
+  zoom(level);
+
+  for (const button of document.querySelectorAll<HTMLButtonElement>('.locate')) button.addEventListener('click', () => {
+    const pin = pins.find((p) => p.dataset.key === button.dataset.key)!;
+    opener = pin;
+    show(button.dataset.key);
+    viewport.scrollIntoView({ block: 'start' });
+    pin.focus({ preventScroll: true });
+    viewport.scrollLeft = pin.offsetLeft - viewport.clientWidth / 2;
+    viewport.scrollTop = pin.offsetTop - viewport.clientHeight / 2;
   });
+
+  const query = new URLSearchParams(location.search);
+  const wanted = query.get('p') ?? undefined;
+  selected = pins.some((p) => p.dataset.key === wanted) ? wanted : undefined;
+  setTime(buttons.find((b) => b.dataset.time === query.get('t')) ?? buttons.at(-1)!);
 </script>
 
 <style is:global>
@@ -104,23 +180,44 @@ const wiki = [
   .shop { --pin: #6fc36a; }
   .camp { --pin: #f08a7a; }
   .event { --pin: #b58cf0; }
-  .times { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
-  .times button, .info button { min-width: 44px; min-height: 44px; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--muted); border-radius: 6px; cursor: pointer; }
-  .times button[aria-pressed='true'] { background: var(--accent); color: var(--bg); font-weight: 700; }
-  .times button:focus-visible, .info button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .scroll { overflow-x: auto; }
-  /* Below this width the pins pile up, so phones pan instead. */
-  .map { position: relative; min-width: 36rem; background: #8b8578; border-radius: 8px; }
+</style>
+
+<style>
+  .times { position: sticky; top: var(--header-h); z-index: 10; display: flex; align-items: center; gap: var(--space-1); padding-block: var(--space-1); background: var(--bg); }
+  .times span { font-size: var(--fs-ui); line-height: 1.45; }
+  .times .btn { flex: 1; font-variant-numeric: tabular-nums; }
+  @media (max-width: 47.99rem) { .times span { display: none; } }
+  #list, .viewport { scroll-margin-top: 56px; } /* html scroll-padding already covers the header; this clears the time bar */
+  .viewport { aspect-ratio: 1; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-panel); background: #8b8578; }
+  .map { position: relative; width: calc(var(--zoom, 1) * 100%); container-type: inline-size; }
   .map img { display: block; width: 100%; height: auto; }
-  .pin { position: absolute; transform: translate(-50%, -50%); width: 24px; height: 24px; padding: 0; font: 700 12px/1 system-ui, sans-serif; color: #14120f; background: var(--pin); border: 2px solid #14120f; border-radius: 50%; cursor: pointer; }
-  .pin.area { border-radius: 4px; }
-  .pin:hover, .pin:focus-visible, .pin[aria-pressed='true'] { z-index: 1; outline: 3px solid #fff; box-shadow: 0 0 0 6px #14120f; }
-  .info { position: sticky; bottom: .5rem; z-index: 2; max-height: 45vh; overflow-y: auto; padding: .75rem 1rem; background: var(--panel); border: 1px solid var(--accent); border-radius: 8px; }
+  .pin { --size: clamp(24px, calc(var(--near) * 100cqw), 44px); position: absolute; display: grid; place-items: center; width: var(--size); height: var(--size); transform: translate(-50%, -50%); padding: 0; background: none; border: 0; border-radius: 50%; cursor: pointer; }
+  .pin span { display: grid; place-items: center; width: clamp(22px, 100%, 30px); aspect-ratio: 1; font: 700 var(--fs-meta)/1 var(--font); color: var(--accent-ink); background: var(--pin); border: 2px solid var(--accent-ink); border-radius: 50%; }
+  .pin.area span { border-radius: 4px; }
+  .pin:hover, .pin:focus-visible, .pin[aria-pressed='true'] { z-index: 1; }
+  .pin:hover span, .pin:focus-visible span, .pin[aria-pressed='true'] span { outline: 3px solid #fff; box-shadow: 0 0 0 6px var(--accent-ink); }
+  .zoom { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-2); }
+  .zoom output { min-width: 3.5rem; text-align: center; font-variant-numeric: tabular-nums; }
+  .zoom a { margin-left: auto; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .side { display: grid; gap: var(--space-3); align-content: start; margin-top: var(--space-3); }
+  .hint, .info, .legend { margin: 0; padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); }
+  .info { border-color: var(--accent); scroll-margin-top: 56px; }
   .info h3 { margin-top: 0; }
-  .list { padding-left: 2.5rem; }
-  .list li { margin-bottom: 1rem; }
-  .list li::marker { font-weight: 700; color: var(--pin); }
-  .list h3 { margin: 0; font-size: 1.1rem; }
-  .list p { margin: .25rem 0; }
-  .later { color: var(--muted); font-style: italic; }
+  .legend h2 { margin: 0 0 var(--space-2); }
+  .legend ul { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: 0; padding: 0; list-style: none; font-size: var(--fs-ui); line-height: 1.45; }
+  .legend li { display: flex; align-items: center; gap: var(--space-2); }
+  .legend i { width: 16px; height: 16px; background: var(--pin); border-radius: 50%; }
+  .legend i.area { border-radius: 3px; }
+  .num { display: inline-block; min-width: 1.75em; padding: 0 var(--space-1); text-align: center; color: var(--accent-ink); background: var(--pin); border-radius: var(--radius-control); font-variant-numeric: tabular-nums; }
+  .info { --pin: var(--accent); }
+  .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: var(--space-3); padding: 0; list-style: none; }
+  .list li { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); }
+  .list h3 { margin: 0; }
+  .list p, .info p { margin: var(--space-2) 0; }
+  .later { color: var(--muted); }
+  @media (min-width: 62rem) {
+    .layout { display: grid; grid-template-columns: minmax(0, min(47.5rem, 100dvh - var(--header-h) - 130px)) minmax(16rem, 1fr); gap: var(--space-6); align-items: start; }
+    .side { position: sticky; top: calc(var(--header-h) + 60px); max-height: calc(100dvh - var(--header-h) - 68px); overflow-y: auto; margin-top: 0; }
+  }
 </style>

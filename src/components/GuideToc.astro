@@ -1,0 +1,35 @@
+---
+interface Props { label: string; items: { id: string; text: string }[]; side?: boolean }
+const { label, items, side = false } = Astro.props;
+---
+{side && (
+  <nav class="side" aria-label={label}>
+    <p class="t-ui"><strong>{label}</strong></p>
+    <ul class="t-ui">{items.map((i) => <li><a href={`#${i.id}`}>{i.text}</a></li>)}</ul>
+  </nav>
+)}
+<details class:list={['fold', { 'has-side': side }]} data-guide-toc>
+  <summary class="t-ui">{label}</summary>
+  <ul class="t-ui">{items.map((i) => <li><a href={`#${i.id}`}>{i.text}</a></li>)}</ul>
+</details>
+
+<script>
+  // Close the mobile list after a jump so it does not cover the section.
+  for (const d of document.querySelectorAll<HTMLDetailsElement>('[data-guide-toc]'))
+    d.addEventListener('click', (e) => { if ((e.target as Element).closest('a')) d.open = false; });
+</script>
+
+<style>
+  ul { list-style: none; margin: 0; padding: 0; }
+  a { display: flex; align-items: center; min-height: 44px; padding: var(--space-1) 0; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .fold { position: sticky; top: var(--header-h); z-index: 10; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-control); padding: 0 var(--space-3); }
+  .fold ul { max-height: 55dvh; overflow-y: auto; border-top: 1px solid var(--border); }
+  .side { display: none; }
+  @media (min-width: 48rem) {
+    .has-side { display: none; }
+    .side { display: block; position: sticky; top: calc(var(--header-h) + var(--space-4)); max-height: calc(100dvh - var(--header-h) - var(--space-8)); overflow-y: auto; }
+    .side p { margin: 0 0 var(--space-2); }
+    .side ul { border-left: 1px solid var(--border); padding-left: var(--space-3); }
+  }
+</style>

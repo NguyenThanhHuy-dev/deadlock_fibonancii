@@ -1,0 +1,83 @@
+---
+import items from '../data/items.json';
+import { ui, type Lang } from '../i18n';
+import { heroUi } from '../i18n/heroes';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang];
+const h = heroUi[lang];
+const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
+const names = new Map(items.map((i) => [i.slug, i.name]));
+---
+<dialog id="item-sheet" class="sheet">
+  <div class="close"><form method="dialog"><button class="btn">{t.close}</button></form></div>
+  {items.map((i) => (
+    <div class={`detail ${i.slot}`} data-item={i.slug} hidden>
+      <div class="head">
+        <img src={i.image} alt="" width="56" height="56" loading="lazy" />
+        <h2 id={`title-${i.slug}`} lang="en">{i.name}</h2>
+      </div>
+      <p><span class="badge" lang="en">{slots[i.slot]}</span> {i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
+      {i.description ? <p class="text" lang="en">{i.description}</p> : <p>{h.noDescription}</p>}
+      <dl class="stats" lang="en">{i.stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl>
+      {i.components.length > 0 && (
+        <p>{t.components}:</p>
+        <ul>{i.components.map((c) => <li>{names.has(c) ? <a class="btn" href={`#${c}`} lang="en">{names.get(c)}</a> : <span lang="en">{c}</span>}</li>)}</ul>
+      )}
+    </div>
+  ))}
+</dialog>
+
+<style>
+  /* Bottom sheet on mobile, right drawer from 48rem. */
+  .sheet { width: 100%; max-width: 100%; max-height: 85dvh; margin: auto 0 0; padding: 0 var(--space-4) calc(var(--space-4) + env(safe-area-inset-bottom)); border-radius: var(--radius-panel) var(--radius-panel) 0 0; }
+  @media (min-width: 48rem) {
+    .sheet { width: 26rem; height: 100%; max-height: 100%; margin: 0 0 0 auto; border-radius: var(--radius-panel) 0 0 var(--radius-panel); }
+  }
+  .close { position: sticky; top: 0; display: flex; justify-content: flex-end; padding-top: var(--space-3); background: var(--elevated); }
+  .head { display: flex; align-items: center; gap: var(--space-3); }
+  .head img { flex: none; object-fit: contain; }
+  h2 { margin: 0; }
+  ul { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+</style>
+
+<script>
+  const dialog = document.getElementById('item-sheet') as HTMLDialogElement;
+  const panels = [...dialog.querySelectorAll<HTMLElement>('[data-item]')];
+  let tile: HTMLElement | null = null;
+
+  const setHash = (hash: string) => history.replaceState(history.state, '', location.pathname + location.search + hash);
+
+  function show(slug: string) {
+    const panel = panels.find((p) => p.dataset.item === slug);
+    if (!panel) return;
+    for (const p of panels) p.hidden = p !== panel;
+    dialog.setAttribute('aria-labelledby', `title-${slug}`);
+    tile = document.getElementById(slug)!;
+    dispatchEvent(new CustomEvent('filter:reveal', { detail: tile.closest('li')! }));
+    if (!dialog.open) {
+      tile.scrollIntoView({ block: 'center' });
+      tile.focus({ preventScroll: true }); // showModal() returns focus here on close
+      dialog.showModal();
+    }
+    dialog.scrollTop = 0;
+  }
+
+  document.addEventListener('click', (e) => {
+    const link = (e.target as Element).closest<HTMLAnchorElement>('[data-tile], #item-sheet a');
+    if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    setHash(link.hash);
+    show(link.hash.slice(1));
+  });
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => {
+    setHash('');
+    tile?.focus({ preventScroll: true }); // the reader may have followed a component link
+  });
+  // Site search and links from other pages land here.
+  addEventListener('hashchange', () => show(location.hash.slice(1)));
+  // Module scripts run in order of the page; wait until the filter has read the URL.
+  addEventListener('DOMContentLoaded', () => show(location.hash.slice(1)));
+</script>

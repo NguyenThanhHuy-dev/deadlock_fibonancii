@@ -1,0 +1,9 @@
+Original geometric SVG icons and decorations in this handoff were created for the Deadlock Guide design. To the extent possible under applicable law, the creator dedicates these original SVG assets to the public domain under CC0 1.0 Universal. You may copy, modify and use them for personal or commercial purposes without permission or attribution. No warranty is provided.
+
+License: CC0-1.0 Universal
+Canonical legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+This dedication covers ONLY the newly authored SVG files in icons/ and decoration/. It does not cover Valve/Deadlock names, logos, characters, API images, third-party game data, third-party articles or system fonts. Those remain subject to their original terms. No claim of Valve affiliation or endorsement is made.
+
+Nguồn SVG: hình học tự vẽ trong bộ bàn giao này; không lấy từ thư viện icon bên ngoài. Có thể dùng/sửa SVG miễn phí; không bắt buộc ghi công. Giữ nguyên các điều kiện nguồn khi sử dụng ảnh và dữ liệu game từ nơi khác.
+home.svg and logo.svg were drawn for this project in the same style, also CC0-1.0.

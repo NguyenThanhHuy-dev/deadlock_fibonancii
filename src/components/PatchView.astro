@@ -1,0 +1,75 @@
+---
+import patches from '../data/patches.json';
+import GuideToc from './GuideToc.astro';
+import { base } from './nav';
+import { patchPath } from './PatchPath';
+import type { Lang } from '../i18n';
+import { guideUi } from '../i18n/guide';
+import { metaUi } from '../i18n/meta';
+
+interface Props { lang: Lang; index: number; landing?: boolean }
+const { lang, index, landing = false } = Astro.props;
+const t = metaUi[lang];
+const patch = patches[index];
+const Title = landing ? 'h2' : 'h1';
+
+// Valve marks sections as "[ Heroes ]" or a short line ending in ":".
+const sections: { title: string; lines: string[] }[] = [{ title: '', lines: [] }];
+for (const line of patch?.lines ?? []) {
+  if (/^-{4,}$/.test(line)) continue;
+  const head = line.match(/^\[ (.+) \]$|^([A-Z][^:.]{2,40}):$/);
+  if (head) sections.push({ title: head[1] ?? head[2], lines: [] });
+  else sections.at(-1)!.lines.push(line);
+}
+const toc = sections.map((s, n) => ({ id: `s${n}`, text: s.title })).filter((s) => s.text);
+const list = patches.map((p, n) => ({ ...p, href: `${base}/${lang}/${patchPath(p)}`, current: n === index }));
+---
+{!patch ? <p>{t.noData}</p> : (
+  <div class="layout">
+    <nav class="side" aria-label={t.choosePatch}>
+      <p class="t-ui"><strong>{t.choosePatch}</strong></p>
+      <ul>{list.map((p) => <li><a href={p.href} aria-current={p.current ? 'page' : undefined}><time class="t-meta" datetime={p.date}>{p.date}</time><span class="t-ui" lang="en">{p.title}</span></a></li>)}</ul>
+    </nav>
+    <article>
+      <details class="picker">
+        <summary class="t-ui">{t.choosePatch}</summary>
+        <ul>{list.map((p) => <li><a href={p.href} aria-current={p.current ? 'page' : undefined}><time class="t-meta" datetime={p.date}>{p.date}</time><span class="t-ui" lang="en">{p.title}</span></a></li>)}</ul>
+      </details>
+      <Title lang="en">{patch.title}</Title>
+      <p><time datetime={patch.date}>{patch.date}</time> · <a href={patch.link}>{t.official}</a></p>
+      <p><span class="badge">{t.originalEn}</span></p>
+      {toc.length > 1 && <GuideToc label={guideUi[lang].toc} items={toc} />}
+      <div lang="en">
+        {sections.map((s, n) => (
+          <>
+            {s.title && <h2 id={`s${n}`}>{s.title}</h2>}
+            {s.lines.length > 0 && <ul class="lines">{s.lines.map((line) => <li class:list={{ sub: line.startsWith('--') }}>{line}</li>)}</ul>}
+          </>
+        ))}
+      </div>
+    </article>
+  </div>
+)}
+
+<style>
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
+  article { min-width: 0; width: 100%; max-width: var(--article-max); margin-inline: auto; overflow-wrap: break-word; }
+  h2[id] { padding-top: var(--space-4); border-top: 1px solid var(--border); }
+  .lines li { margin-bottom: var(--space-2); }
+  .lines .sub { margin-left: var(--space-4); list-style: none; }
+  ul:not(.lines) { list-style: none; margin: 0; padding: 0; }
+  a[href] time { display: block; }
+  ul:not(.lines) a { display: block; min-height: 44px; padding: var(--space-2) var(--space-3); border-left: 3px solid transparent; text-decoration: none; color: var(--text); }
+  ul:not(.lines) a span { display: block; }
+  ul:not(.lines) a:hover { background: var(--elevated); }
+  ul:not(.lines) a[aria-current] { background: var(--surface); border-left-color: var(--accent); font-weight: 700; }
+  .picker { margin-bottom: var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-control); padding: 0 var(--space-3); }
+  .side { display: none; }
+  @media (max-width: 47.99rem) { h2[id] { scroll-margin-top: 3.5rem; } }
+  @media (min-width: 48rem) {
+    .layout { grid-template-columns: 15rem minmax(0, 1fr); column-gap: var(--space-8); }
+    .side { display: block; position: sticky; top: calc(var(--header-h) + var(--space-4)); max-height: calc(100dvh - var(--header-h) - var(--space-8)); overflow-y: auto; }
+    .picker { display: none; }
+    article { margin-inline: 0; }
+  }
+</style>

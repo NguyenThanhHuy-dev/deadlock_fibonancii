@@ -28,7 +28,7 @@ Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve
 | 6:00 | Mở Zipline Boost |
 | 8:00 | Bãi quái khó, Sinner's Sacrifice |
 | 10:00 | Soul Urn đầu tiên (York). Buff vĩnh viễn mạnh hơn |
-| 11:00 (±1 phút) | Unstable Rift đầu tiên |
+| 11:00 (±1 phút) | Unstable Rift đầu tiên |
 | 12:00 | Guardian hết giảm sát thương |
 | 18:00 | Walker hết giảm sát thương |
 | 20:00 | Lính ra 25 giây một đợt |

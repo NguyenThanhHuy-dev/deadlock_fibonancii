@@ -1,37 +1,110 @@
 ---
 import { ui, type Lang } from '../i18n';
+import { heroUi } from '../i18n/heroes';
 
 interface Props { lang: Lang; total: number }
 const t = ui[Astro.props.lang];
+const h = heroUi[Astro.props.lang];
 ---
-<form class="filters" role="search">
-  <label>{t.search}<input type="search" name="q" autocomplete="off" /></label>
-  <slot />
-</form>
-<p role="status">{t.results} <span id="count">{Astro.props.total}</span></p>
-<p id="empty" hidden>{t.noResults}</p>
+<slot />
+<div class="summary" data-remove={h.remove}>
+  <p role="status">{t.results} <span id="count">{Astro.props.total}</span></p>
+  <ul id="chips"></ul>
+  <button type="button" class="btn" data-clear hidden>{h.clear}</button>
+</div>
+<div id="empty" hidden>
+  <p class="t-h3">{h.emptyTitle}</p>
+  <p>{h.emptyHint}</p>
+  <button type="button" class="btn" data-clear>{h.clear}</button>
+</div>
+
+<style>
+  .summary { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); min-height: 44px; margin-block: var(--space-2); }
+  p[role='status'] { margin: 0; font-size: var(--fs-ui); line-height: 1.45; font-variant-numeric: tabular-nums; }
+  ul { display: contents; list-style: none; }
+  #empty { padding: var(--space-6) var(--space-4); text-align: center; border: 1px solid var(--border); border-radius: var(--radius-panel); }
+</style>
 
 <script>
-  // Cards carry data-q (searchable text) plus one data-<name> per <select name>.
-  const form = document.querySelector<HTMLFormElement>('.filters')!;
+  // The page's <form id="filter"> holds the controls. Cards carry data-q (searchable text) and one
+  // data-<name> per control; a [data-group] is hidden when all its cards are.
+  const form = document.querySelector<HTMLFormElement>('#filter')!;
   const cards = [...document.querySelectorAll<HTMLElement>('[data-q]')];
+  const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
+  const chips = document.getElementById('chips')!;
+  const remove = document.querySelector<HTMLElement>('.summary')!.dataset.remove!;
+  const names = [...new Set([...form.elements].map((e) => (e as HTMLInputElement).name).filter(Boolean))];
+  const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement | RadioNodeList;
+
+  // RadioNodeList.value ignores '' and unknown values, so check radios directly (first one = "all").
+  function set(name: string, value: string) {
+    const control = field(name);
+    if (control instanceof RadioNodeList) {
+      const radios = [...control] as HTMLInputElement[];
+      (radios.find((r) => r.value === value) ?? radios[0]).checked = true;
+    } else {
+      control.value = value;
+      if (control instanceof HTMLSelectElement && control.selectedIndex < 0) control.value = '';
+    }
+  }
+
   function apply() {
-    const values = [...new FormData(form)] as [string, string][];
+    const values = names.map((name) => [name, field(name).value.trim()] as const).filter(([, v]) => v);
     let count = 0;
     for (const card of cards) {
       card.hidden = !values.every(([key, v]) =>
-        key === 'q' ? card.dataset.q!.includes(v.trim().toLowerCase()) : !v || card.dataset[key] === v);
+        key === 'q' ? card.dataset.q!.includes(v.toLowerCase()) : card.dataset[key] === v);
       if (!card.hidden) count++;
     }
+    for (const group of groups) group.hidden = !group.querySelector('[data-q]:not([hidden])');
     document.getElementById('count')!.textContent = String(count);
     document.getElementById('empty')!.hidden = count > 0;
+    document.querySelector<HTMLElement>('.summary [data-clear]')!.hidden = !values.length;
+
+    chips.replaceChildren(...values.map(([name, v]) => {
+      const control = field(name);
+      const text = name === 'q' ? `“${v}”`
+        : control instanceof HTMLSelectElement ? `${control.dataset.chip ?? ''}${control.selectedOptions[0].text}`
+        : form.querySelector<HTMLInputElement>(`[name="${name}"]:checked`)!.dataset.chip!;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'btn';
+      button.textContent = `${text} ×`;
+      button.setAttribute('aria-label', `${remove}: ${text}`);
+      button.addEventListener('click', () => {
+        set(name, '');
+        apply();
+        form.querySelector<HTMLElement>(`[name="${name}"]`)!.focus({ preventScroll: true });
+      });
+      const li = document.createElement('li');
+      li.append(button);
+      return li;
+    }));
+
+    const url = new URL(location.href);
+    for (const name of names) url.searchParams.delete(name);
+    for (const [name, v] of values) url.searchParams.set(name, v);
+    history.replaceState(history.state, '', url);
   }
-  form.addEventListener('input', apply);
-  form.addEventListener('submit', (e) => e.preventDefault());
-  // A component link may point at a card the filters hide.
-  addEventListener('hashchange', () => {
-    const target = document.getElementById(location.hash.slice(1));
-    if (target?.hidden) { form.reset(); apply(); target.scrollIntoView(); }
+
+  function clear() {
+    for (const name of names) set(name, '');
+    apply();
+  }
+
+  const params = new URLSearchParams(location.search);
+  for (const name of names) set(name, params.get(name) ?? '');
+  form.addEventListener('input', () => {
+    apply();
+    // Switching tabs far down the list would otherwise leave the reader past the new results.
+    const summary = document.querySelector('.summary')!;
+    if (document.activeElement?.matches('[type="radio"]') && summary.getBoundingClientRect().top < 0)
+      summary.scrollIntoView();
   });
-  apply(); // the browser may restore field values on back navigation
+  form.addEventListener('submit', (e) => e.preventDefault());
+  for (const button of document.querySelectorAll('[data-clear]'))
+    button.addEventListener('click', () => { clear(); form.querySelector('input')!.focus(); });
+  // A link may point at a card the filters hide.
+  addEventListener('filter:reveal', (e) => { if ((e as CustomEvent<HTMLElement>).detail.hidden) clear(); });
+  apply();
 </script>

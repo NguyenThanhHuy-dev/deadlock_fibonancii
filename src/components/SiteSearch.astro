@@ -1,0 +1,81 @@
+---
+import Icon from './Icon.astro';
+import { base } from './nav';
+import { ui, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const t = ui[Astro.props.lang];
+---
+<dialog id="search" class="sheet" aria-label={t.search} data-index={`${base}/${Astro.props.lang}/search.json`} data-error={t.searchError} data-none={t.searchNone} data-results={t.results}>
+  <div class="sheet-head">
+    <label class="search-box"><Icon name="search" /><span class="sr-only">{t.search}</span>
+      <input type="search" id="search-input" placeholder={t.searchPlaceholder} autocomplete="off" enterkeyhint="go" />
+    </label>
+    <form method="dialog"><button class="btn">{t.close}</button></form>
+  </div>
+  <p class="t-meta" role="status" id="search-status">{t.searchHint}</p>
+  <ul id="search-results" class="search-results"></ul>
+</dialog>
+
+<script>
+  import { search } from './search.mjs';
+  type Entry = { n: string; t: string; u: string; k: string };
+
+  const dialog = document.getElementById('search') as HTMLDialogElement;
+  const input = document.getElementById('search-input') as HTMLInputElement;
+  const list = document.getElementById('search-results')!;
+  const status = document.getElementById('search-status')!;
+  const hint = status.textContent!;
+  let index: Promise<Entry[]> | undefined;
+
+  async function update() {
+    index ??= fetch(dialog.dataset.index!).then((r) => {
+      if (!r.ok) throw new Error(String(r.status));
+      return r.json();
+    });
+    let entries: Entry[];
+    try { entries = await index; } catch {
+      index = undefined; // retry on the next keystroke
+      status.textContent = dialog.dataset.error!;
+      return;
+    }
+    const found = search(entries, input.value) as Entry[];
+    list.replaceChildren(...found.map((e) => {
+      const li = document.createElement('li');
+      const a = li.appendChild(document.createElement('a'));
+      a.href = e.u;
+      a.appendChild(document.createElement('strong')).textContent = e.n;
+      a.appendChild(document.createElement('span')).textContent = e.t;
+      return li;
+    }));
+    status.textContent = !input.value.trim() ? hint
+      : found.length ? `${dialog.dataset.results} ${found.length}` : dialog.dataset.none!;
+  }
+
+  function open() {
+    if (dialog.open) return;
+    document.querySelector<HTMLDialogElement>('#menu')?.close();
+    dialog.showModal();
+    input.select();
+    update();
+  }
+  for (const button of document.querySelectorAll('[data-search]')) button.addEventListener('click', open);
+  addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    if ((e.target as Element).closest('input, textarea, select, [contenteditable]')) return;
+    e.preventDefault();
+    open();
+  });
+  input.addEventListener('input', update);
+  // A result may only change the hash of the current page.
+  list.addEventListener('click', (e) => { if ((e.target as Element).closest('a')) dialog.close(); });
+  dialog.addEventListener('keydown', (e) => {
+    const links = [...list.querySelectorAll('a')];
+    if (e.key === 'Enter' && e.target === input) { e.preventDefault(); links[0]?.click(); }
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault();
+    const at = links.indexOf(document.activeElement as HTMLAnchorElement);
+    const next = e.key === 'ArrowDown' ? at + 1 : at - 1;
+    (next < 0 ? input : links[Math.min(next, links.length - 1)])?.focus();
+  });
+</script>

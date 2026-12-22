@@ -4,6 +4,7 @@ import DataSource from '../../../layouts/DataSource.astro';
 import Filter from '../../../layouts/Filter.astro';
 import heroes from '../../../data/heroes.json';
 import { langs, ui, type Lang } from '../../../i18n';
+import { heroUi } from '../../../i18n/heroes';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
 
@@ -16,23 +17,38 @@ const levels = [...new Set(heroes.map((h) => h.complexity))].sort((a, b) => a - 
   <h1>{t.heroes}</h1>
   <DataSource lang={lang} />
   <Filter lang={lang} total={heroes.length}>
-    <label>{t.complexity}
-      <select name="complexity">
-        <option value="">{t.all}</option>
-        {levels.map((l) => <option value={l}>{l}</option>)}
+    <form id="filter" role="search">
+      <input type="search" name="q" aria-label={t.search} placeholder={heroUi[lang].heroSearch} autocomplete="off" />
+      <select name="complexity" aria-label={t.complexity}>
+        <option value="">{heroUi[lang].anyLevel}</option>
+        {levels.map((l) => <option value={l}>{t.complexity} {l}</option>)}
       </select>
-    </label>
+    </form>
   </Filter>
-  <ul class="cards grid">
+  <ul class="heroes">
     {heroes.map((h) => (
       <li data-complexity={h.complexity} data-q={[h.name, h.gunTag, ...h.tags, h.summary, ...h.abilities.map((a) => a.name)].join(' ').toLowerCase()}>
         <a href={`${base}/${lang}/heroes/${h.slug}/`}>
-          <img src={h.image} alt="" width="160" height="160" loading="lazy" />
-          <strong lang="en">{h.name}</strong>
-          <span>{t.complexity}: {h.complexity}</span>
-          <span lang="en">{h.gunTag}</span>
+          <img src={h.image} alt="" width="280" height="380" loading="lazy" />
+          <strong class="t-ui" lang="en">{h.name}</strong>
+          <span class="t-meta">{t.complexity}: {h.complexity}</span>
         </a>
       </li>
     ))}
   </ul>
 </Base>
+
+<style>
+  form { position: sticky; top: var(--header-h); z-index: 10; display: flex; gap: var(--space-2); padding-block: var(--space-1); background: var(--bg); }
+  input, select { min-height: 44px; font: 400 1rem/1.45 var(--font); color: var(--text); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-control); padding: 0 var(--space-2); }
+  input { flex: 1; min-width: 0; }
+  select { flex: none; max-width: 55%; }
+  .heroes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+  @media (min-width: 22.5rem) { .heroes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 48rem) { .heroes { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); } }
+  @media (min-width: 75rem) { .heroes { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+  a { display: flex; flex-direction: column; align-items: center; height: 100%; padding-bottom: var(--space-2); text-align: center; color: var(--text); text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); }
+  a:hover { background: var(--elevated); border-color: var(--accent); }
+  img { width: 100%; height: auto; aspect-ratio: 280 / 380; object-fit: contain; border-radius: var(--radius-panel) var(--radius-panel) 0 0; }
+  strong { padding: var(--space-1) var(--space-1) 0; }
+</style>

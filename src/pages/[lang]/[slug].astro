@@ -2,7 +2,9 @@
 import { getCollection, render } from 'astro:content';
 import meta from '../../data/meta.json';
 import Base from '../../layouts/Base.astro';
+import GuideToc from '../../components/GuideToc.astro';
 import { ui, type Lang } from '../../i18n';
+import { guideUi } from '../../i18n/guide';
 
 export async function getStaticPaths() {
   return (await getCollection('guides')).map((guide) => {
@@ -13,18 +15,68 @@ export async function getStaticPaths() {
 
 const { lang, slug } = Astro.params as { lang: Lang; slug: string };
 const { guide } = Astro.props;
-const { Content } = await render(guide);
+const { Content, headings } = await render(guide);
 const t = ui[lang];
+const timeline = slug === 'timings';
+const toc = [
+  ...(timeline ? [{ id: 'timeline', text: guideUi[lang].timeline }] : []),
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, text: h.text })),
+  { id: 'sources', text: t.sources },
+];
 ---
 <Base lang={lang} title={guide.data.title} path={`${slug}/`}>
-  <article>
-    <h1>{guide.data.title}</h1>
-    {meta.patch.date > guide.data.checked.toISOString().slice(0, 10) && <p class="sources"><strong>{t.outdated}</strong></p>}
-    <Content />
-    <section class="sources">
-      <h2>{t.sources}</h2>
-      <ul>{guide.data.sources.map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
-      <p>{t.checked} {guide.data.checked.toISOString().slice(0, 10)}.</p>
-    </section>
-  </article>
+  <div class="layout">
+    <header>
+      <h1>{guide.data.title}</h1>
+      {meta.patch.date > guide.data.checked.toISOString().slice(0, 10) && <p class="sources"><strong>{t.outdated}</strong></p>}
+    </header>
+    <GuideToc label={guideUi[lang].toc} items={toc} side />
+    <article class:list={{ timings: timeline }}>
+      {timeline && <h2 id="timeline">{guideUi[lang].timeline}</h2>}
+      <Content />
+      <section class="sources">
+        <h2 id="sources">{t.sources}</h2>
+        <ul>{guide.data.sources.map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
+        <p>{t.checked} {guide.data.checked.toISOString().slice(0, 10)}.</p>
+      </section>
+    </article>
+  </div>
 </Base>
+
+<style>
+  .layout { max-width: var(--article-max); margin-inline: auto; }
+  header { min-width: 0; }
+  article { min-width: 0; max-width: none; overflow-wrap: break-word; }
+  @media (min-width: 48rem) {
+    .layout { display: grid; align-items: start; max-width: none; grid-template-columns: 13rem minmax(0, var(--article-max)); column-gap: var(--space-8); justify-content: center; }
+    header { grid-column: 2; }
+    .layout > :global(nav) { grid-column: 1; grid-row: 1 / span 2; }
+    article { grid-column: 2; }
+  }
+
+  article :global(h2) { padding-top: var(--space-6); border-top: 1px solid var(--border); }
+  @media (max-width: 47.99rem) { article :global(h2) { scroll-margin-top: 3.5rem; } }
+  article :global(li) { margin-bottom: var(--space-2); }
+  article :global(table) { display: table; width: 100%; }
+  article :global(tbody tr:nth-child(even)) { background: var(--surface); }
+  article :global(th) { background: var(--elevated); }
+  article :global(:is(blockquote, table + p)) { margin-inline: 0; padding: var(--space-3) var(--space-4); border-left: 4px solid var(--accent); border-radius: var(--radius-control); background: var(--surface); }
+
+  /* Timings: first table is the timeline, the second the respawn list. */
+  .timings :global(thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .timings :global(:is(table, tbody, tr, td)) { display: block; }
+  .timings :global(tr) { display: grid; column-gap: var(--space-4); }
+  .timings :global(td) { border: 0; min-width: 0; }
+  .timings :global(tbody tr:nth-child(even)) { background: none; }
+  .timings :global(td:first-child) { font-weight: 700; color: var(--accent); }
+  .timings :global(table:first-of-type tr) { grid-template-columns: 6rem minmax(0, 1fr); }
+  .timings :global(table:first-of-type td) { padding: var(--space-2) 0 var(--space-4); }
+  .timings :global(table:first-of-type td:last-child) { position: relative; border-left: 2px solid var(--border); padding-left: var(--space-4); }
+  .timings :global(table:first-of-type td:last-child::before) { content: ''; position: absolute; left: -7px; top: 1.1rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+  .timings :global(table:last-of-type tr) { margin-bottom: var(--space-2); padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-control); }
+  .timings :global(table:last-of-type td) { padding: 0; }
+  @media (min-width: 48rem) {
+    .timings :global(table:first-of-type tr) { grid-template-columns: 8.5rem minmax(0, 1fr); }
+    .timings :global(table:last-of-type tr) { grid-template-columns: 13rem minmax(0, 1fr); }
+  }
+</style>

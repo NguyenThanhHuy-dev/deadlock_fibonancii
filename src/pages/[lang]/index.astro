@@ -1,5 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
+import Icon from '../../components/Icon.astro';
+import { base, navFor } from '../../components/nav';
+import meta from '../../data/meta.json';
 import DataSource from '../../layouts/DataSource.astro';
 import Base from '../../layouts/Base.astro';
 import { langs, ui, type Lang } from '../../i18n';
@@ -8,22 +11,61 @@ export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
 
 const lang = Astro.params.lang as Lang;
 const t = ui[lang];
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const guides = (await getCollection('guides', (g) => g.id.startsWith(`${lang}/`)))
-  .sort((a, b) => a.data.order - b.data.order);
+const guides = new Map((await getCollection('guides', (g) => g.id.startsWith(`${lang}/`)))
+  .map((g) => [g.id.split('/')[1], g.data]));
+const groups = navFor(lang).filter((g) => g.key !== 'updates');
 ---
 <Base lang={lang} title={t.siteName} path="">
-  <h1>{t.siteName}</h1>
-  <p>{t.tagline}</p>
+  <div class="hero">
+    <h1>{t.siteName}</h1>
+    <p>{t.tagline}</p>
+    <button type="button" class="home-search" data-search aria-keyshortcuts="/">
+      <Icon name="search" /><span>{t.searchPlaceholder}</span><kbd aria-hidden="true">/</kbd>
+    </button>
+  </div>
+
+  <a class="patch" href={`${base}/${lang}/patches/`}>
+    <Icon name="patch" />
+    <span>
+      <strong>{t.latestPatch} <span lang="en">{meta.patch.title}</span></strong>
+      <span class="t-meta"><time datetime={meta.patch.date}>{meta.patch.date}</time> · {t.gameVersion} {meta.game.version}</span>
+    </span>
+    <Icon name="arrow" />
+  </a>
+
+  <div class="columns">
+    {groups.map((g) => (
+      <section aria-labelledby={g.key}>
+        <h2 id={g.key}>{g.label}</h2>
+        <ul>
+          {g.pages.map((p) => (
+            <li>
+              <a href={p.href}>
+                <Icon name={p.icon} />
+                <span><strong>{guides.get(p.key)?.title ?? p.label}</strong><span class="t-meta">{guides.get(p.key)?.summary ?? p.summary}</span></span>
+                <Icon name="arrow" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
   <DataSource lang={lang} />
-  <ul class="cards">
-    {(['heroes', 'items', 'tiers', 'map', 'patches'] as const).map((key) => (
-      <li><a href={`${base}/${lang}/${key}/`}><strong>{t[key]}</strong><span>{t[`${key}Summary`]}</span></a></li>
-    ))}
-    {guides.map((g) => (
-      <li>
-        <a href={`${base}/${g.id}/`}><strong>{g.data.title}</strong><span>{g.data.summary}</span></a>
-      </li>
-    ))}
-  </ul>
 </Base>
+
+<style>
+  .hero { max-width: var(--article-max); margin: var(--space-4) 0 var(--space-6); }
+  .hero p { color: var(--muted); }
+  .home-search { display: flex; align-items: center; gap: var(--space-3); width: 100%; min-height: 56px; padding: var(--space-2) var(--space-4); text-align: left; font: inherit; color: var(--muted); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-control); cursor: pointer; }
+  .home-search span:not(.icon) { flex: 1; }
+  .home-search:hover { border-color: var(--accent); }
+  .patch, .columns a { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-4); min-height: 44px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); color: var(--text); text-decoration: none; }
+  .patch { border-color: var(--accent); }
+  .patch:hover, .columns a:hover { background: var(--elevated); border-color: var(--accent); }
+  .patch > span:not(.icon), .columns a > span:not(.icon) { flex: 1; display: grid; min-width: 0; }
+  a > .icon { color: var(--accent); }
+  .columns { display: grid; gap: 0 var(--space-6); margin-bottom: var(--space-6); }
+  @media (min-width: 48rem) { .columns { grid-template-columns: 1fr 1fr; } }
+  .columns ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+</style>

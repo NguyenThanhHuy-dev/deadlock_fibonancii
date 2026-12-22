@@ -1,0 +1,7 @@
+---
+// Decorative only: put visible text or an aria-label on the parent.
+interface Props { name: string; class?: string }
+const icons = import.meta.glob<string>('../icons/*.svg', { query: '?raw', import: 'default', eager: true });
+const { name, class: cls } = Astro.props;
+---
+<span class:list={['icon', cls]} aria-hidden="true" set:html={icons[`../icons/${name}.svg`]} />
