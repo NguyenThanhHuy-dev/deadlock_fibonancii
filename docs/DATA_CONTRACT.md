@@ -12,7 +12,7 @@ All text fields are plain text: no HTML, no SVG.
 
 `src/data/heroes.json` (playable heroes only, sorted by name)
 ```json
-[{ "slug": "infernus", "name": "Infernus", "image": "https://...webp", "complexity": 1,
+[{ "slug": "infernus", "id": 1, "name": "Infernus", "image": "https://...webp", "complexity": 1,
    "gunTag": "Rapid Fire", "tags": ["Arsonist"], "summary": "role/playstyle text or empty",
    "abilities": [{ "name": "Catalyst", "image": "https://...", "ultimate": false,
                    "description": "text", "stats": [{ "label": "Cooldown", "value": "30s" }] }] }]
@@ -21,7 +21,7 @@ All text fields are plain text: no HTML, no SVG.
 
 `src/data/items.json` (shopable items only, sorted by cost then name)
 ```json
-[{ "slug": "extra-health", "name": "Extra Health", "slot": "vitality", "tier": 1, "cost": 800,
+[{ "slug": "extra-health", "id": 123, "name": "Extra Health", "slot": "vitality", "tier": 1, "cost": 800,
    "active": false, "image": "https://...", "description": "text or empty",
    "stats": [{ "label": "Bonus Health", "value": "+175" }], "components": ["slug"] }]
 ```
@@ -55,4 +55,25 @@ All text fields are plain text: no HTML, no SVG.
 `src/data/patches.json` (newest first, up to 10)
 ```json
 [{ "title": "...", "date": "2026-12-20", "link": "https://...", "source": "steam", "lines": ["plain text"] }]
+```
+
+# Phase 3 post format
+
+One file per language: `src/content/posts/<en|vi>/<slug>.md`. Both languages use the same slug when both exist;
+a post may exist in one language only.
+
+```yaml
+---
+title: "..."
+summary: "one or two sentences"
+topic: counter        # counter | guide | fact-check
+date: 2026-12-22
+updated: 2026-12-22   # optional
+author: "..."
+items: [healbane]     # optional item slugs from src/data/items.json
+heroes: [abrams]      # optional hero slugs from src/data/heroes.json
+sources:
+  - name: "..."
+    url: https://...
+---
 ```

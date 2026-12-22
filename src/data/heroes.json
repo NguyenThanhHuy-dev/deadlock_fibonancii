@@ -1,6 +1,7 @@
 [
   {
     "slug": "abrams",
+    "id": 6,
     "name": "Abrams",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp",
     "complexity": 1,
@@ -100,6 +101,7 @@
   },
   {
     "slug": "apollo",
+    "id": 77,
     "name": "Apollo",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_card.webp",
     "complexity": 2,
@@ -239,6 +241,7 @@
   },
   {
     "slug": "baba",
+    "id": 88,
     "name": "Baba",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
     "complexity": 1,
@@ -414,6 +417,7 @@
   },
   {
     "slug": "bebop",
+    "id": 15,
     "name": "Bebop",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_card.webp",
     "complexity": 2,
@@ -537,6 +541,7 @@
   },
   {
     "slug": "billy",
+    "id": 72,
     "name": "Billy",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_card.webp",
     "complexity": 3,
@@ -652,6 +657,7 @@
   },
   {
     "slug": "calico",
+    "id": 16,
     "name": "Calico",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_card.webp",
     "complexity": 2,
@@ -767,6 +773,7 @@
   },
   {
     "slug": "celeste",
+    "id": 81,
     "name": "Celeste",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_card.webp",
     "complexity": 2,
@@ -926,6 +933,7 @@
   },
   {
     "slug": "deadman-danny",
+    "id": 78,
     "name": "Deadman Danny",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_card.webp",
     "complexity": 2,
@@ -1077,6 +1085,7 @@
   },
   {
     "slug": "drifter",
+    "id": 64,
     "name": "Drifter",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp",
     "complexity": 3,
@@ -1192,6 +1201,7 @@
   },
   {
     "slug": "dynamo",
+    "id": 11,
     "name": "Dynamo",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp",
     "complexity": 2,
@@ -1311,6 +1321,7 @@
   },
   {
     "slug": "graves",
+    "id": 76,
     "name": "Graves",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
     "complexity": 2,
@@ -1466,6 +1477,7 @@
   },
   {
     "slug": "grey-talon",
+    "id": 17,
     "name": "Grey Talon",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_card.webp",
     "complexity": 2,
@@ -1589,6 +1601,7 @@
   },
   {
     "slug": "haze",
+    "id": 13,
     "name": "Haze",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
     "complexity": 1,
@@ -1716,6 +1729,7 @@
   },
   {
     "slug": "holliday",
+    "id": 14,
     "name": "Holliday",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_card.webp",
     "complexity": 3,
@@ -1851,6 +1865,7 @@
   },
   {
     "slug": "infernus",
+    "id": 1,
     "name": "Infernus",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_card.webp",
     "complexity": 1,
@@ -2002,6 +2017,7 @@
   },
   {
     "slug": "ivy",
+    "id": 20,
     "name": "Ivy",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp",
     "complexity": 3,
@@ -2137,6 +2153,7 @@
   },
   {
     "slug": "kelvin",
+    "id": 12,
     "name": "Kelvin",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
     "complexity": 2,
@@ -2288,6 +2305,7 @@
   },
   {
     "slug": "lady-geist",
+    "id": 4,
     "name": "Lady Geist",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
     "complexity": 2,
@@ -2431,6 +2449,7 @@
   },
   {
     "slug": "lash",
+    "id": 31,
     "name": "Lash",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_card.webp",
     "complexity": 3,
@@ -2558,6 +2577,7 @@
   },
   {
     "slug": "mcginnis",
+    "id": 8,
     "name": "McGinnis",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp",
     "complexity": 1,
@@ -2713,6 +2733,7 @@
   },
   {
     "slug": "mina",
+    "id": 63,
     "name": "Mina",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
     "complexity": 3,
@@ -2828,6 +2849,7 @@
   },
   {
     "slug": "mirage",
+    "id": 52,
     "name": "Mirage",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
     "complexity": 2,
@@ -2987,6 +3009,7 @@
   },
   {
     "slug": "mo-krill",
+    "id": 18,
     "name": "Mo & Krill",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_card.webp",
     "complexity": 3,
@@ -3106,6 +3129,7 @@
   },
   {
     "slug": "nurse-harrow",
+    "id": 87,
     "name": "Nurse Harrow",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_card.webp",
     "complexity": 1,
@@ -3261,6 +3285,7 @@
   },
   {
     "slug": "paige",
+    "id": 67,
     "name": "Paige",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
     "complexity": 1,
@@ -3408,6 +3433,7 @@
   },
   {
     "slug": "paradox",
+    "id": 10,
     "name": "Paradox",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
     "complexity": 3,
@@ -3567,6 +3593,7 @@
   },
   {
     "slug": "pocket",
+    "id": 50,
     "name": "Pocket",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
     "complexity": 2,
@@ -3678,6 +3705,7 @@
   },
   {
     "slug": "rat-king",
+    "id": 84,
     "name": "Rat King",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
     "complexity": 3,
@@ -3837,6 +3865,7 @@
   },
   {
     "slug": "rem",
+    "id": 79,
     "name": "Rem",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
     "complexity": 3,
@@ -4000,6 +4029,7 @@
   },
   {
     "slug": "seven",
+    "id": 2,
     "name": "Seven",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
     "complexity": 1,
@@ -4131,6 +4161,7 @@
   },
   {
     "slug": "shiv",
+    "id": 19,
     "name": "Shiv",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
     "complexity": 3,
@@ -4266,6 +4297,7 @@
   },
   {
     "slug": "silver",
+    "id": 80,
     "name": "Silver",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
     "complexity": 1,
@@ -4405,6 +4437,7 @@
   },
   {
     "slug": "sinclair",
+    "id": 60,
     "name": "Sinclair",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
     "complexity": 4,
@@ -4540,6 +4573,7 @@
   },
   {
     "slug": "solomon",
+    "id": 85,
     "name": "Solomon",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
     "complexity": 1,
@@ -4703,6 +4737,7 @@
   },
   {
     "slug": "the-doorman",
+    "id": 69,
     "name": "The Doorman",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
     "complexity": 1,
@@ -4834,6 +4869,7 @@
   },
   {
     "slug": "venator",
+    "id": 65,
     "name": "Venator",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
     "complexity": 2,
@@ -4969,6 +5005,7 @@
   },
   {
     "slug": "victor",
+    "id": 66,
     "name": "Victor",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
     "complexity": 2,
@@ -5092,6 +5129,7 @@
   },
   {
     "slug": "vindicta",
+    "id": 3,
     "name": "Vindicta",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_card.webp",
     "complexity": 1,
@@ -5239,6 +5277,7 @@
   },
   {
     "slug": "violet",
+    "id": 86,
     "name": "Violet",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_card.webp",
     "complexity": 1,
@@ -5386,6 +5425,7 @@
   },
   {
     "slug": "viscous",
+    "id": 35,
     "name": "Viscous",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
     "complexity": 2,
@@ -5521,6 +5561,7 @@
   },
   {
     "slug": "vyper",
+    "id": 58,
     "name": "Vyper",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
     "complexity": 1,
@@ -5652,6 +5693,7 @@
   },
   {
     "slug": "warden",
+    "id": 25,
     "name": "Warden",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_card.webp",
     "complexity": 2,
@@ -5795,6 +5837,7 @@
   },
   {
     "slug": "wraith",
+    "id": 7,
     "name": "Wraith",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_card.webp",
     "complexity": 1,
@@ -5926,6 +5969,7 @@
   },
   {
     "slug": "yamato",
+    "id": 27,
     "name": "Yamato",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp",
     "complexity": 3,

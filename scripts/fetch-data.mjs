@@ -100,6 +100,7 @@ const heroes = rawHeroes
   .filter((h) => h.player_selectable && !h.disabled)
   .map((h) => ({
     slug: slugify(h.name),
+    id: h.id,
     name: clean(h.name),
     image: imageUrl(h.images?.icon_hero_card_webp ?? h.images?.icon_hero_card),
     complexity: Number(h.complexity) || 0,
@@ -122,6 +123,7 @@ const items = shop
     const keys = attrs.flatMap((a) => [...names(a.elevated_properties), ...names(a.important_properties), ...names(a.properties)]);
     return {
       slug: shopSlugs.get(i.class_name),
+      id: i.id,
       name: clean(i.name),
       slot: i.item_slot_type,
       tier: i.item_tier,
@@ -142,6 +144,7 @@ for (const list of [heroes, items]) {
   assert.equal(new Set(list.map((x) => x.slug)).size, list.length, 'duplicate slug');
   assert.ok(list.every((x) => x.slug && x.name), 'empty name');
 }
+assert.ok([...heroes, ...items].every((x) => Number.isInteger(x.id)), 'missing id');
 assert.ok(items.every((i) => ['weapon', 'vitality', 'spirit'].includes(i.slot) && Number.isFinite(i.cost) && Number.isFinite(i.tier)), 'bad item slot, cost or tier');
 
 const [latest] = [...feed].sort((a, b) => Date.parse(b.pub_date) - Date.parse(a.pub_date));

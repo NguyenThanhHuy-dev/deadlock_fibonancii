@@ -1,0 +1,93 @@
+---
+import { render } from 'astro:content';
+import GuideToc from '../../../components/GuideToc.astro';
+import { base } from '../../../components/nav';
+import { day, getPosts, repo } from '../../../components/posts';
+import heroes from '../../../data/heroes.json';
+import items from '../../../data/items.json';
+import { langs, ui, type Lang } from '../../../i18n';
+import { guideUi } from '../../../i18n/guide';
+import { postUi } from '../../../i18n/posts';
+import Base from '../../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const all = await Promise.all(langs.map(async (lang) => (await getPosts(lang)).map((post) => ({ lang, post }))));
+  const paths = all.flat();
+  return paths.map(({ lang, post }) => ({
+    params: { lang, slug: post.slug },
+    props: { post, translated: paths.some((o) => o.lang !== lang && o.post.slug === post.slug) },
+  }));
+}
+
+const { lang, slug } = Astro.params as { lang: Lang; slug: string };
+const { post, translated } = Astro.props;
+const { data } = post;
+const { Content, headings } = await render(post);
+const t = ui[lang];
+const p = postUi[lang];
+// Unknown slugs are skipped.
+const related = [
+  { id: 'related-items', title: p.relatedItems, list: data.items.flatMap((s) => items.filter((i) => i.slug === s))
+    .map((i) => ({ name: i.name, image: i.image, cls: i.slot, href: `${base}/${lang}/items/#${i.slug}` })) },
+  { id: 'related-heroes', title: p.relatedHeroes, list: data.heroes.flatMap((s) => heroes.filter((h) => h.slug === s))
+    .map((h) => ({ name: h.name, image: h.image, cls: '', href: `${base}/${lang}/heroes/${h.slug}/` })) },
+].filter((r) => r.list.length);
+const toc = [
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, text: h.text })),
+  ...related.map((r) => ({ id: r.id, text: r.title })),
+  ...(data.sources.length ? [{ id: 'sources', text: t.sources }] : []),
+];
+const path = `posts/${slug}/`;
+---
+<Base lang={lang} title={data.title} path={path} altPath={translated ? path : 'posts/'}>
+  <div class:list={['layout', { 'has-toc': toc.length }]}>
+    <header>
+      <span class="badge">{p[data.topic]}</span>
+      <h1>{data.title}</h1>
+      <p>{data.summary}</p>
+      <p class="t-meta">
+        {data.author} · <time datetime={day(data.date)}>{day(data.date)}</time>
+        {data.updated && <> · {p.updated} <time datetime={day(data.updated)}>{day(data.updated)}</time></>}
+      </p>
+    </header>
+    {toc.length > 0 && <GuideToc label={guideUi[lang].toc} items={toc} side />}
+    <article>
+      <Content />
+      {related.map((r) => (
+        <section>
+          <h2 id={r.id}>{r.title}</h2>
+          <ul class="related">
+            {r.list.map((x) => (
+              <li class={x.cls}><a href={x.href}><img src={x.image} alt="" width="48" height="48" loading="lazy" /><span class="t-ui" lang="en">{x.name}</span></a></li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      {data.sources.length > 0 && (
+        <section class="sources">
+          <h2 id="sources">{t.sources}</h2>
+          <ul>{data.sources.map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
+        </section>
+      )}
+      <p><a class="btn" href={`${repo}/edit/main/${post.filePath}`}>{p.edit}</a></p>
+    </article>
+  </div>
+</Base>
+
+<style>
+  .layout { max-width: var(--article-max); margin-inline: auto; }
+  header, article { min-width: 0; max-width: none; }
+  header .badge { margin-top: var(--space-2); }
+  article { overflow-wrap: break-word; }
+  @media (min-width: 48rem) {
+    .has-toc { display: grid; align-items: start; max-width: none; grid-template-columns: 15rem minmax(0, var(--article-max)); column-gap: var(--space-8); justify-content: center; }
+    .has-toc > header, .has-toc > article { grid-column: 2; }
+    .has-toc > :global(nav) { grid-column: 1; grid-row: 1 / span 2; }
+  }
+  @media (max-width: 47.99rem) { article :global(h2) { scroll-margin-top: 3.5rem; } }
+  article :global(img) { max-width: 100%; height: auto; }
+  .related { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+  .related a { display: flex; align-items: center; gap: var(--space-2); height: 100%; padding: var(--space-2); color: var(--text); text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--slot, var(--border)); border-radius: var(--radius-control); }
+  .related a:hover { background: var(--elevated); border-color: var(--accent); }
+  .related img { flex: none; width: 48px; height: 48px; object-fit: contain; }
+</style>

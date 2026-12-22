@@ -1,0 +1,275 @@
+---
+import Base from '../../../layouts/Base.astro';
+import heroes from '../../../data/heroes.json';
+import items from '../../../data/items.json';
+import { base } from '../../../components/nav';
+import { langs, ui, type Lang } from '../../../i18n';
+import { trackerUi } from '../../../i18n/tracker';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = trackerUi[lang];
+const byId = (list: { id: number; slug: string; name: string; image: string }[]) =>
+  Object.fromEntries(list.map(({ id, slug, name, image }) => [id, { slug, name, image }]));
+const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items: byId(items) };
+---
+<Base lang={lang} title={ui[lang].tracker} path="tracker/">
+  <h1>{ui[lang].tracker}</h1>
+  <p>{t.intro}</p>
+  <div id="tracker" data-config={JSON.stringify(config)}>
+    <form role="search">
+      <label class="sr-only" for="player-query">{t.label}</label>
+      <input id="player-query" name="q" type="search" placeholder={t.label} maxlength="100" autocomplete="off" required />
+      <button class="btn">{t.search}</button>
+    </form>
+    <div id="view" tabindex="-1"></div>
+  </div>
+  <noscript><p>{t.noscript}</p></noscript>
+  <p class="sources data-source">{t.source} <a href="https://deadlock-api.com">deadlock-api.com</a>, {t.community}</p>
+</Base>
+
+<script>
+  import { accountId, addRecent, finalItems, httpsUrl, kda, lastMatches, outcome, topHeroes } from '../../../components/tracker.mjs';
+
+  const API = 'https://api.deadlock-api.com';
+  const STORE = 'tracker:recent';
+  const root = document.getElementById('tracker')!;
+  const { lang, root: siteRoot, t, heroes, items } = JSON.parse(root.dataset.config!);
+  const view = document.getElementById('view')!;
+  const form = root.querySelector('form')!;
+  const input = form.querySelector('input')!;
+
+  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 0 });
+  const ratio = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 });
+  const percent = new Intl.NumberFormat(lang, { style: 'percent', maximumFractionDigits: 1 });
+  const date = new Intl.DateTimeFormat(lang, { dateStyle: 'short', timeStyle: 'short' });
+  const num = (v: unknown) => Number(v) || 0;
+  const duration = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+  // Strings become text nodes; API values never reach innerHTML.
+  function el(tag: string, attrs: Record<string, string> = {}, ...children: (Node | string)[]) {
+    const node = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    node.append(...children);
+    return node;
+  }
+  const image = (url: unknown, size: number, alt = '') => {
+    const src = httpsUrl(url);
+    return src ? el('img', { src, alt, title: alt, width: String(size), height: String(size), loading: 'lazy', referrerpolicy: 'no-referrer' }) : el('span', {}, alt);
+  };
+  const link = (query: string, ...children: (Node | string)[]) => el('a', { href: query, 'data-go': '' }, ...children);
+  const heroCell = (id: number) => {
+    const hero = heroes[id];
+    return hero
+      ? el('a', { href: `${siteRoot}heroes/${hero.slug}/`, class: 'who' }, image(hero.image, 32), el('span', { lang: 'en' }, hero.name))
+      : el('span', {}, `${t.hero} #${num(id)}`);
+  };
+  const table = (head: string[], rows: (Node | string)[][]) =>
+    el('table', {}, el('thead', {}, el('tr', {}, ...head.map((h) => el('th', { scope: 'col' }, h)))),
+      el('tbody', {}, ...rows.map((cells) => el('tr', {}, ...cells.map((c) => el('td', {}, c))))));
+
+  // Cache the promise, so going back does not repeat a slow request; failures are dropped.
+  const cache = new Map<string, Promise<any>>();
+  function get(path: string, seconds = 30) {
+    let pending = cache.get(path);
+    if (!pending) {
+      pending = fetch(API + path, { signal: AbortSignal.timeout(seconds * 1000) }).then(async (res) => {
+        if (!res.ok) throw Object.assign(new Error('http'), { status: res.status, retry: num(res.headers.get('Retry-After')) });
+        return res.json();
+      });
+      cache.set(path, pending);
+      pending.catch(() => cache.delete(path));
+    }
+    return pending;
+  }
+
+  function message(error: any) {
+    if (error?.name === 'TimeoutError' || error?.status === 504) return t.timeout;
+    const text = error?.status === 429 ? t.limited : error?.status === 503 ? t.busy : error?.status === 404 ? t.notFound : t.error;
+    return error?.retry ? `${text} ${t.wait} ${error.retry}` : text;
+  }
+
+  // A block with its own loading, error and retry. A replaced view just keeps filling detached nodes.
+  function block(load: () => Promise<(Node | string)[]>, loading = t.loading) {
+    const box = el('div', {});
+    const run = async () => {
+      box.replaceChildren(el('p', { role: 'status', class: 'loading' }, loading));
+      try {
+        box.replaceChildren(...(await load()));
+      } catch (error) {
+        console.error(error);
+        const retry = el('button', { type: 'button', class: 'btn' }, t.retry);
+        retry.addEventListener('click', run);
+        box.replaceChildren(el('p', { role: 'alert' }, message(error)), retry);
+      }
+    };
+    run();
+    return box;
+  }
+
+  const empty = (text: string) => [el('p', {}, text)];
+  const getRanks = () => get('/v1/assets/ranks').catch(() => []);
+  function rankLabel(ranks: any[], badge: number) {
+    const rank = ranks.find((r) => r.tier === Math.floor(badge / 10));
+    const sub = badge % 10;
+    return {
+      name: rank ? `${rank.name} ${sub || ''}`.trim() : `${t.rank} ${badge}`,
+      image: rank?.images?.[`small_subrank${sub}_webp`] ?? rank?.images?.small_webp,
+    };
+  }
+
+  function readRecent(): any[] {
+    try {
+      const list = JSON.parse(localStorage.getItem(STORE) ?? '[]');
+      return Array.isArray(list) ? list.filter((e) => e && accountId(e.id)) : [];
+    } catch { return []; }
+  }
+  function writeRecent(list: unknown[]) {
+    try { localStorage.setItem(STORE, JSON.stringify(list)); } catch { /* storage blocked: nothing to remember */ }
+  }
+
+  const playerCard = (id: number, p: any, ...meta: string[]) =>
+    el('li', {}, link(`?id=${id}`, image(p.avatar, 48),
+      el('span', {}, el('strong', {}, String(p.name || `${t.player} #${id}`)), ...meta.map((m) => el('span', { class: 't-meta' }, m)))));
+
+  function landing() {
+    const list = readRecent();
+    if (!list.length) return [];
+    const clear = el('button', { type: 'button', class: 'btn' }, t.clear);
+    clear.addEventListener('click', () => { writeRecent([]); view.replaceChildren(); input.focus(); });
+    return [el('h2', {}, t.recent), el('ul', { class: 'players' }, ...list.map((e) => playerCard(accountId(e.id)!, e, `${t.id} ${num(e.id)}`))), clear];
+  }
+
+  function search(query: string) {
+    return [el('h2', {}, t.results), block(async () => {
+      const [found, ranks] = await Promise.all([
+        // The service answers 404 when nothing matches.
+        get(`/v1/players/steam-search?search_query=${encodeURIComponent(query)}&limit=10`).catch((e) => { if (e.status === 404) return []; throw e; }),
+        getRanks(),
+      ]);
+      if (!found.length) return empty(t.noResults);
+      return [el('ul', { class: 'players' }, ...found.map((p: any) => playerCard(num(p.account_id), { name: p.personaname, avatar: p.avatarmedium },
+        [p.countrycode, p.last_team_avg_badge ? rankLabel(ranks, num(p.last_team_avg_badge)).name : ''].filter(Boolean).join(' · '),
+        `${t.matches30}: ${number.format(num(p.matches_played_last_30d))}`)))];
+    })];
+  }
+
+  function player(id: number) {
+    const profile = block(async () => {
+      const [p] = await get(`/v1/players/steam?account_ids=${id}`);
+      if (!p) return [el('h2', {}, `${t.player} #${id}`), ...empty(t.noProfile)];
+      writeRecent(addRecent(readRecent(), { id, name: String(p.personaname ?? ''), avatar: httpsUrl(p.avatarmedium) }));
+      const steam = httpsUrl(p.profileurl);
+      return [el('div', { class: 'who profile' }, image(p.avatarfull, 96),
+        el('div', {}, el('h2', {}, String(p.personaname || `${t.player} #${id}`)),
+          el('p', { class: 't-meta' }, [p.countrycode, `${t.id} ${id}`].filter(Boolean).join(' · ')),
+          ...(steam ? [el('a', { href: steam, rel: 'noopener noreferrer' }, t.steam)] : [])))];
+    });
+    const rank = block(async () => {
+      const [r, ranks] = await Promise.all([get(`/v1/players/${id}/rank`), getRanks()]);
+      if (!r.badge) return empty(t.unranked);
+      const label = rankLabel(ranks, num(r.badge));
+      return [el('p', { class: 'who' }, image(label.image, 64), el('strong', {}, `${t.rank}: ${label.name}`))];
+    });
+    const top = block(async () => {
+      const stats = topHeroes(await get(`/v1/players/hero-stats?account_ids=${id}`, 60));
+      if (!stats.length) return empty(t.noData);
+      return [table([t.hero, t.games, t.winRate, 'KDA', t.soulsMin], stats.map((s: any) => [
+        heroCell(s.hero_id), number.format(num(s.matches_played)), percent.format(num(s.wins) / Math.max(num(s.matches_played), 1)),
+        ratio.format(kda(num(s.kills), num(s.deaths), num(s.assists))), number.format(num(s.networth_per_min)),
+      ]))];
+    });
+    const history = block(async () => {
+      const matches = lastMatches(await get(`/v1/players/${id}/match-history`, 90));
+      if (!matches.length) return empty(t.noData);
+      return [table([t.hero, t.result, t.kdaCol, t.souls, t.length, t.date, t.match], matches.map((m: any) => [
+        heroCell(m.hero_id), el('span', { class: outcome(m) }, t[outcome(m)]),
+        `${num(m.player_kills)} / ${num(m.player_deaths)} / ${num(m.player_assists)}`,
+        number.format(num(m.net_worth)), duration(num(m.match_duration_s)), date.format(num(m.start_time) * 1000),
+        link(`?id=${id}&match=${num(m.match_id)}`, `${t.open} #${num(m.match_id)}`),
+      ]))];
+    }, t.loadingHistory);
+    return [profile, rank, el('h2', {}, t.heroes), top, el('h2', {}, t.recentMatches), history];
+  }
+
+  function match(matchId: string, id: number | null) {
+    return [
+      ...(id ? [el('p', {}, link(`?id=${id}`, `← ${t.back}`))] : []),
+      el('h2', {}, `${t.match} #${matchId}`),
+      block(async () => {
+        const info = (await get(`/v1/matches/${matchId}/metadata`, 60)).match_info;
+        const players: any[] = info.players;
+        const names = new Map<number, string>();
+        const ids = players.map((p) => num(p.account_id)).filter(Boolean);
+        // Names are a nicety: the tables still work without them.
+        for (const p of await get(`/v1/players/steam?account_ids=${ids.join(',')}`).catch(() => [])) names.set(p.account_id, String(p.personaname));
+        const teams = [0, 1].flatMap((team) => [
+          el('h3', {}, `${t.team} ${team + 1} (${info.winning_team === team ? t.won : t.lost})`),
+          table([t.player, t.hero, t.kdaCol, t.souls, t.items], players.filter((p) => p.team === team).map((p) => [
+            el('span', {}, ...(p.account_id ? [link(`?id=${num(p.account_id)}`, names.get(p.account_id) || `#${num(p.account_id)}`)] : ['—']),
+              ...(p.account_id === id ? [el('strong', {}, ` (${t.viewing})`)] : [])),
+            heroCell(p.hero_id), `${num(p.kills)} / ${num(p.deaths)} / ${num(p.assists)}`, number.format(num(p.net_worth)),
+            el('div', { class: 'build' }, ...finalItems(p.items, items).map((i: any) =>
+              el('a', { href: `${siteRoot}items/#${items[i].slug}` }, image(items[i].image, 32, items[i].name)))),
+          ])),
+        ]);
+        return [el('p', { class: 't-meta' }, `${date.format(num(info.start_time) * 1000)} · ${duration(num(info.duration_s))}`), ...teams];
+      }),
+    ];
+  }
+
+  function render() {
+    const params = new URLSearchParams(location.search);
+    const id = accountId(params.get('id'));
+    const matchId = params.get('match')?.match(/^\d{1,12}$/)?.[0];
+    const query = params.get('q')?.trim();
+    input.value = query ?? '';
+    view.replaceChildren(...(matchId ? match(matchId, id) : id ? player(id) : query ? search(query) : landing()));
+  }
+
+  function go(query: string) {
+    history.pushState(null, '', query);
+    render();
+    view.focus({ preventScroll: true });
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const query = input.value.trim();
+    if (!query) return;
+    const id = accountId(query);
+    go(id ? `?id=${id}` : `?q=${encodeURIComponent(query)}`);
+  });
+  view.addEventListener('click', (e) => {
+    const a = (e.target as Element).closest('a[data-go]');
+    if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    go(a.getAttribute('href')!);
+    scrollTo(0, 0);
+  });
+  addEventListener('popstate', render);
+  render();
+</script>
+
+<style>
+  form { display: flex; gap: var(--space-2); max-width: var(--article-max); }
+  input { flex: 1; min-width: 0; min-height: 44px; padding: 0 var(--space-3); font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-control); }
+  #view:focus { outline: none; }
+  /* The view is built by script, so its rules cannot be scoped. */
+  #view :global(.players) { list-style: none; padding: 0; display: grid; gap: var(--space-2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+  #view :global(.players a) { display: flex; align-items: center; gap: var(--space-3); height: 100%; padding: var(--space-3); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); color: var(--text); text-decoration: none; }
+  #view :global(.players a:hover) { border-color: var(--accent); }
+  #view :global(.players a > span) { display: grid; min-width: 0; overflow-wrap: anywhere; }
+  #view :global(.who) { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; }
+  #view :global(.profile) { display: flex; gap: var(--space-4); margin-top: var(--space-6); }
+  #view :global(.profile h2) { margin: 0; overflow-wrap: anywhere; }
+  #view :global(.profile p) { margin: 0; }
+  #view :global(img) { flex: none; border-radius: var(--space-1); object-fit: contain; }
+  #view :global(td) { vertical-align: middle; white-space: nowrap; }
+  #view :global(td a) { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; }
+  #view :global(.build) { display: flex; flex-wrap: wrap; gap: var(--space-1); min-width: 13rem; }
+  #view :global(.build a) { min-width: 44px; justify-content: center; }
+  #view :global(.win) { color: var(--vitality); font-weight: 700; }
+  #view :global(.loss) { color: var(--danger); font-weight: 700; }
+</style>

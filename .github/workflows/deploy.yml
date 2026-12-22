@@ -34,7 +34,8 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   build:
     needs: data
-    if: ${{ !cancelled() && (needs.data.result == 'success' || needs.data.result == 'skipped') }}
+    # A failed data fetch still deploys the committed data (the run stays red).
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     permissions:
       contents: read

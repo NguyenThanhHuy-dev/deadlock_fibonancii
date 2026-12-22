@@ -6,8 +6,9 @@ import { base, navFor } from '../components/nav';
 import meta from '../data/meta.json';
 import { langs, ui, type Lang } from '../i18n';
 
-interface Props { lang: Lang; title: string; path: string }
-const { lang, title, path } = Astro.props;
+// altPath: where the language toggle goes when the other language has no page at `path`.
+interface Props { lang: Lang; title: string; path: string; altPath?: string }
+const { lang, title, path, altPath = path } = Astro.props;
 const t = ui[lang];
 const nav = navFor(lang);
 const section = path.split('/')[0];
@@ -50,7 +51,7 @@ const home = `${base}/${lang}/`;
         </button>
         <div class="lang" role="group" aria-label={t.language}>
           {(['vi', 'en'] as const).map((l) => (
-            <a href={`${base}/${l}/${path}`} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={ui[l].languageName}>{l.toUpperCase()}</a>
+            <a href={`${base}/${l}/${l === lang ? path : altPath}`} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={ui[l].languageName}>{l.toUpperCase()}</a>
           ))}
         </div>
         <button type="button" class="btn menu-button" data-menu aria-label={t.menu} aria-haspopup="dialog"><Icon name="menu" /></button>

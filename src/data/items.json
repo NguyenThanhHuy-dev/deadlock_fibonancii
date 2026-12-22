@@ -1,6 +1,7 @@
 [
   {
     "slug": "close-quarters",
+    "id": 1342610602,
     "name": "Close Quarters",
     "slot": "weapon",
     "tier": 1,
@@ -26,6 +27,7 @@
   },
   {
     "slug": "extended-magazine",
+    "id": 1548066885,
     "name": "Extended Magazine",
     "slot": "weapon",
     "tier": 1,
@@ -47,6 +49,7 @@
   },
   {
     "slug": "extra-charge",
+    "id": 3776945997,
     "name": "Extra Charge",
     "slot": "spirit",
     "tier": 1,
@@ -68,6 +71,7 @@
   },
   {
     "slug": "extra-health",
+    "id": 3633614685,
     "name": "Extra Health",
     "slot": "vitality",
     "tier": 1,
@@ -85,6 +89,7 @@
   },
   {
     "slug": "extra-regen",
+    "id": 2829638276,
     "name": "Extra Regen",
     "slot": "vitality",
     "tier": 1,
@@ -106,6 +111,7 @@
   },
   {
     "slug": "extra-spirit",
+    "id": 968099481,
     "name": "Extra Spirit",
     "slot": "spirit",
     "tier": 1,
@@ -123,6 +129,7 @@
   },
   {
     "slug": "extra-stamina",
+    "id": 4139877411,
     "name": "Extra Stamina",
     "slot": "vitality",
     "tier": 1,
@@ -144,6 +151,7 @@
   },
   {
     "slug": "golden-goose-egg",
+    "id": 2462046703,
     "name": "Golden Goose Egg",
     "slot": "spirit",
     "tier": 1,
@@ -173,6 +181,7 @@
   },
   {
     "slug": "grit",
+    "id": 1672893796,
     "name": "Grit",
     "slot": "vitality",
     "tier": 1,
@@ -202,6 +211,7 @@
   },
   {
     "slug": "headshot-booster",
+    "id": 2010028405,
     "name": "Headshot Booster",
     "slot": "weapon",
     "tier": 1,
@@ -227,6 +237,7 @@
   },
   {
     "slug": "healing-rite",
+    "id": 1710079648,
     "name": "Healing Rite",
     "slot": "vitality",
     "tier": 1,
@@ -260,6 +271,7 @@
   },
   {
     "slug": "high-velocity-rounds",
+    "id": 3077079169,
     "name": "High-Velocity Rounds",
     "slot": "weapon",
     "tier": 1,
@@ -281,6 +293,7 @@
   },
   {
     "slug": "melee-lifesteal",
+    "id": 1437614329,
     "name": "Melee Lifesteal",
     "slot": "vitality",
     "tier": 1,
@@ -306,6 +319,7 @@
   },
   {
     "slug": "monster-rounds",
+    "id": 1009965641,
     "name": "Monster Rounds",
     "slot": "weapon",
     "tier": 1,
@@ -331,6 +345,7 @@
   },
   {
     "slug": "mystic-burst",
+    "id": 1998374645,
     "name": "Mystic Burst",
     "slot": "spirit",
     "tier": 1,
@@ -352,6 +367,7 @@
   },
   {
     "slug": "mystic-expansion",
+    "id": 754480263,
     "name": "Mystic Expansion",
     "slot": "spirit",
     "tier": 1,
@@ -369,6 +385,7 @@
   },
   {
     "slug": "mystic-regeneration",
+    "id": 1439347412,
     "name": "Mystic Regeneration",
     "slot": "spirit",
     "tier": 1,
@@ -394,6 +411,7 @@
   },
   {
     "slug": "rapid-rounds",
+    "id": 668299740,
     "name": "Rapid Rounds",
     "slot": "weapon",
     "tier": 1,
@@ -411,6 +429,7 @@
   },
   {
     "slug": "rebuttal",
+    "id": 4204808176,
     "name": "Rebuttal",
     "slot": "vitality",
     "tier": 1,
@@ -448,6 +467,7 @@
   },
   {
     "slug": "restorative-shot",
+    "id": 3862866912,
     "name": "Restorative Shot",
     "slot": "weapon",
     "tier": 1,
@@ -477,6 +497,7 @@
   },
   {
     "slug": "rusted-barrel",
+    "id": 2922054143,
     "name": "Rusted Barrel",
     "slot": "spirit",
     "tier": 1,
@@ -518,6 +539,7 @@
   },
   {
     "slug": "spirit-strike",
+    "id": 465043967,
     "name": "Spirit Strike",
     "slot": "spirit",
     "tier": 1,
@@ -547,6 +569,7 @@
   },
   {
     "slug": "sprint-boots",
+    "id": 3399065363,
     "name": "Sprint Boots",
     "slot": "vitality",
     "tier": 1,
@@ -568,6 +591,7 @@
   },
   {
     "slug": "active-reload",
+    "id": 381961617,
     "name": "Active Reload",
     "slot": "weapon",
     "tier": 2,
@@ -605,6 +629,7 @@
   },
   {
     "slug": "arcane-surge",
+    "id": 1150006784,
     "name": "Arcane Surge",
     "slot": "spirit",
     "tier": 2,
@@ -644,6 +669,7 @@
   },
   {
     "slug": "battle-vest",
+    "id": 1235347618,
     "name": "Battle Vest",
     "slot": "vitality",
     "tier": 2,
@@ -673,6 +699,7 @@
   },
   {
     "slug": "bullet-lifesteal",
+    "id": 499683006,
     "name": "Bullet Lifesteal",
     "slot": "vitality",
     "tier": 2,
@@ -698,6 +725,7 @@
   },
   {
     "slug": "bullet-resist-shredder",
+    "id": 2971868509,
     "name": "Bullet Resist Shredder",
     "slot": "spirit",
     "tier": 2,
@@ -727,6 +755,7 @@
   },
   {
     "slug": "cold-front",
+    "id": 1976391348,
     "name": "Cold Front",
     "slot": "spirit",
     "tier": 2,
@@ -764,6 +793,7 @@
   },
   {
     "slug": "compress-cooldown",
+    "id": 380806748,
     "name": "Compress Cooldown",
     "slot": "spirit",
     "tier": 2,
@@ -781,6 +811,7 @@
   },
   {
     "slug": "debuff-reducer",
+    "id": 1047818222,
     "name": "Debuff Reducer",
     "slot": "vitality",
     "tier": 2,
@@ -802,6 +833,7 @@
   },
   {
     "slug": "duration-extender",
+    "id": 2951612397,
     "name": "Duration Extender",
     "slot": "spirit",
     "tier": 2,
@@ -819,6 +851,7 @@
   },
   {
     "slug": "enchanter-s-emblem",
+    "id": 3970837787,
     "name": "Enchanter's Emblem",
     "slot": "vitality",
     "tier": 2,
@@ -848,6 +881,7 @@
   },
   {
     "slug": "enduring-speed",
+    "id": 2447176615,
     "name": "Enduring Speed",
     "slot": "vitality",
     "tier": 2,
@@ -875,6 +909,7 @@
   },
   {
     "slug": "fleetfoot",
+    "id": 3403085434,
     "name": "Fleetfoot",
     "slot": "weapon",
     "tier": 2,
@@ -916,6 +951,7 @@
   },
   {
     "slug": "guardian-ward",
+    "id": 857669956,
     "name": "Guardian Ward",
     "slot": "vitality",
     "tier": 2,
@@ -959,6 +995,7 @@
   },
   {
     "slug": "healbane",
+    "id": 2603935618,
     "name": "Healbane",
     "slot": "vitality",
     "tier": 2,
@@ -988,6 +1025,7 @@
   },
   {
     "slug": "healing-booster",
+    "id": 2566692615,
     "name": "Healing Booster",
     "slot": "vitality",
     "tier": 2,
@@ -1009,6 +1047,7 @@
   },
   {
     "slug": "improved-spirit",
+    "id": 7409189,
     "name": "Improved Spirit",
     "slot": "spirit",
     "tier": 2,
@@ -1032,6 +1071,7 @@
   },
   {
     "slug": "intensifying-magazine",
+    "id": 2407033488,
     "name": "Intensifying Magazine",
     "slot": "weapon",
     "tier": 2,
@@ -1057,6 +1097,7 @@
   },
   {
     "slug": "kinetic-dash",
+    "id": 3977876567,
     "name": "Kinetic Dash",
     "slot": "weapon",
     "tier": 2,
@@ -1092,6 +1133,7 @@
   },
   {
     "slug": "long-range",
+    "id": 3331811235,
     "name": "Long Range",
     "slot": "weapon",
     "tier": 2,
@@ -1121,6 +1163,7 @@
   },
   {
     "slug": "melee-charge",
+    "id": 26002154,
     "name": "Melee Charge",
     "slot": "weapon",
     "tier": 2,
@@ -1154,6 +1197,7 @@
   },
   {
     "slug": "mystic-shot",
+    "id": 395867183,
     "name": "Mystic Shot",
     "slot": "weapon",
     "tier": 2,
@@ -1179,6 +1223,7 @@
   },
   {
     "slug": "mystic-slow",
+    "id": 1102081447,
     "name": "Mystic Slow",
     "slot": "spirit",
     "tier": 2,
@@ -1212,6 +1257,7 @@
   },
   {
     "slug": "mystic-vulnerability",
+    "id": 2081037738,
     "name": "Mystic Vulnerability",
     "slot": "spirit",
     "tier": 2,
@@ -1237,6 +1283,7 @@
   },
   {
     "slug": "opening-rounds",
+    "id": 2064029594,
     "name": "Opening Rounds",
     "slot": "weapon",
     "tier": 2,
@@ -1268,6 +1315,7 @@
   },
   {
     "slug": "quicksilver-reload",
+    "id": 84321454,
     "name": "Quicksilver Reload",
     "slot": "spirit",
     "tier": 2,
@@ -1297,6 +1345,7 @@
   },
   {
     "slug": "reactive-barrier",
+    "id": 1644605047,
     "name": "Reactive Barrier",
     "slot": "vitality",
     "tier": 2,
@@ -1328,6 +1377,7 @@
   },
   {
     "slug": "recharging-rush",
+    "id": 1763073141,
     "name": "Recharging Rush",
     "slot": "weapon",
     "tier": 2,
@@ -1361,6 +1411,7 @@
   },
   {
     "slug": "restorative-locket",
+    "id": 2059712766,
     "name": "Restorative Locket",
     "slot": "vitality",
     "tier": 2,
@@ -1394,6 +1445,7 @@
   },
   {
     "slug": "return-fire",
+    "id": 3361075077,
     "name": "Return Fire",
     "slot": "vitality",
     "tier": 2,
@@ -1427,6 +1479,7 @@
   },
   {
     "slug": "slowing-bullets",
+    "id": 393974127,
     "name": "Slowing Bullets",
     "slot": "weapon",
     "tier": 2,
@@ -1456,6 +1509,7 @@
   },
   {
     "slug": "slowing-hex",
+    "id": 1813726886,
     "name": "Slowing Hex",
     "slot": "spirit",
     "tier": 2,
@@ -1493,6 +1547,7 @@
   },
   {
     "slug": "spirit-lifesteal",
+    "id": 876563814,
     "name": "Spirit Lifesteal",
     "slot": "vitality",
     "tier": 2,
@@ -1518,6 +1573,7 @@
   },
   {
     "slug": "spirit-sap",
+    "id": 1219329868,
     "name": "Spirit Sap",
     "slot": "spirit",
     "tier": 2,
@@ -1555,6 +1611,7 @@
   },
   {
     "slug": "spirit-shielding",
+    "id": 112198670,
     "name": "Spirit Shielding",
     "slot": "vitality",
     "tier": 2,
@@ -1598,6 +1655,7 @@
   },
   {
     "slug": "spirit-shredder",
+    "id": 1144549437,
     "name": "Spirit Shredder",
     "slot": "weapon",
     "tier": 2,
@@ -1623,6 +1681,7 @@
   },
   {
     "slug": "split-shot",
+    "id": 3647584222,
     "name": "Split Shot",
     "slot": "weapon",
     "tier": 2,
@@ -1660,6 +1719,7 @@
   },
   {
     "slug": "stalker",
+    "id": 98582110,
     "name": "Stalker",
     "slot": "weapon",
     "tier": 2,
@@ -1705,6 +1765,7 @@
   },
   {
     "slug": "suppressor",
+    "id": 1925087134,
     "name": "Suppressor",
     "slot": "spirit",
     "tier": 2,
@@ -1734,6 +1795,7 @@
   },
   {
     "slug": "swift-striker",
+    "id": 4104549924,
     "name": "Swift Striker",
     "slot": "weapon",
     "tier": 2,
@@ -1757,6 +1819,7 @@
   },
   {
     "slug": "titanic-magazine",
+    "id": 2356412290,
     "name": "Titanic Magazine",
     "slot": "weapon",
     "tier": 2,
@@ -1780,6 +1843,7 @@
   },
   {
     "slug": "trophy-collector",
+    "id": 3074274290,
     "name": "Trophy Collector",
     "slot": "vitality",
     "tier": 2,
@@ -1823,6 +1887,7 @@
   },
   {
     "slug": "weakening-headshot",
+    "id": 1770441818,
     "name": "Weakening Headshot",
     "slot": "weapon",
     "tier": 2,
@@ -1848,6 +1913,7 @@
   },
   {
     "slug": "weapon-shielding",
+    "id": 805079544,
     "name": "Weapon Shielding",
     "slot": "vitality",
     "tier": 2,
@@ -1891,6 +1957,7 @@
   },
   {
     "slug": "alchemical-fire",
+    "id": 1932939246,
     "name": "Alchemical Fire",
     "slot": "weapon",
     "tier": 3,
@@ -1932,6 +1999,7 @@
   },
   {
     "slug": "ballistic-enchantment",
+    "id": 3294954488,
     "name": "Ballistic Enchantment",
     "slot": "weapon",
     "tier": 3,
@@ -1967,6 +2035,7 @@
   },
   {
     "slug": "berserker",
+    "id": 1414319208,
     "name": "Berserker",
     "slot": "weapon",
     "tier": 3,
@@ -2000,6 +2069,7 @@
   },
   {
     "slug": "blood-tribute",
+    "id": 989206714,
     "name": "Blood Tribute",
     "slot": "weapon",
     "tier": 3,
@@ -2041,6 +2111,7 @@
   },
   {
     "slug": "bullet-resilience",
+    "id": 3140772621,
     "name": "Bullet Resilience",
     "slot": "vitality",
     "tier": 3,
@@ -2066,6 +2137,7 @@
   },
   {
     "slug": "burst-fire",
+    "id": 2739107182,
     "name": "Burst Fire",
     "slot": "weapon",
     "tier": 3,
@@ -2105,6 +2177,7 @@
   },
   {
     "slug": "counterspell",
+    "id": 1414025773,
     "name": "Counterspell",
     "slot": "vitality",
     "tier": 3,
@@ -2150,6 +2223,7 @@
   },
   {
     "slug": "cultist-sacrifice",
+    "id": 709540378,
     "name": "Cultist Sacrifice",
     "slot": "weapon",
     "tier": 3,
@@ -2197,6 +2271,7 @@
   },
   {
     "slug": "decay",
+    "id": 3144988365,
     "name": "Decay",
     "slot": "spirit",
     "tier": 3,
@@ -2238,6 +2313,7 @@
   },
   {
     "slug": "disarming-hex",
+    "id": 2061878743,
     "name": "Disarming Hex",
     "slot": "spirit",
     "tier": 3,
@@ -2277,6 +2353,7 @@
   },
   {
     "slug": "dispel-magic",
+    "id": 3731635960,
     "name": "Dispel Magic",
     "slot": "vitality",
     "tier": 3,
@@ -2310,6 +2387,7 @@
   },
   {
     "slug": "escalating-resilience",
+    "id": 2463960640,
     "name": "Escalating Resilience",
     "slot": "weapon",
     "tier": 3,
@@ -2349,6 +2427,7 @@
   },
   {
     "slug": "express-shot",
+    "id": 690458959,
     "name": "Express Shot",
     "slot": "weapon",
     "tier": 3,
@@ -2392,6 +2471,7 @@
   },
   {
     "slug": "fortitude",
+    "id": 3585132399,
     "name": "Fortitude",
     "slot": "vitality",
     "tier": 3,
@@ -2423,6 +2503,7 @@
   },
   {
     "slug": "fury-trance",
+    "id": 1409190604,
     "name": "Fury Trance",
     "slot": "vitality",
     "tier": 3,
@@ -2470,6 +2551,7 @@
   },
   {
     "slug": "greater-expansion",
+    "id": 1193964439,
     "name": "Greater Expansion",
     "slot": "spirit",
     "tier": 3,
@@ -2493,6 +2575,7 @@
   },
   {
     "slug": "headhunter",
+    "id": 4053935515,
     "name": "Headhunter",
     "slot": "weapon",
     "tier": 3,
@@ -2536,6 +2619,7 @@
   },
   {
     "slug": "healing-nova",
+    "id": 2956256701,
     "name": "Healing Nova",
     "slot": "vitality",
     "tier": 3,
@@ -2575,6 +2659,7 @@
   },
   {
     "slug": "heroic-aura",
+    "id": 2108215830,
     "name": "Heroic Aura",
     "slot": "weapon",
     "tier": 3,
@@ -2620,6 +2705,7 @@
   },
   {
     "slug": "hollow-point",
+    "id": 2678489038,
     "name": "Hollow Point",
     "slot": "weapon",
     "tier": 3,
@@ -2653,6 +2739,7 @@
   },
   {
     "slug": "hunter-s-aura",
+    "id": 2481177645,
     "name": "Hunter's Aura",
     "slot": "weapon",
     "tier": 3,
@@ -2686,6 +2773,7 @@
   },
   {
     "slug": "knockdown",
+    "id": 1254091416,
     "name": "Knockdown",
     "slot": "spirit",
     "tier": 3,
@@ -2711,6 +2799,7 @@
   },
   {
     "slug": "lifestrike",
+    "id": 1252627263,
     "name": "Lifestrike",
     "slot": "vitality",
     "tier": 3,
@@ -2754,6 +2843,7 @@
   },
   {
     "slug": "majestic-leap",
+    "id": 600033864,
     "name": "Majestic Leap",
     "slot": "vitality",
     "tier": 3,
@@ -2787,6 +2877,7 @@
   },
   {
     "slug": "metal-skin",
+    "id": 1378931225,
     "name": "Metal Skin",
     "slot": "vitality",
     "tier": 3,
@@ -2824,6 +2915,7 @@
   },
   {
     "slug": "point-blank",
+    "id": 2095565695,
     "name": "Point Blank",
     "slot": "weapon",
     "tier": 3,
@@ -2863,6 +2955,7 @@
   },
   {
     "slug": "radiant-regeneration",
+    "id": 2947183272,
     "name": "Radiant Regeneration",
     "slot": "spirit",
     "tier": 3,
@@ -2906,6 +2999,7 @@
   },
   {
     "slug": "rapid-recharge",
+    "id": 787198704,
     "name": "Rapid Recharge",
     "slot": "spirit",
     "tier": 3,
@@ -2937,6 +3031,7 @@
   },
   {
     "slug": "rescue-beam",
+    "id": 1804594021,
     "name": "Rescue Beam",
     "slot": "vitality",
     "tier": 3,
@@ -2976,6 +3071,7 @@
   },
   {
     "slug": "shadow-weave",
+    "id": 1798666702,
     "name": "Shadow Weave",
     "slot": "weapon",
     "tier": 3,
@@ -3027,6 +3123,7 @@
   },
   {
     "slug": "sharpshooter",
+    "id": 2152872419,
     "name": "Sharpshooter",
     "slot": "weapon",
     "tier": 3,
@@ -3075,6 +3172,7 @@
   },
   {
     "slug": "silence-wave",
+    "id": 619484391,
     "name": "Silence Wave",
     "slot": "spirit",
     "tier": 3,
@@ -3104,6 +3202,7 @@
   },
   {
     "slug": "spirit-rend",
+    "id": 4075861416,
     "name": "Spirit Rend",
     "slot": "weapon",
     "tier": 3,
@@ -3147,6 +3246,7 @@
   },
   {
     "slug": "spirit-resilience",
+    "id": 2163598980,
     "name": "Spirit Resilience",
     "slot": "vitality",
     "tier": 3,
@@ -3172,6 +3272,7 @@
   },
   {
     "slug": "spirit-snatch",
+    "id": 3190916303,
     "name": "Spirit Snatch",
     "slot": "spirit",
     "tier": 3,
@@ -3215,6 +3316,7 @@
   },
   {
     "slug": "stamina-mastery",
+    "id": 334300056,
     "name": "Stamina Mastery",
     "slot": "vitality",
     "tier": 3,
@@ -3242,6 +3344,7 @@
   },
   {
     "slug": "superior-cooldown",
+    "id": 3261353684,
     "name": "Superior Cooldown",
     "slot": "spirit",
     "tier": 3,
@@ -3265,6 +3368,7 @@
   },
   {
     "slug": "superior-duration",
+    "id": 2717651715,
     "name": "Superior Duration",
     "slot": "spirit",
     "tier": 3,
@@ -3288,6 +3392,7 @@
   },
   {
     "slug": "surge-of-power",
+    "id": 1292979587,
     "name": "Surge of Power",
     "slot": "spirit",
     "tier": 3,
@@ -3323,6 +3428,7 @@
   },
   {
     "slug": "tankbuster",
+    "id": 2121044373,
     "name": "Tankbuster",
     "slot": "spirit",
     "tier": 3,
@@ -3354,6 +3460,7 @@
   },
   {
     "slug": "tesla-bullets",
+    "id": 811521119,
     "name": "Tesla Bullets",
     "slot": "weapon",
     "tier": 3,
@@ -3387,6 +3494,7 @@
   },
   {
     "slug": "torment-pulse",
+    "id": 395944548,
     "name": "Torment Pulse",
     "slot": "spirit",
     "tier": 3,
@@ -3420,6 +3528,7 @@
   },
   {
     "slug": "toxic-bullets",
+    "id": 3696726732,
     "name": "Toxic Bullets",
     "slot": "weapon",
     "tier": 3,
@@ -3449,6 +3558,7 @@
   },
   {
     "slug": "veil-walker",
+    "id": 865958998,
     "name": "Veil Walker",
     "slot": "vitality",
     "tier": 3,
@@ -3486,6 +3596,7 @@
   },
   {
     "slug": "warp-stone",
+    "id": 3270001687,
     "name": "Warp Stone",
     "slot": "vitality",
     "tier": 3,
@@ -3515,6 +3626,7 @@
   },
   {
     "slug": "weighted-shots",
+    "id": 3791587546,
     "name": "Weighted Shots",
     "slot": "weapon",
     "tier": 3,
@@ -3562,6 +3674,7 @@
   },
   {
     "slug": "arctic-blast",
+    "id": 3812615317,
     "name": "Arctic Blast",
     "slot": "spirit",
     "tier": 4,
@@ -3597,6 +3710,7 @@
   },
   {
     "slug": "armor-piercer",
+    "id": 673001892,
     "name": "Armor Piercer",
     "slot": "weapon",
     "tier": 4,
@@ -3624,6 +3738,7 @@
   },
   {
     "slug": "boundless-spirit",
+    "id": 2519598785,
     "name": "Boundless Spirit",
     "slot": "spirit",
     "tier": 4,
@@ -3655,6 +3770,7 @@
   },
   {
     "slug": "capacitor",
+    "id": 710436191,
     "name": "Capacitor",
     "slot": "weapon",
     "tier": 4,
@@ -3710,6 +3826,7 @@
   },
   {
     "slug": "cheat-death",
+    "id": 3361811174,
     "name": "Cheat Death",
     "slot": "vitality",
     "tier": 4,
@@ -3747,6 +3864,7 @@
   },
   {
     "slug": "colossus",
+    "id": 2407781327,
     "name": "Colossus",
     "slot": "vitality",
     "tier": 4,
@@ -3802,6 +3920,7 @@
   },
   {
     "slug": "crippling-headshot",
+    "id": 3884003354,
     "name": "Crippling Headshot",
     "slot": "weapon",
     "tier": 4,
@@ -3837,6 +3956,7 @@
   },
   {
     "slug": "crushing-fists",
+    "id": 800008313,
     "name": "Crushing Fists",
     "slot": "weapon",
     "tier": 4,
@@ -3892,6 +4012,7 @@
   },
   {
     "slug": "cursed-relic",
+    "id": 2617435668,
     "name": "Cursed Relic",
     "slot": "spirit",
     "tier": 4,
@@ -3921,6 +4042,7 @@
   },
   {
     "slug": "divine-barrier",
+    "id": 1662311306,
     "name": "Divine Barrier",
     "slot": "vitality",
     "tier": 4,
@@ -3964,6 +4086,7 @@
   },
   {
     "slug": "diviner-s-kevlar",
+    "id": 2820116164,
     "name": "Diviner's Kevlar",
     "slot": "vitality",
     "tier": 4,
@@ -4001,6 +4124,7 @@
   },
   {
     "slug": "echo-shard",
+    "id": 630839635,
     "name": "Echo Shard",
     "slot": "spirit",
     "tier": 4,
@@ -4026,6 +4150,7 @@
   },
   {
     "slug": "escalating-exposure",
+    "id": 3005970438,
     "name": "Escalating Exposure",
     "slot": "spirit",
     "tier": 4,
@@ -4065,6 +4190,7 @@
   },
   {
     "slug": "ethereal-shift",
+    "id": 2533252781,
     "name": "Ethereal Shift",
     "slot": "spirit",
     "tier": 4,
@@ -4102,6 +4228,7 @@
   },
   {
     "slug": "focus-lens",
+    "id": 2142980412,
     "name": "Focus Lens",
     "slot": "spirit",
     "tier": 4,
@@ -4145,6 +4272,7 @@
   },
   {
     "slug": "frenzy",
+    "id": 339443430,
     "name": "Frenzy",
     "slot": "weapon",
     "tier": 4,
@@ -4190,6 +4318,7 @@
   },
   {
     "slug": "glass-cannon",
+    "id": 365620721,
     "name": "Glass Cannon",
     "slot": "weapon",
     "tier": 4,
@@ -4215,6 +4344,7 @@
   },
   {
     "slug": "healing-tempo",
+    "id": 1427630806,
     "name": "Healing Tempo",
     "slot": "vitality",
     "tier": 4,
@@ -4258,6 +4388,7 @@
   },
   {
     "slug": "indomitable",
+    "id": 951866250,
     "name": "Indomitable",
     "slot": "vitality",
     "tier": 4,
@@ -4297,6 +4428,7 @@
   },
   {
     "slug": "infuser",
+    "id": 1797283378,
     "name": "Infuser",
     "slot": "vitality",
     "tier": 4,
@@ -4344,6 +4476,7 @@
   },
   {
     "slug": "inhibitor",
+    "id": 2037039379,
     "name": "Inhibitor",
     "slot": "vitality",
     "tier": 4,
@@ -4381,6 +4514,7 @@
   },
   {
     "slug": "juggernaut",
+    "id": 1250307611,
     "name": "Juggernaut",
     "slot": "vitality",
     "tier": 4,
@@ -4420,6 +4554,7 @@
   },
   {
     "slug": "leech",
+    "id": 865846625,
     "name": "Leech",
     "slot": "vitality",
     "tier": 4,
@@ -4456,6 +4591,7 @@
   },
   {
     "slug": "lightning-scroll",
+    "id": 493591231,
     "name": "Lightning Scroll",
     "slot": "spirit",
     "tier": 4,
@@ -4491,6 +4627,7 @@
   },
   {
     "slug": "lucky-shot",
+    "id": 1396247347,
     "name": "Lucky Shot",
     "slot": "weapon",
     "tier": 4,
@@ -4516,6 +4653,7 @@
   },
   {
     "slug": "magic-carpet",
+    "id": 2800629741,
     "name": "Magic Carpet",
     "slot": "spirit",
     "tier": 4,
@@ -4561,6 +4699,7 @@
   },
   {
     "slug": "mercurial-magnum",
+    "id": 3919289022,
     "name": "Mercurial Magnum",
     "slot": "spirit",
     "tier": 4,
@@ -4604,6 +4743,7 @@
   },
   {
     "slug": "mystic-reverb",
+    "id": 3577481646,
     "name": "Mystic Reverb",
     "slot": "spirit",
     "tier": 4,
@@ -4645,6 +4785,7 @@
   },
   {
     "slug": "phantom-strike",
+    "id": 1371725689,
     "name": "Phantom Strike",
     "slot": "vitality",
     "tier": 4,
@@ -4686,6 +4827,7 @@
   },
   {
     "slug": "plated-armor",
+    "id": 3491236900,
     "name": "Plated Armor",
     "slot": "vitality",
     "tier": 4,
@@ -4711,6 +4853,7 @@
   },
   {
     "slug": "refresher",
+    "id": 677738769,
     "name": "Refresher",
     "slot": "spirit",
     "tier": 4,
@@ -4728,6 +4871,7 @@
   },
   {
     "slug": "ricochet",
+    "id": 2480592370,
     "name": "Ricochet",
     "slot": "weapon",
     "tier": 4,
@@ -4757,6 +4901,7 @@
   },
   {
     "slug": "scourge",
+    "id": 2417568017,
     "name": "Scourge",
     "slot": "spirit",
     "tier": 4,
@@ -4802,6 +4947,7 @@
   },
   {
     "slug": "silencer",
+    "id": 1113837674,
     "name": "Silencer",
     "slot": "weapon",
     "tier": 4,
@@ -4835,6 +4981,7 @@
   },
   {
     "slug": "siphon-bullets",
+    "id": 1282141666,
     "name": "Siphon Bullets",
     "slot": "vitality",
     "tier": 4,
@@ -4868,6 +5015,7 @@
   },
   {
     "slug": "spellbreaker",
+    "id": 1955841979,
     "name": "Spellbreaker",
     "slot": "vitality",
     "tier": 4,
@@ -4907,6 +5055,7 @@
   },
   {
     "slug": "spellslinger",
+    "id": 2221211450,
     "name": "Spellslinger",
     "slot": "weapon",
     "tier": 4,
@@ -4940,6 +5089,7 @@
   },
   {
     "slug": "spirit-burn",
+    "id": 343572757,
     "name": "Spirit Burn",
     "slot": "spirit",
     "tier": 4,
@@ -4981,6 +5131,7 @@
   },
   {
     "slug": "spiritual-overflow",
+    "id": 2226497419,
     "name": "Spiritual Overflow",
     "slot": "weapon",
     "tier": 4,
@@ -5032,6 +5183,7 @@
   },
   {
     "slug": "transcendent-cooldown",
+    "id": 915014646,
     "name": "Transcendent Cooldown",
     "slot": "spirit",
     "tier": 4,
@@ -5059,6 +5211,7 @@
   },
   {
     "slug": "unstoppable",
+    "id": 3357231760,
     "name": "Unstoppable",
     "slot": "vitality",
     "tier": 4,
@@ -5090,6 +5243,7 @@
   },
   {
     "slug": "vampiric-burst",
+    "id": 1055679805,
     "name": "Vampiric Burst",
     "slot": "vitality",
     "tier": 4,
@@ -5141,6 +5295,7 @@
   },
   {
     "slug": "vortex-web",
+    "id": 1152158042,
     "name": "Vortex Web",
     "slot": "spirit",
     "tier": 4,
@@ -5188,6 +5343,7 @@
   },
   {
     "slug": "witchmail",
+    "id": 3028234315,
     "name": "Witchmail",
     "slot": "vitality",
     "tier": 4,
@@ -5221,6 +5377,7 @@
   },
   {
     "slug": "celestial-blessing",
+    "id": 3729138568,
     "name": "Celestial Blessing",
     "slot": "vitality",
     "tier": 5,
@@ -5254,6 +5411,7 @@
   },
   {
     "slug": "cloak-of-opportunity",
+    "id": 3523480953,
     "name": "Cloak of Opportunity",
     "slot": "vitality",
     "tier": 5,
@@ -5287,6 +5445,7 @@
   },
   {
     "slug": "electric-slippers",
+    "id": 1825399334,
     "name": "Electric Slippers",
     "slot": "vitality",
     "tier": 5,
@@ -5328,6 +5487,7 @@
   },
   {
     "slug": "eternal-gift",
+    "id": 230297145,
     "name": "Eternal Gift",
     "slot": "vitality",
     "tier": 5,
@@ -5353,6 +5513,7 @@
   },
   {
     "slug": "frostbite-charm",
+    "id": 2068250483,
     "name": "Frostbite Charm",
     "slot": "spirit",
     "tier": 5,
@@ -5382,6 +5543,7 @@
   },
   {
     "slug": "haunting-shot",
+    "id": 3568217437,
     "name": "Haunting Shot",
     "slot": "weapon",
     "tier": 5,
@@ -5427,6 +5589,7 @@
   },
   {
     "slug": "infinite-rounds",
+    "id": 3269957497,
     "name": "Infinite Rounds",
     "slot": "weapon",
     "tier": 5,
@@ -5452,6 +5615,7 @@
   },
   {
     "slug": "mystic-conduit",
+    "id": 4050602737,
     "name": "Mystic Conduit",
     "slot": "spirit",
     "tier": 5,
@@ -5497,6 +5661,7 @@
   },
   {
     "slug": "mystical-piano",
+    "id": 2054088113,
     "name": "Mystical Piano",
     "slot": "spirit",
     "tier": 5,
@@ -5522,6 +5687,7 @@
   },
   {
     "slug": "nullification-burst",
+    "id": 3949773228,
     "name": "Nullification Burst",
     "slot": "vitality",
     "tier": 5,
@@ -5559,6 +5725,7 @@
   },
   {
     "slug": "omnicharge-signet",
+    "id": 424779525,
     "name": "Omnicharge Signet",
     "slot": "spirit",
     "tier": 5,
@@ -5592,6 +5759,7 @@
   },
   {
     "slug": "prism-blast",
+    "id": 1132564516,
     "name": "Prism Blast",
     "slot": "spirit",
     "tier": 5,
@@ -5617,6 +5785,7 @@
   },
   {
     "slug": "runed-gauntlets",
+    "id": 64550694,
     "name": "Runed Gauntlets",
     "slot": "weapon",
     "tier": 5,
@@ -5654,6 +5823,7 @@
   },
   {
     "slug": "seraphim-wings",
+    "id": 1736094134,
     "name": "Seraphim Wings",
     "slot": "vitality",
     "tier": 5,
@@ -5687,6 +5857,7 @@
   },
   {
     "slug": "shadow-strike",
+    "id": 2319629810,
     "name": "Shadow Strike",
     "slot": "vitality",
     "tier": 5,
@@ -5728,6 +5899,7 @@
   },
   {
     "slug": "shrink-ray",
+    "id": 4121584236,
     "name": "Shrink Ray",
     "slot": "spirit",
     "tier": 5,
@@ -5765,6 +5937,7 @@
   },
   {
     "slug": "unstable-concoction",
+    "id": 1558545403,
     "name": "Unstable Concoction",
     "slot": "spirit",
     "tier": 5,

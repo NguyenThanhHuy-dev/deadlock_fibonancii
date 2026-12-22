@@ -2,6 +2,9 @@
 import { getCollection } from 'astro:content';
 import Icon from '../../components/Icon.astro';
 import { base, navFor } from '../../components/nav';
+import PostCards from '../../components/PostCards.astro';
+import { getPosts } from '../../components/posts';
+import { postUi } from '../../i18n/posts';
 import meta from '../../data/meta.json';
 import DataSource from '../../layouts/DataSource.astro';
 import Base from '../../layouts/Base.astro';
@@ -13,6 +16,7 @@ const lang = Astro.params.lang as Lang;
 const t = ui[lang];
 const guides = new Map((await getCollection('guides', (g) => g.id.startsWith(`${lang}/`)))
   .map((g) => [g.id.split('/')[1], g.data]));
+const posts = (await getPosts(lang)).slice(0, 3);
 const groups = navFor(lang).filter((g) => g.key !== 'updates');
 ---
 <Base lang={lang} title={t.siteName} path="">
@@ -51,6 +55,11 @@ const groups = navFor(lang).filter((g) => g.key !== 'updates');
       </section>
     ))}
   </div>
+  <section aria-labelledby="posts">
+    <h2 id="posts">{t.posts}</h2>
+    <PostCards lang={lang} posts={posts} />
+    <p><a class="btn" href={`${base}/${lang}/posts/`}>{postUi[lang].all}</a></p>
+  </section>
   <DataSource lang={lang} />
 </Base>
 

@@ -1,0 +1,69 @@
+---
+import builds from '../data/builds.json';
+import items from '../data/items.json';
+import meta from '../data/meta.json';
+import type { Lang } from '../i18n';
+import { buildsUi } from '../i18n/builds';
+import { count } from '../i18n/meta';
+
+interface Props { lang: Lang; slug: string }
+type Build = {
+  id: number; name: string; author: string; favorites: number; weekly: number; updated: string; english: boolean;
+  categories: { name: string; preset?: string; optional: boolean; items: { slug: string; sell?: boolean }[] }[];
+};
+
+const { lang, slug } = Astro.props;
+const t = buildsUi[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const bySlug = new Map(items.map((i) => [i.slug, i]));
+const list = (builds.heroes as Record<string, Build[]>)[slug] ?? [];
+
+// Items at least two builds list outside optional groups.
+const uses = new Map<string, number>();
+for (const b of list)
+  for (const s of new Set(b.categories.filter((c) => !c.optional).flatMap((c) => c.items.map((i) => i.slug)))) uses.set(s, (uses.get(s) ?? 0) + 1);
+const common = [...uses].filter(([s, n]) => n >= 2 && bySlug.has(s)).sort((a, b) => b[1] - a[1]).slice(0, 12);
+const dates = list.map((b) => b.updated).sort();
+---
+<section>
+  <h2 id="builds">{t.title}</h2>
+  <p>{t.caveat}</p>
+  <p class="sources">{t.source} <a href={meta.source}>api.deadlock-api.com</a>. {t.picked.replace('{days}', String(builds.days))} {t.gap}{dates.length > 0 && <> <strong>{t.age.replace('{from}', dates[0]).replace('{to}', dates.at(-1)!)}</strong></>}</p>
+  {list.length === 0 && <p>{t.none}</p>}
+  {common.length > 0 && (
+    <h3>{t.common}</h3>
+    <ul class="items">{common.map(([s, n]) => (
+      <li><a href={`${base}/${lang}/items/#${s}`}><img src={bySlug.get(s)!.image} alt="" width="32" height="32" loading="lazy" /><span lang="en">{bySlug.get(s)!.name}</span><span class="t-meta">{n}/{list.length}</span></a></li>
+    ))}</ul>
+  )}
+  <div class="list">
+    {list.map((b) => (
+      <details class="card">
+        <summary>
+          <strong dir="auto">{b.name}</strong>
+          <span class="t-meta">
+            {b.author && <>{`${t.by} `}<bdi>{b.author}</bdi> · </>}{t.favorites}: {count(lang, b.favorites)}{b.weekly > 0 && <> · {t.weekly}: {count(lang, b.weekly)}</>} · {t.updated}: <time datetime={b.updated}>{b.updated}</time> · {t.id}: {b.id}{!b.english && <> · {t.otherLang}</>}
+          </span>
+          {b.updated < meta.patch.date && <span class="warn">⚠ {t.stale} (<time datetime={meta.patch.date}>{meta.patch.date}</time>)</span>}
+        </summary>
+        {b.categories.map((c) => (
+          <h3 dir="auto">{c.preset ? t[c.preset as 'early' | 'mid' | 'late'] : c.name || t.unnamed}{c.optional && <span class="t-meta"> ({t.optional})</span>}</h3>
+          <ul class="items">{c.items.filter((i) => bySlug.has(i.slug)).map((i) => (
+            <li><a href={`${base}/${lang}/items/#${i.slug}`}><img src={bySlug.get(i.slug)!.image} alt="" width="32" height="32" loading="lazy" /><span lang="en">{bySlug.get(i.slug)!.name}</span>{i.sell && <span class="t-meta">({t.sell})</span>}</a></li>
+          ))}</ul>
+        ))}
+      </details>
+    ))}
+  </div>
+</section>
+
+<style>
+  .items { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+  .items a { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: var(--space-1) var(--space-2); font-size: var(--fs-ui); line-height: 1.45; text-decoration: none; border: 1px solid var(--border); border-radius: var(--radius-control); }
+  .items img { flex: none; object-fit: contain; }
+  .list { display: grid; gap: var(--space-3); margin-top: var(--space-4); }
+  details { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  summary { cursor: pointer; min-height: 44px; }
+  summary span { display: block; }
+  .warn { color: var(--danger); font-size: var(--fs-meta); line-height: 1.5; }
+</style>
