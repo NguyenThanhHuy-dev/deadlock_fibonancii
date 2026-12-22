@@ -1,6 +1,6 @@
 ---
 title: "Mốc thời gian trong trận"
-summary: "Phút nào có gì trên bản đồ, và bao lâu thì hồi lại."
+summary: "Thời điểm xuất hiện và chu kỳ tái xuất hiện của các mục tiêu trên bản đồ."
 order: 3
 checked: 2026-12-22
 sources:
@@ -27,17 +27,17 @@ Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve
 | 5:00 | Bridge buff, bãi quái vừa |
 | 6:00 | Mở Zipline Boost |
 | 8:00 | Bãi quái khó, Sinner's Sacrifice |
-| 10:00 | Soul Urn đầu tiên (York). Buff vĩnh viễn mạnh hơn |
+| 10:00 | Soul Urn đầu tiên (York). Buff chỉ số vĩnh viễn mạnh hơn |
 | 11:00 (±1 phút) | Unstable Rift đầu tiên |
-| 12:00 | Guardian hết giảm sát thương |
-| 18:00 | Walker hết giảm sát thương |
+| 12:00 | Guardian mất hiệu ứng giảm sát thương |
+| 18:00 | Walker mất hiệu ứng giảm sát thương |
 | 20:00 | Lính ra 25 giây một đợt |
 | 30:00 | Buff vĩnh viễn lên bậc cao nhất |
 | 35:00 | Lính ra 20 giây một đợt, lính thêm 50% máu |
 
-## Hồi lại
+## Thời gian tái xuất hiện
 
-| Thứ gì | Bao lâu |
+| Đối tượng | Thời gian tái xuất hiện |
 |---|---|
 | Bãi quái dễ | 1:25 sau khi dọn sạch |
 | Bãi quái vừa | 4:40 sau khi dọn sạch |
@@ -46,7 +46,7 @@ Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve
 | Thùng gỗ / Buff Container | 2:45 / 3:00 |
 | Healing Snack | 2:00 |
 | Bridge buff | Mỗi 5:00 |
-| Soul Urn | Mỗi 5 phút, luân phiên hai đường cánh. Lùi lại nếu bình đang được vác |
+| Soul Urn | Mỗi 5 phút, luân phiên hai đường bên. Lùi lại nếu bình đang được vác |
 | Unstable Rift | Khoảng 7 phút (±1) sau khi kết thúc |
 | Mid-Boss | 7:00 sau lần chết đầu, 6:00 sau lần hai, các lần sau 5:00 |
 

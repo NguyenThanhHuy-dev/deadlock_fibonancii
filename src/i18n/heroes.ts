@@ -8,8 +8,8 @@ export const heroUi = {
     jumpSections: 'On this page', noDescription: 'The source has no description.', brawl: 'Street Brawl only',
   },
   vi: {
-    heroSearch: 'Tìm tướng', itemSearch: 'Tìm trang bị', anyLevel: 'Mọi độ khó', anyPrice: 'Mọi giá', clear: 'Xóa lọc', remove: 'Bỏ lọc',
-    emptyTitle: 'Không tìm thấy kết quả', emptyHint: 'Đổi hoặc bỏ bớt điều kiện lọc ở trên.', jumpAbilities: 'Đến kỹ năng',
-    jumpSections: 'Trong trang này', noDescription: 'Chưa có mô tả từ nguồn.', brawl: 'Chỉ có ở Street Brawl',
+    heroSearch: 'Tướng, kỹ năng', itemSearch: 'Tìm trang bị', anyLevel: 'Mọi độ khó', anyPrice: 'Mọi mức giá', clear: 'Xóa bộ lọc', remove: 'Bỏ bộ lọc',
+    emptyTitle: 'Không có kết quả', emptyHint: 'Đổi hoặc bỏ bớt điều kiện lọc ở trên.', jumpAbilities: 'Đến phần kỹ năng',
+    jumpSections: 'Nội dung trang', noDescription: 'Chưa có mô tả từ nguồn.', brawl: 'Chỉ có ở Street Brawl',
   },
 } satisfies Record<Lang, Record<string, string>>;

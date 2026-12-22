@@ -1,6 +1,6 @@
 ---
-title: "Khắc chế hồi máu: nên mua item anti-heal nào"
-summary: "Sáu item làm giảm hồi máu của địch. Chọn theo cách bạn gây sát thương."
+title: "Khắc chế hồi máu: chọn trang bị giảm hồi máu (anti-heal)"
+summary: "Sáu trang bị giảm lượng hồi máu của địch, lựa chọn theo lối gây sát thương của bạn."
 topic: counter
 date: 2026-12-22
 author: "Deadlock Guide"
@@ -22,37 +22,37 @@ sources:
 
 ## Các lựa chọn
 
-| Item | Giá | Tab shop | Incoming Healing | Cách kích hoạt |
+| Trang bị | Giá | Nhánh trang bị | Lượng hồi máu nhận được | Cách kích hoạt |
 | --- | --- | --- | --- | --- |
-| Healbane | 1600 | Vitality | -35% trong 8s | gây spirit damage |
-| Toxic Bullets | 3200 | Weapon | -40% | đạn tích dần thành bleed (4s) |
-| Decay | 3200 | Spirit | -55% trong 12s | active, tầm cast 20m, cooldown 30s |
-| Crippling Headshot | 6400 | Weapon | -40% trong 12s | bắn trúng headshot |
-| Inhibitor | 6400 | Vitality | -40% trong 5s | đạn tích dần, kèm giảm 30% sát thương của địch |
-| Spirit Burn | 6400 | Spirit | -70% trong 7s | gây 500 spirit damage trong 5s; mỗi địch 20s một lần |
+| Healbane | 1600 | Vitality | -35% trong 8 giây | gây sát thương Spirit |
+| Toxic Bullets | 3200 | Weapon | -40% | đạn tích hiệu ứng chảy máu (4 giây) |
+| Decay | 3200 | Spirit | -55% trong 12 giây | kích hoạt, tầm thi triển 20 m, hồi chiêu 30 giây |
+| Crippling Headshot | 6400 | Weapon | -40% trong 12 giây | bắn trúng đầu |
+| Inhibitor | 6400 | Vitality | -40% trong 5 giây | đạn tích dần, kèm giảm 30% sát thương của địch |
+| Spirit Burn | 6400 | Spirit | -70% trong 7 giây | gây 500 sát thương Spirit trong 5 giây; hồi chiêu riêng từng mục tiêu: 20 giây |
 
 ## Ai nên mua cái nào (gợi ý)
 
-- **Hero dùng skill, đầu trận:** Healbane. Rẻ nhất, và bạn được hồi máu (170, tăng theo Boon) nếu hero địch chết khi đang dính hiệu ứng.
-- **Hero bắn súng:** Toxic Bullets. Còn rút máu theo phần trăm Max Health.
-- **Chỉ một tên địch hồi máu nhiều:** Decay. Dùng khi hắn bắt đầu hồi.
-- **Aim tốt, cuối trận:** Crippling Headshot, giảm cả Bullet Resist và Spirit Resist của mục tiêu.
-- **Địch có damage dealer đang xanh và cũng hồi máu:** Inhibitor.
-- **Hero dồn spirit damage, cuối trận:** Spirit Burn.
+- **Tướng thiên về kỹ năng, đầu trận:** Healbane. Rẻ nhất, và bạn được hồi máu (170, tăng theo Boon) nếu tướng địch chết khi đang dính hiệu ứng.
+- **Tướng thiên về bắn súng:** Toxic Bullets. Còn rút máu theo phần trăm máu tối đa.
+- **Một mục tiêu địch hồi máu mạnh:** Decay. Dùng khi mục tiêu bắt đầu hồi máu.
+- **Ngắm bắn chính xác, cuối trận:** Crippling Headshot, giảm cả kháng đạn và kháng Spirit của mục tiêu.
+- **Địch có chủ lực gây sát thương đang vượt trội và hồi máu mạnh:** Inhibitor.
+- **Tướng dồn sát thương Spirit, cuối trận:** Spirit Burn.
 
 ## Khi nào mua (gợi ý)
 
-Mua khi việc hồi máu đang quyết định combat: địch sống sót nhờ lifesteal, item hồi máu hoặc skill hồi máu. Nếu đối thủ cùng lane cứ hồi lại liên tục thì mua Healbane sớm cũng hợp lý.
+Mua khi khả năng hồi máu quyết định kết quả giao tranh: đối thủ sống sót nhờ hút máu, trang bị hồi máu hoặc kỹ năng hồi máu. Nếu đối thủ cùng đường cứ hồi lại liên tục thì mua Healbane sớm cũng hợp lý.
 
 ## Cộng dồn
 
-- Các nguồn khác nhau nhân với nhau: hai hiệu ứng -40% thì địch còn 0.6 x 0.6 = 36% lượng hồi.
-- Cùng một item thì bản thứ hai không cộng thêm khi bản đầu còn tác dụng. Riêng Healbane là ngoại lệ: Healbane của nhiều người cộng dồn, hiệu quả giảm dần.
-- Vì vậy trong team, mua các loại anti-heal khác nhau thường lợi hơn mua trùng.
+- Các nguồn khác nhau nhân với nhau: hai hiệu ứng -40% thì địch còn 0.6 x 0.6 = 36% lượng hồi máu.
+- Cùng một trang bị thì bản thứ hai không cộng thêm khi bản đầu còn tác dụng. Riêng Healbane là ngoại lệ: Healbane của nhiều người cộng dồn, hiệu quả giảm dần.
+- Vì vậy trong đội, mua các trang bị giảm hồi máu khác nhau thường lợi hơn mua trùng.
 
-Địch có thể đáp lại bằng Leech (6400), item giảm tác dụng của hiệu ứng giảm hồi máu lên họ.
+Địch có thể đáp lại bằng Leech (6400), trang bị giảm tác dụng của hiệu ứng giảm hồi máu lên họ.
 
 ## Mức độ chắc chắn
 
-- Số liệu item: **dữ liệu game** (bản build 2026-12-20). Giá trị của Toxic Bullets, Crippling Headshot, Decay, cách cộng dồn Healbane và thời lượng Spirit Burn còn có trong patch notes **chính thức** (2026-10-30, 11-04, 11-26).
-- Các nguồn khác nhau nhân với nhau, và bản thứ hai của cùng item không cộng thêm: **chỉ có wiki** (trang sửa trong tháng 2026-12).
+- Số liệu trang bị: **dữ liệu game** (bản build 2026-12-20). Giá trị của Toxic Bullets, Crippling Headshot, Decay, cách cộng dồn Healbane và thời lượng Spirit Burn còn có trong patch notes **chính thức** (2026-10-30, 11-04, 11-26).
+- Các nguồn khác nhau nhân với nhau, và bản thứ hai của cùng trang bị không cộng thêm: **chỉ có wiki** (trang sửa trong tháng 2026-12).

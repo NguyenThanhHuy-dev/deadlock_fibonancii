@@ -1,6 +1,6 @@
 ---
-title: "Macro: làm gì và lúc nào"
-summary: "Đi đường, giữa trận, mục tiêu và cách chơi khi thua tiền."
+title: "Macro: nên làm gì và khi nào"
+summary: "Đi đường, giữa trận, kiểm soát mục tiêu và cách chơi khi thua thiệt về Souls."
 order: 2
 checked: 2026-12-22
 sources:
@@ -18,42 +18,42 @@ sources:
     url: https://deadlock.wiki/Soul_Urn
 ---
 
-Macro là các quyết định trên bản đồ: farm ở đâu, khi nào rời đường, ăn mục tiêu nào.
+Macro là cách ra quyết định trên toàn bản đồ: farm (kiếm Souls) ở đâu, khi nào đảo đường và ưu tiên mục tiêu nào.
 
 ## Giai đoạn đi đường (laning)
 
 Giai đoạn này kết thúc khi khoảng một nửa số Guardian trên bản đồ đã bị phá.
 
-- Tiêu hết souls khởi điểm trước khi rời nhà.
+- Dùng Souls khởi điểm để mua trang bị nếu đủ tiền trước khi rời căn cứ.
 - Đứng sau lính phe mình. Lính hứng đạn thay bạn.
-- Giữ và deny orb quan trọng hơn đuổi theo mạng.
-- **Ưu thế đợt lính (wave priority):** đẩy lính trước, rồi mới ăn bãi quái, lấy bridge buff hoặc đi gank. Về kịp trước đợt lính sau.
-- Đầu trận, máu là tài nguyên chính. Cấu rỉa khi chiêu của mình đã hồi và địch đang mải last-hit.
+- Ưu tiên bảo toàn Souls của mình và deny quả cầu Souls của địch hơn việc truy đuổi để lấy mạng.
+- **Ưu tiên đẩy lính (wave priority):** xử lý đợt lính trước khi farm quái rừng, lấy buff cầu hoặc đảo đường gank. Quay lại đường trước đợt lính tiếp theo.
+- Đầu trận, máu là tài nguyên chính. Cấu rỉa khi kỹ năng đã hồi và đối thủ đang tập trung last hit (kết liễu lính).
 
 ## Giữa trận
 
-- Giữ **uptime**: lúc nào cũng farm, đẩy đường hoặc tạo áp lực. Đi lang thang là mất tiền.
-- Carry farm để sớm đạt power spike. Tướng cơ động hoặc khống chế thì đi bắt carry địch.
-- Đẩy đường giúp zipline phe mình vươn xa hơn và lấy mất chỗ farm của địch.
-- Thắng giao tranh thì phải đổi thành lợi thế: Walker, Soul Urn, Unstable Rift hoặc Mid-Boss. Xong thì đi mua đồ.
+- Tận dụng thời gian hiệu quả (uptime): liên tục farm, đẩy đường hoặc tạo áp lực. Di chuyển không có mục đích sẽ khiến bạn mất Souls.
+- Carry (tướng chủ lực) nên farm để sớm đạt ngưỡng sức mạnh (power spike). Tướng cơ động hoặc có khống chế nên tìm cơ hội bắt chủ lực địch.
+- Đẩy đường giúp tuyến Zipline của đội vươn xa hơn và thu hẹp khu vực farm an toàn của địch.
+- Sau khi thắng giao tranh, hãy tận dụng lợi thế để lấy mục tiêu: Walker, Soul Urn, Unstable Rift hoặc Mid-Boss. Sau đó trở về mua trang bị.
 
 ## Mục tiêu
 
-| Mục tiêu | Giá trị |
+| Mục tiêu | Lợi ích |
 |---|---|
-| Guardian | Mở đường. Đóng side shop địch ở đường đó |
-| Walker | Đội được thêm một ô trang bị |
-| Soul Urn | Souls và buff vĩnh viễn cho người vác bình. Địch có thể deny |
-| Unstable Rift | Đội thắng được souls và một đợt Rift Troopers |
-| Mid-Boss | Rơi tinh thể Rejuvenator: chết thì hồi sinh tại chỗ |
+| Guardian | Mở đường. Đóng Side Shop địch ở đường đó |
+| Walker | Cả đội mở thêm một ô trang bị |
+| Soul Urn | Souls và buff chỉ số vĩnh viễn cho người giao bình. Địch có thể tranh cướp phần thưởng |
+| Unstable Rift | Đội thắng được Souls và một đợt Rift Troopers |
+| Mid-Boss | Rơi tinh thể Rejuvenator: cho phép hồi sinh tại chỗ khi bị hạ gục |
 
-Đừng để chết khi Mid-Boss đang có hoặc sắp xuất hiện. Thời gian hồi sinh dài dần theo trận, nên chết càng muộn càng đắt.
+Hạn chế bị hạ gục khi Mid-Boss đang xuất hiện hoặc sắp xuất hiện. Thời gian hồi sinh dài dần theo trận, nên mỗi lần bị hạ gục ở cuối trận đều phải trả giá lớn hơn.
 
-## Mua đồ khắc chế
+## Mua trang bị khắc chế
 
-Xem thứ gì thật sự giết bạn: sát thương súng, sát thương spirit hay khống chế. Mua đồ thủ đúng nguồn đó, đừng mua chung chung.
+Xác định nguyên nhân khiến bạn bị hạ gục: sát thương vũ khí, sát thương Spirit hay khống chế. Chọn trang bị phòng thủ phù hợp thay vì mua dàn trải.
 
-## Khi đang thua tiền
+## Khi thua thiệt về Souls
 
 - Chơi an toàn gần Guardian của mình và farm ở đó.
-- Cơ chế gỡ gạc (comeback) cho đội yếu thế thêm souls từ lính, quái và các mục tiêu.
+- Cơ chế cân bằng khi bị dẫn trước (comeback) cho đội yếu thế thêm Souls từ lính, quái và các mục tiêu.

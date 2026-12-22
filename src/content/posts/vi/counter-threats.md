@@ -1,6 +1,6 @@
 ---
-title: "Khắc chế mối đe dọa: đang chết vì gì thì mua gì"
-summary: "Item phòng thủ và khống chế để đối phó weapon damage cao, spirit burst, crowd control, hero cơ động hoặc hero channel skill."
+title: "Trang bị khắc chế: chọn theo mối đe dọa"
+summary: "Trang bị phòng thủ và khống chế giúp đối phó với sát thương vũ khí cao, dồn sát thương Spirit, khống chế mạnh, tướng cơ động hoặc tướng có kỹ năng duy trì."
 topic: counter
 date: 2026-12-22
 author: "Deadlock Guide"
@@ -16,52 +16,52 @@ sources:
     url: https://github.com/SteamDatabase/GameTracking-Deadlock
 ---
 
-Trước hết xem màn hình khi chết và item của địch. Mua để chống đúng thứ đang giết bạn. Các lựa chọn dưới đây là gợi ý.
+Trước hết, xem thống kê sát thương khi bị hạ gục và trang bị của địch. Mua trang bị để khắc chế đúng nguyên nhân khiến bạn bị hạ. Các lựa chọn dưới đây là gợi ý.
 
-## Weapon damage cao
+## Sát thương vũ khí cao
 
-| Item | Giá | Tác dụng |
+| Trang bị | Giá | Tác dụng |
 | --- | --- | --- |
-| Weapon Shielding | 1600 | có Barrier khi ăn nhiều weapon damage, +18% Bullet Resist |
-| Return Fire | 1600 | active: trả lại một phần sát thương cho kẻ tấn công |
-| Bullet Resilience | 3200 | thêm Bullet Resist khi máu dưới 50% |
-| Metal Skin | 3200 | active: miễn nhiễm đạn 5s, nhưng đi chậm hơn |
-| Disarming Hex | 3200 | active: disarm một địch trong 4.25s |
-| Plated Armor | 6400 | có tỉ lệ làm lệch đạn hoặc chặn hiệu ứng on-hit |
+| Weapon Shielding | 1600 | nhận lá chắn khi chịu nhiều sát thương vũ khí, +18% kháng đạn |
+| Return Fire | 1600 | kích hoạt: trả lại một phần sát thương cho kẻ tấn công |
+| Bullet Resilience | 3200 | thêm kháng đạn khi máu dưới 50% |
+| Metal Skin | 3200 | kích hoạt: miễn nhiễm đạn 5 giây, nhưng đi chậm hơn |
+| Disarming Hex | 3200 | kích hoạt: tước vũ khí một kẻ địch trong 4.25 giây |
+| Plated Armor | 6400 | có tỉ lệ làm chệch đạn hoặc chặn hiệu ứng khi đạn trúng |
 
-Bắt đầu bằng Weapon Shielding. Nếu chỉ một carry bắn súng gây rắc rối thì lên Metal Skin hoặc Disarming Hex.
+Bắt đầu bằng Weapon Shielding. Nếu chỉ một chủ lực bắn súng gây rắc rối thì lên Metal Skin hoặc Disarming Hex.
 
-## Spirit burst
+## Dồn sát thương Spirit
 
-| Item | Giá | Tác dụng |
+| Trang bị | Giá | Tác dụng |
 | --- | --- | --- |
-| Spirit Shielding | 1600 | có Barrier khi ăn nhiều spirit damage, +15% Spirit Resist |
-| Spirit Resilience | 3200 | thêm Spirit Resist khi máu dưới 50% |
-| Spellbreaker | 6400 | giảm mạnh đòn spirit lớn tiếp theo |
-| Ethereal Shift | 6400 | active: bất tử trong 4s |
+| Spirit Shielding | 1600 | nhận lá chắn khi chịu nhiều sát thương Spirit, +15% kháng Spirit |
+| Spirit Resilience | 3200 | thêm kháng Spirit khi máu dưới 50% |
+| Spellbreaker | 6400 | giảm mạnh lần nhận sát thương Spirit lớn tiếp theo |
+| Ethereal Shift | 6400 | kích hoạt: miễn nhiễm sát thương và hiệu ứng bất lợi trong 4 giây |
 
-## Crowd control
+## Khống chế
 
-| Item | Giá | Tác dụng |
+| Trang bị | Giá | Tác dụng |
 | --- | --- | --- |
-| Debuff Reducer | 1600 | +25% Debuff Resist |
-| Reactive Barrier | 1600 | có Barrier khi bị stun, chain, immobilize, sleep hoặc silence |
-| Dispel Magic | 3200 | active: xóa debuff không phải từ ultimate; không dùng được khi đang stun hoặc sleep |
-| Unstoppable | 6400 | active: miễn nhiễm stun, silence, sleep, root, disarm; phải bấm trước khi bị stun |
-| Indomitable | 6400 | tự giải stun, chain, immobilize, sleep, silence hoặc fear tiếp theo |
+| Debuff Reducer | 1600 | +25% kháng hiệu ứng |
+| Reactive Barrier | 1600 | nhận lá chắn khi bị choáng, xích, trói chân, ngủ hoặc câm lặng |
+| Dispel Magic | 3200 | kích hoạt: giải trừ hiệu ứng bất lợi không đến từ chiêu cuối; không dùng được khi bị choáng hoặc ngủ |
+| Unstoppable | 6400 | kích hoạt: miễn nhiễm choáng, câm lặng, ngủ, trói chân và tước vũ khí; cần dùng trước khi bị choáng |
+| Indomitable | 6400 | tự động giải trừ lần choáng, xích, trói chân, ngủ, câm lặng hoặc hoảng sợ tiếp theo |
 
-## Hero cơ động
+## Tướng cơ động
 
-- **Slowing Bullets** (1600): đạn làm chậm và rút ngắn dash.
-- **Slowing Hex** (1600): làm chậm, silence item và skill di chuyển. Không ảnh hưởng việc dùng stamina.
-- **Knockdown** (3200): stun sau 2s, lâu hơn nếu mục tiêu đang trên không.
+- **Slowing Bullets** (1600): đạn làm chậm và rút ngắn quãng đường lướt.
+- **Slowing Hex** (1600): làm chậm, vô hiệu hóa trang bị kích hoạt và kỹ năng di chuyển. Không ngăn sử dụng thể lực.
+- **Knockdown** (3200): làm choáng sau 2 giây, lâu hơn nếu mục tiêu đang trên không.
 
-## Hero channel skill
+## Tướng có kỹ năng duy trì
 
-Chỉ interrupt mới hủy được skill đang channel. **Stun có interrupt**: Knockdown dùng được, nhưng phải cast sớm vì trễ 2s. **Cursed Relic** (6400) interrupt, silence và disarm cùng lúc. Silence, sleep và root **không** dừng được channel đã bắt đầu, nên Silence Wave không hủy được.
+Chỉ hiệu ứng **ngắt kỹ năng (Interrupt)** mới dừng được kỹ năng đang duy trì (channeling). **Choáng có thể ngắt kỹ năng:** Knockdown dùng được, nhưng cần kích hoạt sớm vì có độ trễ 2 giây. **Cursed Relic** (6400) đồng thời ngắt kỹ năng, câm lặng và tước vũ khí. Câm lặng, ngủ và trói chân **không** ngắt kỹ năng đang duy trì; vì vậy Silence Wave không có tác dụng ngắt.
 
 ## Mức độ chắc chắn
 
-- Hiệu ứng và số liệu item: **dữ liệu game** (bản build 2026-12-20).
-- Silence và sleep không dừng được channel, Cursed Relic có interrupt: **dữ liệu game** (mô tả trong game).
-- Stun ngắt được channel, root thì không: **chỉ có wiki** (2026-12-21).
+- Hiệu ứng và số liệu trang bị: **dữ liệu game** (bản build 2026-12-20).
+- Câm lặng và ngủ không ngắt kỹ năng đang duy trì; Cursed Relic có hiệu ứng ngắt: **dữ liệu game** (mô tả trong game).
+- Choáng ngắt được kỹ năng đang duy trì, trói chân thì không: **chỉ có wiki** (2026-12-21).

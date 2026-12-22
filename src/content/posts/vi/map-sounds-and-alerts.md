@@ -1,6 +1,6 @@
 ---
 title: "Âm thanh và cảnh báo trên bản đồ: điều nào đã xác nhận"
-summary: "Kiểm chứng Bell Tower, Sinner's Sacrifice, Soul Urn, icon tiếng bước chân và đi khom bằng nguồn công khai."
+summary: "Kiểm chứng Bell Tower, Sinner's Sacrifice, Soul Urn, biểu tượng tiếng bước chân và cúi người bằng nguồn công khai."
 topic: fact-check
 date: 2026-12-22
 author: "Deadlock Guide"
@@ -30,29 +30,29 @@ Mỗi điều đều ghi mức bằng chứng: **chính thức** (patch notes c�
 
 ## Phá đồ ở Bell Tower báo cho tất cả mọi người: đúng
 
-- Tiếng chuông nghe được khắp bản đồ. **Dữ liệu game:** âm thanh chuông Chinatown không giới hạn khoảng cách, dài khoảng 14s.
-- Đánh breakables hoặc Sinner's Sacrifice trên đỉnh tháp sẽ làm chuông reo. **Wiki + nguồn độc lập** (wiki, 2026-12-20; Deadlock Handbook, 2026-11-30, trang này cũng dựa một phần vào wiki).
+- Tiếng chuông nghe được khắp bản đồ. **Dữ liệu game:** âm thanh chuông Chinatown không giới hạn khoảng cách, dài khoảng 14 giây.
+- Tấn công vật thể có thể phá hủy (breakables) hoặc Sinner's Sacrifice trên đỉnh tháp sẽ làm chuông reo. **Wiki + nguồn độc lập** (wiki, 2026-12-20; Deadlock Handbook, 2026-11-30, trang này cũng dựa một phần vào wiki).
 - Chuông reo tối đa 30 giây một lần. **Chỉ có wiki.**
 
 ## Sinner's Sacrifice gây tiếng động: đúng, nhưng chỉ ở gần
 
-- **Dữ liệu game:** máy có âm thanh lúc chờ, lúc kích hoạt và lúc bị phá. Tiếng lúc chờ nhỏ dần theo khoảng cách và tắt hẳn ở 2000 đơn vị game (khoảng 51m).
+- **Dữ liệu game:** máy có âm thanh lúc chờ, lúc kích hoạt và lúc bị phá. Tiếng lúc chờ nhỏ dần theo khoảng cách và tắt hẳn ở 2000 đơn vị game (khoảng 51 m).
 - Máy kêu tích tắc sau khi bị đánh và đếm trong minigame Jackpot. **Chỉ có wiki** (2026-11-27).
 - Không thấy nguồn nào nói máy ngoài Bell Tower báo cho cả bản đồ.
 
 ## Soul Urn: cảnh báo và hiển thị trên bản đồ: đúng một phần
 
-- Người ở gần nghe được Urn nói, và tiếng này đã được làm to hơn, xa hơn. **Chính thức** (2026-06-30, 2026-07-09). **Dữ liệu game:** cấu hình giọng của Urn vươn tới 3500 đơn vị (khoảng 89m).
-- Urn nói mỗi 6s. **Chỉ có wiki.**
+- Người ở gần nghe được Urn nói, và tiếng này đã được làm to hơn, xa hơn. **Chính thức** (2026-06-30, 2026-07-09). **Dữ liệu game:** cấu hình giọng của Urn vươn tới 3500 đơn vị (khoảng 89 m).
+- Urn nói mỗi 6 giây. **Chỉ có wiki.**
 - Chỉ cầm Urn thì không còn bị lộ. **Chính thức** (2026-06-30).
-- Khu vực quanh điểm giao làm lộ hero, kể cả người cầm Urn. **Chính thức** (2026-05-22) và **dữ liệu game** (bán kính 20m).
-- Urn không ai nhặt sẽ tự đi sau 3 phút và theo dõi được trên minimap. **Chỉ có wiki** (2026-12-06).
-- Mỗi team thấy gì trên minimap lúc Urn xuất hiện và được nhặt: **chưa kiểm chứng**.
+- Khu vực quanh điểm giao làm lộ tướng, kể cả người cầm Urn. **Chính thức** (2026-05-22) và **dữ liệu game** (bán kính 20 m).
+- Soul Urn không được nhặt sẽ tự di chuyển sau 3 phút và theo dõi được trên bản đồ nhỏ. **Chỉ có wiki** (2026-12-06).
+- Thông tin mỗi đội nhìn thấy trên bản đồ nhỏ lúc Urn xuất hiện và được nhặt: **chưa kiểm chứng**.
 
-## Icon tiếng bước chân: chưa kiểm chứng
+## Biểu tượng tiếng bước chân: chưa kiểm chứng
 
-Không tìm thấy nguồn nói cái gì làm icon hiện ra, hay đồng đội, troopers, breakables có làm hiện không, cũng không thấy file nào trong dữ liệu game đặt tên rõ cho icon này. **Dữ liệu game:** tiếng bước chân có thể bị làm nhỏ, và Stalker giảm 50% khoảng cách nghe thấy bước chân của bạn.
+Không tìm thấy nguồn nói điều kiện khiến biểu tượng xuất hiện, hay đồng đội, lính hoặc vật thể có thể phá hủy có kích hoạt biểu tượng hay không, cũng không thấy file nào trong dữ liệu game đặt tên rõ cho biểu tượng này. **Dữ liệu game:** tiếng bước chân có thể bị làm nhỏ, và Stalker giảm 50% khoảng cách nghe thấy bước chân của bạn.
 
-## Đi khom (crouch) làm mất tiếng bước chân: chưa kiểm chứng
+## Cúi người (crouch) làm mất tiếng bước chân: chưa kiểm chứng
 
 Không tìm thấy nguồn nào nói vậy. Game có trạng thái "bước chân nhỏ đi", nhưng không thấy gì cho biết crouch bật trạng thái đó. Hãy thử cùng một người bạn trước khi dựa vào nó.
