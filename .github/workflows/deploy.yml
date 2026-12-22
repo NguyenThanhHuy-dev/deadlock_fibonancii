@@ -24,6 +24,7 @@ jobs:
         with:
           node-version: 22
       - run: npm run data
+      - run: node scripts/untranslated.mjs
       - id: commit
         run: |
           git add src/data

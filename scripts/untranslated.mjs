@@ -7,4 +7,7 @@ const items = list(load('src/data/items.json'), 'items');
 const vi = load('src/translations/vi.json');
 const texts = [...heroes.flatMap((h) => [h.summary, ...h.abilities.flatMap((a) => [a.description, ...a.stats.map((s) => s.label)])]),
   ...items.flatMap((i) => [i.description, ...i.stats.map((s) => s.label)])];
-console.log(JSON.stringify([...new Set(texts)].filter((t) => t && !vi[t]), null, 1));
+const todo = [...new Set(texts)].filter((t) => t && !vi[t]);
+console.log(JSON.stringify(todo, null, 1));
+// Shows as a yellow annotation on the workflow run.
+if (todo.length && process.env.GITHUB_ACTIONS) console.log(`::warning title=Chưa dịch::Còn ${todo.length} đoạn chưa có tiếng Việt, thêm vào src/translations/vi.json`);
