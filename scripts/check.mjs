@@ -2,7 +2,7 @@
 import assert from 'node:assert';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { search } from '../src/components/search.mjs';
-import { accountId, addRecent, band, finalItems, httpsUrl, kda, lastMatches, outcome, percentile, playstyle, topHeroes } from '../src/components/tracker.mjs';
+import { accountId, addRecent, band, finalItems, httpsUrl, kda, lastMatches, outcome, percentile, playstyle, topHeroes, mergeStats, totals } from '../src/components/tracker.mjs';
 
 const found = (q) => search([{ n: 'Cơ bản', k: 'Đường' }, { n: 'Abrams', k: 'Siphon Life' }], q).map((e) => e.n);
 assert.deepStrictEqual(found('co ban'), ['Cơ bản']); // no diacritics needed
@@ -64,3 +64,8 @@ const tree = { children: [{ type: 'html', value: '<img onerror=x>' }, { type: 'h
   { type: 'link', url: ' java\tscript:x' }, { type: 'link', url: 'https://a.b' }, { type: 'link', url: '../x' }] };
 safeMarkdown()(tree);
 if (JSON.stringify(tree.children.map((n) => n.url ?? n.type)) !== '["text","text","#","https://a.b","../x"]') throw new Error('safe-markdown let something through');
+
+const merged = mergeStats([{ hero_id: 1, matches_played: 3, wins: 2, kills: 6, deaths: 3, assists: 9, networth_per_min: 1000 },
+  { hero_id: 1, matches_played: 1, wins: 0, kills: 2, deaths: 1, assists: 1, networth_per_min: 2000 }]);
+assert.deepStrictEqual(merged, [{ hero_id: 1, matches_played: 4, wins: 2, kills: 8, deaths: 4, assists: 10, networth_per_min: 1250 }]);
+assert.deepStrictEqual(totals(merged), { matches: 4, wins: 2, kills: 8, deaths: 4, assists: 10 });

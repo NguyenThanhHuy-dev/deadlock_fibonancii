@@ -30,7 +30,7 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
 </Base>
 
 <script>
-  import { accountId, addRecent, band, finalItems, httpsUrl, kda, lastMatches, matchCount, MIN_MATCHES, outcome, playstyle, topHeroes } from '../../../components/tracker.mjs';
+  import { accountId, addRecent, band, finalItems, httpsUrl, kda, lastMatches, matchCount, MIN_MATCHES, outcome, playstyle, topHeroes, mergeStats, totals } from '../../../components/tracker.mjs';
 
   const API = 'https://api.deadlock-api.com';
   const STORE = 'tracker:recent';
@@ -245,14 +245,40 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
       const label = rankLabel(ranks, num(r.badge));
       return [el('p', { class: 'who' }, image(label.image, 64), el('strong', {}, `${t.rank}: ${label.name}`))];
     });
-    const top = block(async () => {
-      const stats = topHeroes(await get(`/v1/players/hero-stats?account_ids=${id}`, 60));
-      if (!stats.length) return empty(t.noData);
-      return [table([t.hero, t.games, t.winRate, 'KDA', t.soulsMin], stats.map((s: any) => [
-        heroCell(s.hero_id), number.format(num(s.matches_played)), percent.format(num(s.wins) / Math.max(num(s.matches_played), 1)),
-        ratio.format(kda(num(s.kills), num(s.deaths), num(s.assists))), number.format(num(s.networth_per_min)),
-      ]))];
-    });
+    // One mode choice drives the overview figures and the top heroes table. Without game_mode the API returns Standard rules only.
+    const modes = [['all', t.modeAll, ['', '&game_mode=street_brawl']], ['ranked', t.modeRanked, ['&game_mode=normal&match_mode=ranked']],
+      ['standard', t.modeStandard, ['&game_mode=normal&match_mode=unranked']], ['brawl', t.modeBrawl, ['&game_mode=street_brawl']]] as const;
+    const figures = el('div', {});
+    const top = el('div', {});
+    const buttons = modes.map(([key, label]) => el('button', { type: 'button', class: 'btn', 'aria-pressed': 'false' }, label));
+    const show = (at: number) => {
+      buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === at)));
+      const load = async () => mergeStats((await Promise.all(modes[at][2].map((q) => get(`/v1/players/hero-stats?account_ids=${id}${q}`, 60)))).flat());
+      figures.replaceChildren(block(async () => {
+        const sum = totals(await load());
+        if (!sum.matches) return empty(t.noMode);
+        const each = (v: number) => ratio.format(v / sum.matches);
+        return [el('dl', { class: 'figures' }, ...([
+          [t.games, number.format(sum.matches)],
+          [t.winRate, percent.format(sum.wins / sum.matches)],
+          [t.record, `${number.format(sum.wins)} / ${number.format(sum.matches - sum.wins)}`],
+          ['KDA', ratio.format(kda(sum.kills, sum.deaths, sum.assists))],
+          [t.perMatchKda, `${each(sum.kills)} / ${each(sum.deaths)} / ${each(sum.assists)}`],
+        ]).map(([term, value]) => el('div', {}, el('dt', { class: 't-meta' }, term), el('dd', {}, value))))];
+      }));
+      top.replaceChildren(block(async () => {
+        const stats = topHeroes(await load());
+        if (!stats.length) return empty(t.noMode);
+        return [table([t.hero, t.games, t.winRate, 'KDA', t.soulsMin], stats.map((s: any) => [
+          heroCell(s.hero_id), number.format(num(s.matches_played)), percent.format(num(s.wins) / Math.max(num(s.matches_played), 1)),
+          ratio.format(kda(num(s.kills), num(s.deaths), num(s.assists))), number.format(num(s.networth_per_min)),
+        ]))];
+      }));
+    };
+    buttons.forEach((b, i) => b.addEventListener('click', () => show(i)));
+    show(0);
+    const overview = el('section', {}, el('h2', {}, t.overview),
+      el('div', { class: 'modes', role: 'group', 'aria-label': t.overview }, ...buttons), figures, el('p', { class: 't-meta' }, t.overviewNote));
     const history = block(async () => {
       const matches = lastMatches(await get(`/v1/players/${id}/match-history`, 90));
       if (!matches.length) return empty(t.noData);
@@ -263,7 +289,7 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
         link(`?id=${id}&match=${num(m.match_id)}`, `${t.open} #${num(m.match_id)}`),
       ]))];
     }, t.loadingHistory);
-    return [profile, rank, el('div', { class: 'pair' },
+    return [profile, rank, overview, el('div', { class: 'pair' },
       el('section', {}, el('h2', {}, t.playstyle), style(id)),
       el('section', {}, el('h2', {}, t.heroes), top)), el('h2', {}, t.recentMatches), history];
   }
@@ -364,6 +390,13 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
   #view :global(.petal) { fill: var(--band); }
   #view :global(.legend) { display: flex; flex-wrap: wrap; gap: var(--space-4); }
   #view :global(.legend span::before) { content: ''; display: inline-block; width: 0.75em; height: 0.75em; margin-right: var(--space-1); background: var(--band); }
+  #view :global(.modes) { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  #view :global(.modes [aria-pressed='true']) { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+  #view :global(.figures) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: var(--space-2); margin-block: var(--space-4) var(--space-2); }
+  #view :global(.figures div) { padding: var(--space-3); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); }
+  #view :global(.figures dd) { margin: 0; font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  /* Phones: the long K / D / A figure takes a whole row. */
+  @media (max-width: 30rem) { #view :global(.figures div:last-child) { grid-column: 1 / -1; } }
   /* Playstyle beside top heroes on wide screens; each column may shrink so the table scrolls inside it. */
   @media (min-width: 62rem) {
     #view :global(.pair) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8); align-items: start; }

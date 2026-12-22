@@ -81,3 +81,28 @@ export function playstyle(stats, metrics) {
 }
 
 export const band = (pct) => (pct >= 65 ? 'high' : pct >= 40 ? 'mid' : 'low');
+
+/** Hero-stats rows from several modes, one row per hero. Souls per minute is weighted by match count. */
+export function mergeStats(rows) {
+  const by = new Map();
+  for (const r of rows) {
+    const sum = by.get(r.hero_id) ?? { hero_id: r.hero_id, matches_played: 0, wins: 0, kills: 0, deaths: 0, assists: 0, networth_per_min: 0 };
+    const n = Number(r.matches_played) || 0;
+    const total = sum.matches_played + n;
+    if (total) sum.networth_per_min = (sum.networth_per_min * sum.matches_played + (Number(r.networth_per_min) || 0) * n) / total;
+    sum.matches_played = total;
+    for (const k of ['wins', 'kills', 'deaths', 'assists']) sum[k] += Number(r[k]) || 0;
+    by.set(r.hero_id, sum);
+  }
+  return [...by.values()];
+}
+
+/** Totals over hero-stats rows. */
+export function totals(rows) {
+  const t = { matches: 0, wins: 0, kills: 0, deaths: 0, assists: 0 };
+  for (const r of rows) {
+    t.matches += Number(r.matches_played) || 0;
+    for (const k of ['wins', 'kills', 'deaths', 'assists']) t[k] += Number(r[k]) || 0;
+  }
+  return t;
+}
