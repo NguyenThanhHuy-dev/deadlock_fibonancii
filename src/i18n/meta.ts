@@ -14,6 +14,10 @@ export const metaUi = {
     popularItems: 'Popular items', early: 'Early game', mid_: 'Mid game', late: 'Late game',
     counters: 'Hard matchups', synergies: 'Good partners',
     metaNote: 'Standard and Ranked together. Win rates are this hero’s.',
+    against: 'What to buy against {hero}', againstShort: 'Items against',
+    againstCaveat: 'A statistical correlation from real matches, not proof that an item counters this hero. Read the item and decide whether it fits your game.',
+    againstNote: 'Standard and Ranked together, all heroes as buyers. Lift: how much better an item’s win rate holds up against this hero than other items of the same price.',
+    lift: 'Lift', points: 'points',
   },
   vi: {
     tiers: 'Xếp hạng tướng', patches: 'Bản cập nhật', mode: 'Chế độ', rank: 'Bậc xếp hạng',
@@ -28,6 +32,10 @@ export const metaUi = {
     popularItems: 'Trang bị phổ biến', early: 'Đầu trận', mid_: 'Giữa trận', late: 'Cuối trận',
     counters: 'Kèo khó', synergies: 'Đồng đội phối hợp tốt',
     metaNote: 'Gộp chế độ Thường và Xếp hạng. Tỉ lệ thắng là của tướng này.',
+    against: 'Nên mua gì khi đối đầu {hero}', againstShort: 'Trang bị đối phó',
+    againstCaveat: 'Đây là tương quan thống kê từ các trận thật, không phải bằng chứng trang bị khắc chế tướng này. Hãy đọc tác dụng của trang bị và xem có hợp với trận của bạn không.',
+    againstNote: 'Gộp chế độ Thường và Xếp hạng, tính mọi tướng mua. Mức chênh: tỉ lệ thắng của trang bị giữ được tốt hơn bao nhiêu khi đối đầu tướng này, so với các trang bị cùng giá.',
+    lift: 'Mức chênh', points: 'điểm %',
   },
 } satisfies Record<Lang, Record<string, string>>;
 

@@ -36,16 +36,19 @@ const wiki = [
 
   <div class="layout">
     <div class="main">
+      <p class="faction" id="top" lang="en">▲ The Archmother</p>
       <div class="viewport" id="viewport">
         <div class="map">
           <img src={map.image} alt={t.imageAlt} width="1024" height="1024" />
           {entries.map((e, i) => points[e.key].map(([x, y], n) => (
-            <button type="button" class={`pin ${e.group}`} style={`left:${x * 100}%;top:${y * 100}%;--near:${near([x, y]).toFixed(4)}`} data-key={e.key} data-from={e.from}
+            <button type="button" class={`pin ${e.group}`} style={`--x:${x};--y:${y};--near:${near([x, y]).toFixed(4)}`} data-key={e.key} data-from={e.from}
               aria-label={`${i + 1}. ${e.name}`} aria-controls="info" aria-pressed="false" title={e.name}
               tabindex={n ? -1 : undefined} aria-hidden={n ? 'true' : undefined}><span>{i + 1}</span></button>
           )))}
         </div>
       </div>
+      <p class="faction" id="bottom" lang="en">▼ The Hidden King</p>
+      <button type="button" class="btn flip-button" id="flip" aria-pressed="false">⇅ {t.flip}</button>
       <div class="zoom" role="group" aria-label={t.zoom}>
         <button type="button" class="btn" id="out" aria-label={t.zoomOut}>−</button>
         <output id="level" class="t-ui">100%</output>
@@ -105,6 +108,7 @@ const wiki = [
     const time = buttons.find((b) => b.getAttribute('aria-pressed') === 'true')!;
     if (time === buttons.at(-1)) url.searchParams.delete('t'); else url.searchParams.set('t', time.dataset.time!);
     if (selected) url.searchParams.set('p', selected); else url.searchParams.delete('p');
+    if (flipped()) url.searchParams.set('side', 'mother'); else url.searchParams.delete('side');
     history.replaceState(null, '', url);
   }
 
@@ -168,7 +172,26 @@ const wiki = [
     viewport.scrollTop = pin.offsetTop - viewport.clientHeight / 2;
   });
 
+  const map = viewport.querySelector('.map')!;
+  const flip = document.getElementById('flip')!;
+  const flipped = () => map.classList.contains('flip');
+  // Turns the map 180°, so the reader's own base can sit at the bottom like in game.
+  function turn(on: boolean) {
+    map.classList.toggle('flip', on);
+    flip.setAttribute('aria-pressed', String(on));
+    document.getElementById('top')!.textContent = `▲ ${on ? 'The Hidden King' : 'The Archmother'}`;
+    document.getElementById('bottom')!.textContent = `▼ ${on ? 'The Archmother' : 'The Hidden King'}`;
+  }
+  flip.addEventListener('click', () => {
+    const [left, top] = [viewport.scrollLeft, viewport.scrollTop];
+    turn(!flipped());
+    viewport.scrollLeft = viewport.scrollWidth - viewport.clientWidth - left;
+    viewport.scrollTop = viewport.scrollHeight - viewport.clientHeight - top;
+    save();
+  });
+
   const query = new URLSearchParams(location.search);
+  turn(query.get('side') === 'mother');
   const wanted = query.get('p') ?? undefined;
   selected = pins.some((p) => p.dataset.key === wanted) ? wanted : undefined;
   setTime(buttons.find((b) => b.dataset.time === query.get('t')) ?? buttons.at(-1)!);
@@ -191,6 +214,11 @@ const wiki = [
   .viewport { aspect-ratio: 1; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-panel); background: #8b8578; }
   .map { position: relative; width: calc(var(--zoom, 1) * 100%); container-type: inline-size; }
   .map img { display: block; width: 100%; height: auto; }
+  .map.flip img { transform: rotate(180deg); }
+  .pin { left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); }
+  .flip .pin { left: calc((1 - var(--x)) * 100%); top: calc((1 - var(--y)) * 100%); }
+  .faction { margin: var(--space-1) 0; text-align: center; font-size: var(--fs-ui); font-weight: 700; color: var(--accent); }
+  .flip-button { width: 100%; }
   .pin { --size: clamp(24px, calc(var(--near) * 100cqw), 44px); position: absolute; display: grid; place-items: center; width: var(--size); height: var(--size); transform: translate(-50%, -50%); padding: 0; background: none; border: 0; border-radius: 50%; cursor: pointer; }
   .pin span { display: grid; place-items: center; width: clamp(22px, 100%, 30px); aspect-ratio: 1; font: 700 var(--fs-meta)/1 var(--font); color: var(--accent-ink); background: var(--pin); border: 2px solid var(--accent-ink); border-radius: 50%; }
   .pin.area span { border-radius: 4px; }

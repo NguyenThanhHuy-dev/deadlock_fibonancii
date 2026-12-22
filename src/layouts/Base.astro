@@ -33,11 +33,11 @@ const home = `${base}/${lang}/`;
       <div class="bar">
         <a class="brand" href={home}><Icon name="logo" /><span>{t.siteName}</span></a>
         <nav class="top-nav" aria-label={t.nav}>
-          {nav.map((g) => g.pages.length === 1 ? (
-            <a class="top-link" href={g.pages[0].href} aria-current={current(g.pages[0].key)}>{g.label}</a>
-          ) : (
+          {nav.map((g) => g.key === 'updates' ? g.pages.map((p) => (
+            <a class="top-link" href={p.href} aria-current={current(p.key)}>{p.label}</a>
+          )) : (
             <details class="menu-group" name="nav-group">
-              <summary class="top-link" data-current={g === group ? '' : undefined}>{g.label}<Icon name="arrow" class="chevron" /></summary>
+              <summary class="top-link" data-current={g === group ? '' : undefined}>{g.label}<Icon name="chevron" class="chevron" /></summary>
               <ul>
                 {g.pages.map((p) => (
                   <li><a href={p.href} aria-current={current(p.key)}><Icon name={p.icon} />{p.label}</a></li>
@@ -63,7 +63,7 @@ const home = `${base}/${lang}/`;
         <nav class="crumbs" aria-label={t.breadcrumb}>
           <ol>
             <li><a href={home}>{t.home}</a></li>
-            {group && group.label !== sectionPage!.label && <li>{group.label}</li>}
+            {group && group.key !== 'updates' && <li>{group.label}</li>}
             {detail && sectionPage && <li><a href={sectionPage.href}>{sectionPage.label}</a></li>}
             <li aria-current="page">{!detail && sectionPage ? sectionPage.label : title}</li>
           </ol>

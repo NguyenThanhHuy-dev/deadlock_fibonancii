@@ -84,7 +84,7 @@ export const entries: { key: string; group: Group; from: number; name: string; e
 
 export const mapUi = {
   en: {
-    title: 'Map', intro: 'Pick a number on the map to read what is there. The Hidden King is at the bottom, The Archmother at the top.',
+    title: 'Map', intro: 'Pick a number on the map to read what is there. Turn the map to put your own team at the bottom.', flip: 'Turn map (switch team view)',
     imageAlt: 'Top-down map of the Cursed Apple with numbered markers', timeFilter: 'Show the map at', timeNote: 'Showing what has appeared by', notYet: 'Not on the map yet. Appears at',
     list: 'All markers', close: 'Close', midbossNote: 'Marker positions come from the game data; Mid-Boss is placed by hand, district markers are averages of their camps, and Theater District, Bell Tower and Sunken Plaza are shifted slightly so other markers stay visible.',
     zoom: 'Zoom', zoomIn: 'Zoom in', zoomOut: 'Zoom out', legend: 'Legend', pickHint: 'Pick a number on the map to read about it here.', showOnMap: 'Show on map', toList: 'Text list',
@@ -92,7 +92,7 @@ export const mapUi = {
     snapshot: 'Map data fetched on', sources: 'Sources', checked: 'Checked against sources on',
   },
   vi: {
-    title: 'Bản đồ', intro: 'Bấm vào số trên bản đồ để xem ở đó có gì. The Hidden King ở phía dưới, The Archmother ở phía trên.',
+    title: 'Bản đồ', intro: 'Bấm vào số trên bản đồ để xem ở đó có gì. Xoay bản đồ để đưa phe của bạn xuống dưới.', flip: 'Xoay bản đồ (đổi góc nhìn phe)',
     imageAlt: 'Bản đồ Cursed Apple nhìn từ trên xuống, có các dấu đánh số', timeFilter: 'Xem bản đồ lúc', timeNote: 'Đang hiện những gì đã xuất hiện tính đến', notYet: 'Chưa có trên bản đồ. Xuất hiện lúc',
     list: 'Tất cả địa điểm được đánh dấu', close: 'Đóng', midbossNote: 'Vị trí các dấu lấy từ dữ liệu game; riêng Mid-Boss được đặt tay, dấu các khu rừng là điểm giữa các bãi quái trong khu, còn Theater District, Bell Tower và Sunken Plaza được dời nhẹ để không che dấu khác.',
     zoom: 'Thu phóng', zoomIn: 'Phóng to', zoomOut: 'Thu nhỏ', legend: 'Chú giải', pickHint: 'Bấm vào một số trên bản đồ để đọc thông tin tại đây.', showOnMap: 'Xem trên bản đồ', toList: 'Danh sách dạng văn bản',

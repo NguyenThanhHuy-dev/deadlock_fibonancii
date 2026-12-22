@@ -39,3 +39,45 @@ export const finalItems = (items, known) =>
 /** Recently viewed list: newest first, unique, capped. Tolerates a corrupted store. */
 export const addRecent = (list, entry, max = 8) =>
   [entry, ...(Array.isArray(list) ? list : []).filter((e) => e && e.id !== entry.id)].slice(0, max);
+
+/** Playstyle petals: hero-stats rows (checked against the metrics endpoint on one account) and the matching metric. */
+export const PETALS = [
+  { key: 'kills', metric: 'kills', total: 'kills' },
+  { key: 'assists', metric: 'assists', total: 'assists' },
+  { key: 'survival', metric: 'deaths', total: 'deaths', inverted: true },
+  { key: 'souls', metric: 'net_worth_per_min', rate: 'networth_per_min' },
+  { key: 'damage', metric: 'player_damage_per_min', rate: 'damage_per_min' },
+  { key: 'objective', metric: 'boss_damage_per_min', rate: 'obj_damage_per_min' },
+  { key: 'accuracy', metric: 'accuracy', rate: 'accuracy' },
+  { key: 'denies', metric: 'denies', rate: 'denies_per_match' },
+];
+export const MIN_MATCHES = 10;
+
+/** Estimated percentile (1-99) of `value`, interpolated between the `percentileN` points; null if unknown. */
+export function percentile(value, dist) {
+  const points = [1, 5, 10, 25, 50, 75, 90, 95, 99]
+    .map((p) => [p, dist?.[`percentile${p}`]])
+    .filter(([, v]) => Number.isFinite(v));
+  if (points.length < 2 || !Number.isFinite(value)) return null;
+  const tied = points.filter(([, v]) => v === value);
+  if (tied.length) return (tied[0][0] + tied.at(-1)[0]) / 2;
+  const i = points.findIndex(([, v]) => v > value);
+  if (i === 0) return points[0][0];
+  if (i < 0) return points.at(-1)[0];
+  const [[p0, v0], [p1, v1]] = [points[i - 1], points[i]];
+  return p0 + ((value - v0) / (v1 - v0)) * (p1 - p0);
+}
+
+export const matchCount = (stats) => stats.reduce((n, s) => n + (Number(s.matches_played) || 0), 0);
+
+/** Match-weighted average per petal against `metrics`. Petals without comparable data are dropped. */
+export function playstyle(stats, metrics) {
+  const matches = matchCount(stats);
+  return PETALS.flatMap(({ key, metric, total, rate, inverted }) => {
+    const value = stats.reduce((sum, s) => sum + (total ? s[total] : s[rate] * s.matches_played), 0) / matches;
+    const p = percentile(value, metrics?.[metric]);
+    return p === null ? [] : [{ key, value, pct: Math.round(inverted ? 100 - p : p) }];
+  });
+}
+
+export const band = (pct) => (pct >= 65 ? 'high' : pct >= 40 ? 'mid' : 'low');

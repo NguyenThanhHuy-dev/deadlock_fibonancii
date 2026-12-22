@@ -30,7 +30,7 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
 </Base>
 
 <script>
-  import { accountId, addRecent, finalItems, httpsUrl, kda, lastMatches, outcome, topHeroes } from '../../../components/tracker.mjs';
+  import { accountId, addRecent, band, finalItems, httpsUrl, kda, lastMatches, matchCount, MIN_MATCHES, outcome, playstyle, topHeroes } from '../../../components/tracker.mjs';
 
   const API = 'https://api.deadlock-api.com';
   const STORE = 'tracker:recent';
@@ -155,6 +155,79 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
     })];
   }
 
+  function svg(tag: string, attrs: Record<string, string | number> = {}, ...children: (Node | string)[]) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+    node.append(...children);
+    return node;
+  }
+
+  function rose(petals: { key: string; value: number; pct: number }[]) {
+    const R = 92;
+    const at = (deg: number, r: number) => `${(180 + r * Math.cos((deg * Math.PI) / 180)).toFixed(1)} ${(160 + r * Math.sin((deg * Math.PI) / 180)).toFixed(1)}`;
+    const step = 360 / petals.length;
+    const detail = el('p', { role: 'status' }, t.tapPetal);
+    const lines: HTMLElement[] = [];
+    const sectors = petals.map(({ key, value, pct }, i) => {
+      const name = t[`p${key[0].toUpperCase()}${key.slice(1)}`].split('|');
+      const unit = key === 'survival' ? t.deathsPerMatch : ['souls', 'damage', 'objective'].includes(key) ? t.perMin : key === 'accuracy' ? '' : t.perMatch;
+      const raw = key === 'accuracy' ? percent.format(value) : `${ratio.format(value)} ${unit}`;
+      const text = `${name.join(' ')}: ${pct}/100. ${raw}; ${(key === 'survival' ? t.beatsInverted : t.beats).replace('{p}', String(pct))}.`;
+      lines.push(el('li', {}, text));
+      const a = i * step - 90;
+      const [x, y] = at(a, 128).split(' ').map(Number);
+      const top = y - name.length * 8 + 4;
+      const g = svg('g', { tabindex: 0, role: 'button', 'aria-label': text, class: band(pct) },
+        // The whole wedge is the target, so short petals are still easy to tap.
+        svg('path', { class: 'hit', d: `M180 160 L${at(a - step / 2, 150)} L${at(a, 160)} L${at(a + step / 2, 150)} Z` }),
+        svg('path', { class: 'petal', d: `M180 160 Q${at(a - step / 2, pct * R * 0.0075)} ${at(a, (pct * R) / 100)} Q${at(a + step / 2, pct * R * 0.0075)} 180 160 Z` }),
+        svg('text', { x, y: top }, ...name.map((n: string, j: number) => svg('tspan', { x, dy: j ? 15 : 0 }, n)),
+          svg('tspan', { x, dy: 17, class: 'score' }, String(pct))));
+      for (const event of ['focus', 'click']) g.addEventListener(event, () => { detail.textContent = text; });
+      g.addEventListener('keydown', (e) => {
+        const { key: pressed } = e as KeyboardEvent;
+        if (pressed === 'Enter' || pressed === ' ') { e.preventDefault(); detail.textContent = text; }
+      });
+      return g;
+    });
+    return [
+      svg('svg', { viewBox: '0 0 360 330', class: 'rose', role: 'group', 'aria-label': t.playstyle },
+        svg('circle', { cx: 180, cy: 160, r: R, class: 'ring' }),
+        ...sectors,
+        svg('circle', { cx: 180, cy: 160, r: R / 2, class: 'ring half' })),
+      el('p', { class: 'legend t-meta' }, ...[['high', '≥ 65'], ['mid', '40–64'], ['low', '< 40']].map(([c, label]) => el('span', { class: c }, label))),
+      detail,
+      el('ul', { class: 'sr-only' }, ...lines),
+    ];
+  }
+
+  function style(id: number) {
+    return block(async () => {
+      // Same 30-day window, game mode and match modes (API defaults) for the player and the benchmark.
+      const since = (Math.floor(Date.now() / 86400000) - 30) * 86400;
+      const all: any[] = await get(`/v1/players/hero-stats?account_ids=${id}&min_unix_timestamp=${since}`, 60);
+      const total = matchCount(all);
+      if (total < MIN_MATCHES) return empty(`${t.tooFew} ${number.format(total)}`);
+      const select = el('select', { id: 'style-hero' }, el('option', { value: '' }, `${t.allHeroes} (${number.format(total)})`),
+        ...topHeroes(all, all.length).map((s: any) =>
+          el('option', { value: String(num(s.hero_id)) }, `${heroes[s.hero_id]?.name ?? `${t.hero} #${num(s.hero_id)}`} (${number.format(num(s.matches_played))})`))) as HTMLSelectElement;
+      const chart = el('div', {});
+      const draw = () => {
+        const hero = num(select.value);
+        const stats = hero ? all.filter((s) => s.hero_id === hero) : all;
+        const count = matchCount(stats);
+        chart.replaceChildren(count < MIN_MATCHES ? el('p', {}, `${t.tooFew} ${number.format(count)}`) : block(async () => {
+          const petals = playstyle(stats, await get(`/v1/analytics/player-stats/metrics?min_unix_timestamp=${since}${hero ? `&hero_ids=${hero}` : ''}`, 60));
+          if (!petals.length) return empty(t.noData);
+          return [el('p', { class: 't-meta' }, `${t.sample.replace('{n}', number.format(count))} ${hero ? t.heroEstimate : t.estimate}`), ...rose(petals)];
+        }));
+      };
+      select.addEventListener('change', draw);
+      draw();
+      return [el('p', {}, el('label', { for: 'style-hero' }, `${t.heroPick}: `), select), chart];
+    });
+  }
+
   function player(id: number) {
     const profile = block(async () => {
       const [p] = await get(`/v1/players/steam?account_ids=${id}`);
@@ -190,7 +263,7 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
         link(`?id=${id}&match=${num(m.match_id)}`, `${t.open} #${num(m.match_id)}`),
       ]))];
     }, t.loadingHistory);
-    return [profile, rank, el('h2', {}, t.heroes), top, el('h2', {}, t.recentMatches), history];
+    return [profile, rank, el('h2', {}, t.playstyle), style(id), el('h2', {}, t.heroes), top, el('h2', {}, t.recentMatches), history];
   }
 
   function match(matchId: string, id: number | null) {
@@ -272,4 +345,21 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
   #view :global(.build a) { min-width: 44px; justify-content: center; }
   #view :global(.win) { color: var(--vitality); font-weight: 700; }
   #view :global(.loss) { color: var(--danger); font-weight: 700; }
+  #view :global(select) { max-width: 100%; min-height: 44px; padding: 0 var(--space-3); font: inherit; font-size: 1rem; color: var(--text); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-control); }
+  #view :global(.rose) { display: block; width: 100%; max-width: 30rem; }
+  #view :global(.rose g) { cursor: pointer; }
+  #view :global(.rose g:focus) { outline: none; }
+  #view :global(.rose .hit) { fill: transparent; }
+  #view :global(.rose g:hover .hit), #view :global(.rose g:focus .hit) { fill: var(--elevated); }
+  #view :global(.rose g:focus-visible .hit) { stroke: var(--focus); stroke-width: 2; }
+  #view :global(.rose text) { fill: var(--text); font-size: 14px; text-anchor: middle; font-variant-numeric: tabular-nums; }
+  #view :global(.rose .score) { font-weight: 700; }
+  #view :global(.rose .ring) { fill: none; stroke: var(--border); pointer-events: none; }
+  #view :global(.rose .half) { stroke: var(--text); stroke-dasharray: 4 4; }
+  #view :global(.high) { --band: var(--vitality); }
+  #view :global(.mid) { --band: var(--weapon); }
+  #view :global(.low) { --band: var(--danger); }
+  #view :global(.petal) { fill: var(--band); }
+  #view :global(.legend) { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  #view :global(.legend span::before) { content: ''; display: inline-block; width: 0.75em; height: 0.75em; margin-right: var(--space-1); background: var(--band); }
 </style>

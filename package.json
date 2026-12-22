@@ -7,7 +7,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "node scripts/check.mjs",
-    "data": "node scripts/fetch-data.mjs && node scripts/fetch-stats.mjs && node scripts/fetch-map.mjs && (node scripts/fetch-builds.mjs || echo '::warning::builds fetch failed, kept the old builds.json')"
+    "data": "node scripts/fetch-data.mjs && node scripts/fetch-stats.mjs && node scripts/fetch-map.mjs && (node scripts/fetch-counters.mjs || echo '::warning::counters fetch failed, kept the old counters.json') && (node scripts/fetch-builds.mjs || echo '::warning::builds fetch failed, kept the old builds.json')"
   },
   "dependencies": {
     "astro": "^6.4.8"

@@ -1,0 +1,42 @@
+---
+import counters from '../data/counters.json';
+import items from '../data/items.json';
+import meta from '../data/meta.json';
+import type { Lang } from '../i18n';
+import { count, metaUi } from '../i18n/meta';
+
+interface Props { lang: Lang; slug: string; name: string }
+const { lang, slug, name } = Astro.props;
+const m = metaUi[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const bySlug = new Map(items.map((i) => [i.slug, i]));
+const data = (counters.heroes as unknown as Record<string, { from: string; to: string; rows: [string, number, number][] }>)[slug];
+const rows = (data?.rows ?? []).filter(([s]) => bySlug.has(s));
+const points = new Intl.NumberFormat(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'always' });
+---
+<section>
+  <h2 id="buy-against">{m.against.replace('{hero}', name)}</h2>
+  <p>{m.againstCaveat}</p>
+  <p class="t-meta">
+    {m.source} <a href={meta.source}>api.deadlock-api.com</a>.
+    {data && <>{`${m.window} `}<time datetime={data.from}>{data.from}</time>{` ${m.to} `}<time datetime={data.to}>{data.to}</time>.</>}
+    {m.againstNote}
+  </p>
+  {rows.length === 0 ? <p>{m.noData}</p> : (
+    <ul>{rows.map(([s, lift, matches]) => (
+      <li><a href={`${base}/${lang}/items/#${s}`}>
+        <img src={bySlug.get(s)!.image} alt="" width="40" height="40" loading="lazy" />
+        <span><strong lang="en">{bySlug.get(s)!.name}</strong><span class="t-meta">{m.lift}: {points.format(lift * 100)} {m.points} · {m.matches}: {count(lang, matches)} · {count(lang, bySlug.get(s)!.cost)} Souls</span></span>
+      </a></li>
+    ))}</ul>
+  )}
+</section>
+
+<style>
+  ul { display: grid; gap: 0 var(--space-6); list-style: none; margin: 0; padding: 0; }
+  @media (min-width: 48rem) { ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  li a { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding-block: var(--space-2); border-bottom: 1px solid var(--border); text-decoration: none; }
+  img { flex: none; object-fit: contain; }
+  strong, a .t-meta { display: block; }
+  strong { font-size: var(--fs-ui); line-height: 1.45; }
+</style>

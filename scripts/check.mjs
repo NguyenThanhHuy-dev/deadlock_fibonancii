@@ -2,7 +2,7 @@
 import assert from 'node:assert';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { search } from '../src/components/search.mjs';
-import { accountId, addRecent, finalItems, httpsUrl, kda, lastMatches, outcome, topHeroes } from '../src/components/tracker.mjs';
+import { accountId, addRecent, band, finalItems, httpsUrl, kda, lastMatches, outcome, percentile, playstyle, topHeroes } from '../src/components/tracker.mjs';
 
 const found = (q) => search([{ n: 'Cơ bản', k: 'Đường' }, { n: 'Abrams', k: 'Siphon Life' }], q).map((e) => e.n);
 assert.deepStrictEqual(found('co ban'), ['Cơ bản']); // no diacritics needed
@@ -25,6 +25,17 @@ assert.strictEqual(kda(2, 0, 3), 5);
 assert.deepStrictEqual(finalItems([{ item_id: 1 }, { item_id: 1 }, { item_id: 2, sold_time_s: 9 }, { item_id: 3 }], { 1: 1, 2: 1 }), [1]);
 assert.deepStrictEqual(addRecent([{ id: 1 }, { id: 2 }], { id: 2 }, 2), [{ id: 2 }, { id: 1 }]);
 assert.deepStrictEqual(addRecent('junk', { id: 1 }), [{ id: 1 }]);
+
+const dist = { percentile1: 0, percentile10: 0, percentile50: 10, percentile90: 20, percentile99: 30 };
+assert.deepStrictEqual([-1, 0, 5, 10, 15, 99].map((v) => percentile(v, dist)), [1, 5.5, 30, 50, 70, 99]); // clamped, tied, interpolated
+for (const [v, d] of [[NaN, dist], [1, undefined], [1, { percentile50: 1 }], [1, { percentile1: null, percentile99: null }]]) assert.strictEqual(percentile(v, d), null);
+const rows = [{ matches_played: 1, kills: 5, deaths: 15, accuracy: 9 }, { matches_played: 3, kills: 35, deaths: 45, accuracy: 17 }];
+assert.deepStrictEqual(playstyle(rows, { kills: dist, deaths: dist, accuracy: dist }), [
+  { key: 'kills', value: 10, pct: 50 },
+  { key: 'survival', value: 15, pct: 30 }, // deaths inverted
+  { key: 'accuracy', value: 15, pct: 70 }, // match-weighted
+]);
+assert.deepStrictEqual([65, 64, 40, 39].map(band), ['high', 'mid', 'mid', 'low']);
 
 const list = (l) => readdirSync(`src/content/${l}`).sort();
 assert.deepStrictEqual(list('vi'), list('en'), 'en and vi pages differ');

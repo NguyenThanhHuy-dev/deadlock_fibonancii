@@ -4,6 +4,7 @@ import DataSource from '../../../layouts/DataSource.astro';
 import GameText from '../../../components/GameText.astro';
 import { translate } from '../../../translations';
 import HeroBuilds from '../../../components/HeroBuilds.astro';
+import HeroCounters from '../../../components/HeroCounters.astro';
 import { buildsUi } from '../../../i18n/builds';
 import heroes from '../../../data/heroes.json';
 import items from '../../../data/items.json';
@@ -57,6 +58,7 @@ const matchups = [
       <a class="btn" href="#abilities">{t.abilities}</a>
       <a class="btn" href="#builds">{buildsUi[lang].title}</a>
       <a class="btn" href="#items">{m.popularItems}</a>
+      <a class="btn" href="#buy-against">{m.againstShort}</a>
       <a class="btn" href="#counters">{m.counters}</a>
       <a class="btn" href="#synergies">{m.synergies}</a>
     </nav>
@@ -101,6 +103,8 @@ const matchups = [
         </section>
       ))}
     </div>
+    <HeroCounters lang={lang} slug={hero.slug} name={hero.name} />
+
     <div class="columns two">
       {matchups.map((g, n) => (
         <section>
