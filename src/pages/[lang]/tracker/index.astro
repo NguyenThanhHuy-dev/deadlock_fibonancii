@@ -263,7 +263,9 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
         link(`?id=${id}&match=${num(m.match_id)}`, `${t.open} #${num(m.match_id)}`),
       ]))];
     }, t.loadingHistory);
-    return [profile, rank, el('h2', {}, t.playstyle), style(id), el('h2', {}, t.heroes), top, el('h2', {}, t.recentMatches), history];
+    return [profile, rank, el('div', { class: 'pair' },
+      el('section', {}, el('h2', {}, t.playstyle), style(id)),
+      el('section', {}, el('h2', {}, t.heroes), top)), el('h2', {}, t.recentMatches), history];
   }
 
   function match(matchId: string, id: number | null) {
@@ -362,4 +364,8 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
   #view :global(.petal) { fill: var(--band); }
   #view :global(.legend) { display: flex; flex-wrap: wrap; gap: var(--space-4); }
   #view :global(.legend span::before) { content: ''; display: inline-block; width: 0.75em; height: 0.75em; margin-right: var(--space-1); background: var(--band); }
+  /* Playstyle beside top heroes on wide screens; each column may shrink so the table scrolls inside it. */
+  @media (min-width: 62rem) {
+    #view :global(.pair) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8); align-items: start; }
+  }
 </style>
