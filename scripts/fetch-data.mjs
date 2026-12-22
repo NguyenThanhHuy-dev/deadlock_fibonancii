@@ -7,6 +7,13 @@ const OUT = new URL('../src/data/', import.meta.url);
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
+// Key hints are mouse icons with the pressed button filled solid; each is told apart by where that path starts.
+const MOUSE = { 'M59 12.5478': 'Left Click', 'M69 12.9755': 'Right Click', 'M63.6125 17.008': 'Middle Click' };
+const mouse = (svg) => {
+  const pressed = svg.includes('fill-opacity') && svg.match(/<path\b[^>]*>/g)?.find((p) => !p.includes('fill-opacity') && p.includes('fill="black"'));
+  return pressed ? Object.entries(MOUSE).find(([start]) => pressed.includes(`d="${start}`))?.[1] : undefined;
+};
+
 function clean(value) {
   // Decode first so that encoded markup is stripped too.
   let s = String(value ?? '')
@@ -15,14 +22,14 @@ function clean(value) {
       const code = Number('0' + e.slice(1));
       return code <= 0x10ffff ? String.fromCodePoint(code) : '';
     })
-    .replace(/<(svg|script|style)\b[\s\S]*?(<\/\1\s*>|$)/gi, ' ')
-    .replace(/<br\s*\/?>|<\/(p|li|div)>/gi, ' ');
+    .replace(/<(svg|script|style)\b[\s\S]*?(<\/\1\s*>|$)/gi, (m) => ` ${mouse(m) || ''} `)
+    .replace(/<br\s*\/?>|<\/(p|li|div)>|<img\b[^<>]*>/gi, ' ');
   for (let prev; prev !== s; ) {
     prev = s;
     s = s.replace(/<[a-z/!][^<>]*>?/gi, '');
   }
-  // Parentheses left empty by a removed key-binding icon.
-  return s.replace(/\(\s*\)/g, '').replace(/\s+/g, ' ').replace(/ ([.,;:!?])/g, '$1').trim();
+  // Parentheses left empty by a removed icon; "a b i l i t y1" is a spaced-out key token in the source.
+  return s.replace(/a b i l i t y(\d)/g, 'Ability $1').replace(/\(\s*\)/g, '').replace(/\s+/g, ' ').replace(/ ([.,;:!?)])/g, '$1').replace(/\( /g, '(').trim();
 }
 
 function imageUrl(value) {
@@ -37,6 +44,8 @@ function imageUrl(value) {
 }
 
 assert.equal(clean('Deals <svg a="1"><path/></svg>\n<span class="x">spirit damage</span>, <img src="y"/> now.'), 'Deals spirit damage, now.');
+const icon = '<svg><path d="M69 12.9755Z" fill="black" fill-opacity="0.6"/><path d="M63.6125 17.008Z" fill="black"/></svg>';
+assert.equal(clean(`Move (${icon}\n): go ( a b i l i t y1 )`), 'Move (Middle Click): go (Ability 1)');
 assert.equal(clean('&lt;script&gt;alert(1)&lt;/script&gt;ok <<b>i>'), 'ok');
 assert.equal(clean('<img src=x onerror=alert(1)'), '');
 assert.equal(clean('HP < 30% &amp; falling'), 'HP < 30% & falling');

@@ -1,6 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
+import GameText from '../../../components/GameText.astro';
+import { translate } from '../../../translations';
 import HeroBuilds from '../../../components/HeroBuilds.astro';
 import { buildsUi } from '../../../i18n/builds';
 import heroes from '../../../data/heroes.json';
@@ -49,7 +51,7 @@ const matchups = [
           {[hero.gunTag, ...hero.tags].filter(Boolean).map((tag) => <li lang="en">{tag}</li>)}
         </ul>
       </div>
-      {hero.summary && <p class="text" lang="en">{hero.summary}</p>}
+      {hero.summary && <div class="summary"><GameText lang={lang} text={hero.summary} /></div>}
     </div>
     <nav class="sections" aria-label={h.jumpSections}>
       <a class="btn" href="#abilities">{t.abilities}</a>
@@ -73,8 +75,8 @@ const matchups = [
           <section class="card" id={`ability-${n + 1}`}>
             <h3><img src={a.image} alt="" width="48" height="48" loading="lazy" /> <span lang="en">{a.name}</span></h3>
             {a.ultimate && <p><strong>{t.ultimate}</strong></p>}
-            <p class="text" lang="en">{a.description || h.noDescription}</p>
-            <dl class="stats" lang="en">{a.stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl>
+            {a.description ? <GameText lang={lang} text={a.description} /> : <p class="text">{h.noDescription}</p>}
+            <dl class="stats">{a.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
           </section>
         ))}
       </div>
@@ -120,13 +122,13 @@ const matchups = [
   .intro { display: grid; grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); gap: 0 var(--space-4); align-items: center; }
   .intro .portrait { width: 100%; height: auto; border-radius: var(--radius-panel); background: var(--surface); }
   .intro h1 { margin-top: 0; }
-  .intro .text { grid-column: 1 / -1; max-width: var(--article-max); }
+  .intro .summary { grid-column: 1 / -1; max-width: var(--article-max); }
   .chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
   .chips li { padding: var(--space-1) var(--space-2); font-size: var(--fs-meta); line-height: 1.5; border: 1px solid var(--border); border-radius: var(--radius-control); }
   @media (min-width: 48rem) {
     .intro { grid-template-columns: 12rem minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 var(--space-6); align-items: start; }
     .intro .portrait { grid-row: span 2; }
-    .intro .text { grid-column: 2; }
+    .intro .summary { grid-column: 2; }
   }
   .sections { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
   /* Sticky only while its wrapper (the abilities) is on screen. */

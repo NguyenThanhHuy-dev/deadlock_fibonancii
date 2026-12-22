@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import Filter from '../../../layouts/Filter.astro';
 import ItemSheet from '../../../components/ItemSheet.astro';
+import { translate } from '../../../translations';
 import items from '../../../data/items.json';
 import { langs, ui, type Lang } from '../../../i18n';
 import { heroUi } from '../../../i18n/heroes';
@@ -51,7 +52,7 @@ const tabs = [['', t.all, items.length] as const,
       <ul>
         {g.list.map((i) => (
           <li class={i.slot} data-slot={i.slot} data-cost={i.cost}
-            data-q={[i.name, i.description, ...i.stats.map((s) => `${s.label} ${s.value}`)].join(' ').toLowerCase()}>
+            data-q={[i.name, i.description, translate(lang, i.description), ...i.stats.map((s) => `${s.label} ${translate(lang, s.label)} ${s.value}`)].join(' ').toLowerCase()}>
             <a id={i.slug} href={`#${i.slug}`} data-tile aria-haspopup="dialog">
               <img src={i.image} alt="" width="48" height="48" loading="lazy" />
               <span class="name" lang="en">{i.name}</span>

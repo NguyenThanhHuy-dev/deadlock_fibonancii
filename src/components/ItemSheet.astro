@@ -1,4 +1,6 @@
 ---
+import GameText from './GameText.astro';
+import { translate } from '../translations';
 import items from '../data/items.json';
 import { ui, type Lang } from '../i18n';
 import { heroUi } from '../i18n/heroes';
@@ -19,8 +21,8 @@ const names = new Map(items.map((i) => [i.slug, i.name]));
         <h2 id={`title-${i.slug}`} lang="en">{i.name}</h2>
       </div>
       <p><span class="badge" lang="en">{slots[i.slot]}</span> {i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
-      {i.description ? <p class="text" lang="en">{i.description}</p> : <p>{h.noDescription}</p>}
-      <dl class="stats" lang="en">{i.stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl>
+      {i.description ? <GameText lang={lang} text={i.description} /> : <p>{h.noDescription}</p>}
+      <dl class="stats">{i.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
       {i.components.length > 0 && (
         <p>{t.components}:</p>
         <ul>{i.components.map((c) => <li>{names.has(c) ? <a class="btn" href={`#${c}`} lang="en">{names.get(c)}</a> : <span lang="en">{c}</span>}</li>)}</ul>

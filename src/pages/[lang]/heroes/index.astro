@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import Filter from '../../../layouts/Filter.astro';
+import { translate } from '../../../translations';
 import heroes from '../../../data/heroes.json';
 import { langs, ui, type Lang } from '../../../i18n';
 import { heroUi } from '../../../i18n/heroes';
@@ -27,7 +28,7 @@ const levels = [...new Set(heroes.map((h) => h.complexity))].sort((a, b) => a - 
   </Filter>
   <ul class="heroes">
     {heroes.map((h) => (
-      <li data-complexity={h.complexity} data-q={[h.name, h.gunTag, ...h.tags, h.summary, ...h.abilities.map((a) => a.name)].join(' ').toLowerCase()}>
+      <li data-complexity={h.complexity} data-q={[h.name, h.gunTag, ...h.tags, h.summary, translate(lang, h.summary), ...h.abilities.map((a) => a.name)].join(' ').toLowerCase()}>
         <a href={`${base}/${lang}/heroes/${h.slug}/`}>
           <img src={h.image} alt="" width="280" height="380" loading="lazy" />
           <strong class="t-ui" lang="en">{h.name}</strong>

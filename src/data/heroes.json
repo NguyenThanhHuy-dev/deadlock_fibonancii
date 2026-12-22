@@ -209,7 +209,7 @@
         "name": "Itani Lo Sahn",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
         "ultimate": true,
-        "description": "Charge up and perform a long range slash. Struck enemies cannot take action or heal and are stuck in slow motion. When this effect expires, they suffer devastating damage, dealing bonus damage against half-health enemies. While in slow motion, Apollo is invulnerable and enemies take reduced damage. Hold Ability 4 or to delay the cast.",
+        "description": "Charge up and perform a long range slash. Struck enemies cannot take action or heal and are stuck in slow motion. When this effect expires, they suffer devastating damage, dealing bonus damage against half-health enemies. While in slow motion, Apollo is invulnerable and enemies take reduced damage. Hold Ability 4 or Left Click to delay the cast.",
         "stats": [
           {
             "label": "Cooldown",
@@ -349,7 +349,7 @@
         "name": "Baba's Brew",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/teapot_brew.webp",
         "ultimate": false,
-        "description": "Brew a pot of tea that applies a magical effect in an area when thrown, cycling over time in a random order between a soothing barrier, Silence, or scalding burn that deals spirit damage over time and reduces spirit resist. Press to pause or resume brewing.",
+        "description": "Brew a pot of tea that applies a magical effect in an area when thrown, cycling over time in a random order between a soothing barrier, Silence, or scalding burn that deals spirit damage over time and reduces spirit resist. Press Right Click to pause or resume brewing.",
         "stats": [
           {
             "label": "Cooldown",
@@ -1245,7 +1245,7 @@
         "name": "Quantum Entanglement",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/sumo/sumo_quantum.webp",
         "ultimate": false,
-        "description": "Briefly become untargetable while teleporting to the target location. Restores stamina upon use.: Bring nearby allies with you.",
+        "description": "Briefly become untargetable while teleporting to the target location. Restores stamina upon use. Middle Click: Bring nearby allies with you.",
         "stats": [
           {
             "label": "Cooldown",
@@ -1369,7 +1369,7 @@
         "name": "Grasping Hands",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/necro/necro_hands.webp",
         "ultimate": false,
-        "description": "Unearth a line of grasping hands, summoning a Ghoul and leaving behind a rift. Enemies who pass through take spirit damage and receive immobilize. Alt-Cast rotates the orientation of the wall.",
+        "description": "Unearth a line of grasping hands, summoning a Ghoul and leaving behind a rift. Enemies who pass through take spirit damage and receive immobilize. Alt-Cast Middle Click rotates the orientation of the wall.",
         "stats": [
           {
             "label": "Cooldown",
@@ -1493,7 +1493,7 @@
         "name": "Charged Shot",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/archer/archer_charged_shot.webp",
         "ultimate": false,
-        "description": "Charge up a powerful shot that pierces through enemies. Hold Ability 1 or to hold the shot.",
+        "description": "Charge up a powerful shot that pierces through enemies. Hold Ability 1 or Left Click to hold the shot.",
         "stats": [
           {
             "label": "Cooldown",
@@ -1513,7 +1513,7 @@
         "name": "Rain of Arrows",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/archer/archer_power_jump.webp",
         "ultimate": false,
-        "description": "Launches you high in the air, allowing you to glide slowly. While airborne, you gain Weapon Damage and multishot on your weapon. for reduced jump height. Press Jump / mantle to cancel the glide.",
+        "description": "Launches you high in the air, allowing you to glide slowly. While airborne, you gain Weapon Damage and multishot on your weapon. Middle Click for reduced jump height. Press Jump / mantle to cancel the glide.",
         "stats": [
           {
             "label": "Cooldown",
@@ -2345,7 +2345,7 @@
         "name": "Life Drain",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/spectre/life_drain.webp",
         "ultimate": false,
-        "description": "Create a tether that drains enemy health over time and heals you. Target must be in line of sight and within max range to drain. You can shoot and use other abilities during the drain, but your move speed is reduced. to give health to friendly Heroes.",
+        "description": "Create a tether that drains enemy health over time and heals you. Target must be in line of sight and within max range to drain. You can shoot and use other abilities during the drain, but your move speed is reduced. Middle Click to give health to friendly Heroes.",
         "stats": [
           {
             "label": "Cooldown",
@@ -2541,7 +2541,7 @@
         "name": "Death Slam",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/lash/lash_counter_lash.webp",
         "ultimate": true,
-        "description": "Focus on enemies to connect whips to them. After channeling, connected enemies are lifted and stunned then slammed into the ground. Your victims and any enemies in the landing zone will be damaged and slowed. Press to throw connected enemies early. Enemies that are not in line of sight or go out of range during the latch time will not be grabbed.",
+        "description": "Focus on enemies to connect whips to them. After channeling, connected enemies are lifted and stunned then slammed into the ground. Your victims and any enemies in the landing zone will be damaged and slowed. Press Left Click to throw connected enemies early. Enemies that are not in line of sight or go out of range during the latch time will not be grabbed.",
         "stats": [
           {
             "label": "Cooldown",
@@ -2657,7 +2657,7 @@
         "name": "Spectral Wall",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
         "ultimate": false,
-        "description": "Cast a wall that applies slow on enemies it passes through. Erupt the wall to divide the terrain in half and damage nearby enemies. After casting, press or Ability 3 to erupt the wall early. Can be Destroyed with Melee Attacks",
+        "description": "Cast a wall that applies slow on enemies it passes through. Erupt the wall to divide the terrain in half and damage nearby enemies. After casting, press Left Click or Ability 3 to erupt the wall early. Can be Destroyed with Melee Attacks",
         "stats": [
           {
             "label": "Cooldown",
@@ -2981,7 +2981,7 @@
         "name": "Traveler",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
         "ultimate": true,
-        "description": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted. After teleporting, gain a Barrier. to target your base's healing area.",
+        "description": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted. After teleporting, gain a Barrier. Middle Click to target your base's healing area.",
         "stats": [
           {
             "label": "Cooldown",
@@ -3537,7 +3537,7 @@
         "name": "Kinetic Carbine",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
         "ultimate": false,
-        "description": "Charge up a powerful shot of time energy, dealing spirit damage and applying a Time-Stop to enemies hit. The damage dealt increases with weapon damage. Move speed is increased while charging. While in the air and charging, to timeslow your movement.",
+        "description": "Charge up a powerful shot of time energy, dealing spirit damage and applying a Time-Stop to enemies hit. The damage dealt increases with weapon damage. Move speed is increased while charging. While in the air and charging, Right Click to timeslow your movement.",
         "stats": [
           {
             "label": "Cooldown",
@@ -4589,7 +4589,7 @@
         "name": "Setup Bishop",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
         "ultimate": false,
-        "description": "Create a bishop that remains in place indefinitely. Move: Moves the bishop, applying a fading slow and dealing spirit damage to enemies it passes through. After a delay, activates diagonal squares that deal additional spirit damage when stepped on. Re-activate to recall all bishops, ending the ability.",
+        "description": "Create a bishop that remains in place indefinitely. Move (Right Click): Moves the bishop, applying a fading slow and dealing spirit damage to enemies it passes through. After a delay, activates diagonal squares that deal additional spirit damage when stepped on. Re-activate to recall all bishops, ending the ability.",
         "stats": [
           {
             "label": "Cooldown",
@@ -4633,7 +4633,7 @@
         "name": "Kingside Knight",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
         "ultimate": false,
-        "description": "Promote an ally to be a knight, granting bonus stamina and barrier for a duration. If self-cast you develop yourself as king instead, granting double the barrier but no stamina. Move: Moves the piece, making it invulnerable during the duration before landing. If self-cast, re-activate the ability to move instead.",
+        "description": "Promote an ally to be a knight, granting bonus stamina and barrier for a duration. If self-cast you develop yourself as king instead, granting double the barrier but no stamina. Move (Right Click): Moves the piece, making it invulnerable during the duration before landing. If self-cast, re-activate the ability to move instead.",
         "stats": [
           {
             "label": "Cooldown",
@@ -4689,7 +4689,7 @@
         "name": "Develop Queen",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
         "ultimate": true,
-        "description": "Summon a queen that crashes down, dealing spirit damage in an area. After a delay, the queen releases squares in straight lines that deal spirit damage again and apply stun. Heroes hit that are low health are checkmated, executing them. Move: The queen leaps to the target location, dealing the same effects again. Re-activate to recall the queen early, ending the ability.",
+        "description": "Summon a queen that crashes down, dealing spirit damage in an area. After a delay, the queen releases squares in straight lines that deal spirit damage again and apply stun. Heroes hit that are low health are checkmated, executing them. Move (Right Click): The queen leaps to the target location, dealing the same effects again. Re-activate to recall the queen early, ending the ability.",
         "stats": [
           {
             "label": "Cooldown",
@@ -4817,7 +4817,7 @@
         "name": "Luggage Cart",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/doorman/doorman_luggagetrolley.webp",
         "ultimate": false,
-        "description": "Send out a Luggage Cart that deals spirit damage and pulls enemy heroes along its path. Can be alt cast with to target friendly heroes instead.",
+        "description": "Send out a Luggage Cart that deals spirit damage and pulls enemy heroes along its path. Can be alt cast with Middle Click to target friendly heroes instead.",
         "stats": [
           {
             "label": "Cooldown",
@@ -5293,7 +5293,7 @@
         "name": "Living Ink",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_livingink.webp",
         "ultimate": false,
-        "description": "Empower ( a b i l i t y1 ): Your next 3 bullets come to life, allowing you to steer them as they travel. The bullets deal increased bullet damage and splash spirit damage in a small area. Each successful hit against a hero reduces all ability cooldowns, and half for all item cooldowns. Draw: Paint a solid stroke of ink instead that blocks projectiles and characters from passing through. The stroke can be destroyed with a heavy melee, but deals spirit damage to the attacker.",
+        "description": "Empower (Ability 1): Your next 3 bullets come to life, allowing you to steer them as they travel. The bullets deal increased bullet damage and splash spirit damage in a small area. Each successful hit against a hero reduces all ability cooldowns, and half for all item cooldowns. Draw (Right Click): Paint a solid stroke of ink instead that blocks projectiles and characters from passing through. The stroke can be destroyed with a heavy melee, but deals spirit damage to the attacker.",
         "stats": [
           {
             "label": "Cooldown",
@@ -5985,7 +5985,7 @@
         "name": "Power Slash",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/yamato/yamato_power_slash.webp",
         "ultimate": false,
-        "description": "Channel to increase damage over 1.4 seconds, then release a fully-charged sword strike. Press Ability 1 or to trigger the strike early, dealing partial damage.",
+        "description": "Channel to increase damage over 1.4 seconds, then release a fully-charged sword strike. Press Ability 1 or Left Click to trigger the strike early, dealing partial damage.",
         "stats": [
           {
             "label": "Cooldown",
@@ -6009,7 +6009,7 @@
         "name": "Flying Slash",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/yamato/yamato_flying_strike.webp",
         "ultimate": false,
-        "description": "Throw a grappling hook to reel yourself towards an enemy, dealingmelee damage and slowing the target when you arrive.",
+        "description": "Throw a grappling hook to reel yourself towards an enemy, dealing melee damage and slowing the target when you arrive.",
         "stats": [
           {
             "label": "Cooldown",

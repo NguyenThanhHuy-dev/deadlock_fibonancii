@@ -29,6 +29,10 @@ assert.deepStrictEqual(addRecent('junk', { id: 1 }), [{ id: 1 }]);
 const list = (l) => readdirSync(`src/content/${l}`).sort();
 assert.deepStrictEqual(list('vi'), list('en'), 'en and vi pages differ');
 
+// A key icon stripped from game text leaves a hole such as "press or Ability 3" or ". to target".
+for (const f of ['heroes', 'items'])
+  assert.doesNotMatch(readFileSync(`src/data/${f}.json`, 'utf8'), /[.>] (to|for) |\b[Pp]ress (or|to) |\bor to |charging, to |\.: |Move:|Draw:|\(\s*\)|a b i l i t y/, `${f}: a key hint is missing`);
+
 const base = '/deadlock_fibonancii/';
 for (const f of readdirSync('dist', { recursive: true }).filter((f) => f.endsWith('.html'))) {
   for (const [, href] of readFileSync(`dist/${f}`, 'utf8').matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
