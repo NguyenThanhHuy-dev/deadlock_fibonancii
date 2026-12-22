@@ -24,7 +24,8 @@ nav { display: flex; gap: .25rem; }
 nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; }
 nav a { padding: 0 .5rem; }
 nav a[aria-current] { font-weight: 700; }
-main { overflow-wrap: anywhere; }
+main { overflow-wrap: break-word; }
+@media (max-width: 30rem) { nav { order: 3; width: 100%; } }
 [hidden] { display: none !important; }
 .filters { display: flex; flex-wrap: wrap; gap: .75rem; }
 .filters label { display: grid; gap: .25rem; flex: 1 1 10rem; }
