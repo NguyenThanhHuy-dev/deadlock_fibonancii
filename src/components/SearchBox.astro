@@ -1,0 +1,18 @@
+---
+// Type-in-place search for wide screens. Narrow screens use the button and the full-screen dialog instead.
+// SiteSearch.astro wires up every [data-combo].
+import Icon from './Icon.astro';
+
+interface Props { label: string; placeholder: string; class?: string }
+const { label, placeholder, class: extra } = Astro.props;
+---
+<div class:list={['combo', extra]} data-combo role="search">
+  <label class="search-box"><Icon name="search" /><span class="sr-only">{label}</span>
+    <input type="search" placeholder={placeholder} autocomplete="off" enterkeyhint="go" aria-keyshortcuts="/" />
+    <kbd aria-hidden="true">/</kbd>
+  </label>
+  <div class="combo-panel" hidden>
+    <p class="t-meta" role="status"></p>
+    <ul class="search-results"></ul>
+  </div>
+</div>

@@ -14,6 +14,7 @@ import '@fontsource/be-vietnam-pro/vietnamese-700.css';
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+import SearchBox from '../components/SearchBox.astro';
 import { base, navFor } from '../components/nav';
 import meta from '../data/meta.json';
 import { langs, ui, type Lang } from '../i18n';
@@ -42,7 +43,7 @@ const home = `${base}/${lang}/`;
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
-    <header class="site-header">
+    <header class:list={['site-header', { 'on-home': path === '' }]}>
       <div class="bar">
         <a class="brand" href={home}><Icon name="logo" /><span>{t.siteName}</span></a>
         <nav class="top-nav" aria-label={t.nav}>
@@ -62,6 +63,7 @@ const home = `${base}/${lang}/`;
         <button type="button" class="btn search-button" data-search aria-label={t.search} aria-keyshortcuts="/">
           <Icon name="search" /><span>{t.search}</span><kbd aria-hidden="true">/</kbd>
         </button>
+        <SearchBox class="header-combo" label={t.search} placeholder={t.search} />
         <div class="lang" role="group" aria-label={t.language}>
           {(['vi', 'en'] as const).map((l) => (
             <a href={`${base}/${l}/${l === lang ? path : altPath}`} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={ui[l].languageName}>{l.toUpperCase()}</a>

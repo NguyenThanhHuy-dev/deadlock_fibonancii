@@ -8,6 +8,7 @@ import { postUi } from '../../i18n/posts';
 import meta from '../../data/meta.json';
 import DataSource from '../../layouts/DataSource.astro';
 import Base from '../../layouts/Base.astro';
+import SearchBox from '../../components/SearchBox.astro';
 import { langs, ui, type Lang } from '../../i18n';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
@@ -24,8 +25,9 @@ const groups = navFor(lang).filter((g) => g.key !== 'updates');
     <h1>{t.siteName}</h1>
     <p>{t.tagline}</p>
     <button type="button" class="home-search" data-search aria-keyshortcuts="/">
-      <Icon name="search" /><span>{t.searchPlaceholder}</span><kbd aria-hidden="true">/</kbd>
+      <Icon name="search" /><span>{t.searchPlaceholder}</span>
     </button>
+    <SearchBox class="home-combo" label={t.search} placeholder={t.searchPlaceholder} />
   </div>
 
   <a class="patch" href={`${base}/${lang}/patches/`}>
