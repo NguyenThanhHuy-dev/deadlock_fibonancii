@@ -24,7 +24,8 @@ const home = `${base}/${lang}/`;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#14120f" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
   </head>
   <body>
