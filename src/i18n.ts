@@ -47,7 +47,7 @@ export const ui = {
     search: 'Search', complexity: 'Complexity', slot: 'Slot', price: 'Price (souls)', brawlOnly: 'Street Brawl only', all: 'All',
     results: 'Results:', noResults: 'Nothing matches these filters.',
     abilities: 'Abilities', ultimate: 'Ultimate', tier: 'Tier', active: 'Active', passive: 'Passive',
-    components: 'Components', dataSource: 'Data source:', fetched: 'Fetched on',
+    components: 'Components', upgradesInto: 'Upgrades into', dataSource: 'Data source:', fetched: 'Fetched on',
     gameVersion: 'Game version', latestPatch: 'Latest patch:', outdated: 'A game patch was released after this page was checked. Some details may be out of date.',
   },
   vi: {
@@ -95,7 +95,7 @@ export const ui = {
     search: 'Tìm kiếm', complexity: 'Độ khó', slot: 'Ô trang bị', price: 'Giá (Souls)', brawlOnly: 'Chỉ có ở Street Brawl', all: 'Tất cả',
     results: 'Số kết quả:', noResults: 'Không có mục nào khớp bộ lọc.',
     abilities: 'Kỹ năng', ultimate: 'Chiêu cuối', tier: 'Bậc', active: 'Kích hoạt', passive: 'Bị động',
-    components: 'Trang bị thành phần', dataSource: 'Nguồn dữ liệu:', fetched: 'Thu thập ngày',
+    components: 'Trang bị thành phần', upgradesInto: 'Nâng cấp lên', dataSource: 'Nguồn dữ liệu:', fetched: 'Thu thập ngày',
     gameVersion: 'Phiên bản game', latestPatch: 'Bản cập nhật mới nhất:', outdated: 'Game đã có bản cập nhật sau ngày đối chiếu bài này. Một số chi tiết có thể đã cũ.',
   },
 } satisfies Record<Lang, Record<string, string>>;

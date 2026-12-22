@@ -11,6 +11,9 @@ const t = ui[lang];
 const h = heroUi[lang];
 const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
 const names = new Map(items.map((i) => [i.slug, i.name]));
+// Reverse of `components`: what each item can be upgraded into.
+const upgrades = new Map<string, typeof items>();
+for (const i of items) for (const c of i.components) upgrades.set(c, [...(upgrades.get(c) ?? []), i]);
 ---
 <dialog id="item-sheet" class="sheet">
   <div class="close"><form method="dialog"><button class="btn">{t.close}</button></form></div>
@@ -26,6 +29,10 @@ const names = new Map(items.map((i) => [i.slug, i.name]));
       {i.components.length > 0 && (
         <p>{t.components}:</p>
         <ul>{i.components.map((c) => <li>{names.has(c) ? <a class="btn" href={`#${c}`} lang="en">{names.get(c)}</a> : <span lang="en">{c}</span>}</li>)}</ul>
+      )}
+      {upgrades.has(i.slug) && (
+        <p>{t.upgradesInto}:</p>
+        <ul>{upgrades.get(i.slug)!.map((u) => <li><a class="btn" href={`#${u.slug}`} lang="en">{u.name}</a></li>)}</ul>
       )}
     </div>
   ))}
