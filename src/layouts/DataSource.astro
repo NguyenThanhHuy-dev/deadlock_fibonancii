@@ -4,4 +4,4 @@ import { ui, type Lang } from '../i18n';
 
 const t = ui[Astro.props.lang as Lang];
 ---
-<p class="sources">{t.dataSource} <a href={meta.source}>{meta.source}</a>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.</p>
+<p class="sources">{t.gameVersion} {meta.game.version} (<time datetime={meta.game.date}>{meta.game.date}</time>). {t.latestPatch} <a href={meta.patch.link}>{meta.patch.title}</a> (<time datetime={meta.patch.date}>{meta.patch.date}</time>).<br />{t.dataSource} <a href={meta.source}>{meta.source}</a>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.</p>

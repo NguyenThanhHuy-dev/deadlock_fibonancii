@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import DataSource from '../../layouts/DataSource.astro';
 import Base from '../../layouts/Base.astro';
 import { langs, ui, type Lang } from '../../i18n';
 
@@ -14,6 +15,7 @@ const guides = (await getCollection('guides', (g) => g.id.startsWith(`${lang}/`)
 <Base lang={lang} title={t.siteName} path="">
   <h1>{t.siteName}</h1>
   <p>{t.tagline}</p>
+  <DataSource lang={lang} />
   <ul class="cards">
     <li><a href={`${base}/${lang}/heroes/`}><strong>{t.heroes}</strong><span>{t.heroesSummary}</span></a></li>
     <li><a href={`${base}/${lang}/items/`}><strong>{t.items}</strong><span>{t.itemsSummary}</span></a></li>

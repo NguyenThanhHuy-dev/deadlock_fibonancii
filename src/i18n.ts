@@ -19,6 +19,7 @@ export const ui = {
     results: 'Results:', noResults: 'Nothing matches these filters.',
     abilities: 'Abilities', ultimate: 'Ultimate', tier: 'Tier', active: 'Active', passive: 'Passive',
     components: 'Components', dataSource: 'Data source:', fetched: 'Fetched on',
+    gameVersion: 'Game version', latestPatch: 'Latest patch:', outdated: 'A game patch was released after this page was checked. Some details may be out of date.',
   },
   vi: {
     siteName: 'Cẩm nang Deadlock',
@@ -37,5 +38,6 @@ export const ui = {
     results: 'Số kết quả:', noResults: 'Không có mục nào khớp bộ lọc.',
     abilities: 'Kỹ năng', ultimate: 'Chiêu cuối', tier: 'Bậc', active: 'Kích hoạt', passive: 'Bị động',
     components: 'Đồ ghép', dataSource: 'Nguồn dữ liệu:', fetched: 'Lấy ngày',
+    gameVersion: 'Phiên bản game', latestPatch: 'Bản cập nhật mới nhất:', outdated: 'Game đã có bản cập nhật sau ngày đối chiếu bài này. Một số chi tiết có thể đã cũ.',
   },
 } satisfies Record<Lang, Record<string, string>>;

@@ -91,7 +91,9 @@ async function get(path) {
   return res.json();
 }
 
-const [rawHeroes, rawItems] = await Promise.all([get('/v1/assets/heroes?only_active=true'), get('/v1/assets/items')]);
+const [rawHeroes, rawItems, steam, feed] = await Promise.all(
+  ['/v1/assets/heroes?only_active=true', '/v1/assets/items', '/v1/assets/steam-info', '/v2/patches'].map(get),
+);
 const byClass = new Map(rawItems.map((i) => [i.class_name, i]));
 
 const heroes = rawHeroes
@@ -142,7 +144,17 @@ for (const list of [heroes, items]) {
 }
 assert.ok(items.every((i) => ['weapon', 'vitality', 'spirit'].includes(i.slot) && Number.isFinite(i.cost) && Number.isFinite(i.tier)), 'bad item slot, cost or tier');
 
-const meta = { fetched: new Date().toISOString().slice(0, 10), source: SOURCE };
+const [latest] = [...feed].sort((a, b) => Date.parse(b.pub_date) - Date.parse(a.pub_date));
+const link = new URL(latest.link);
+assert.ok(link.protocol === 'https:' && ['store.steampowered.com', 'forums.playdeadlock.com'].includes(link.hostname), 'unexpected patch link');
+const day = (value) => new Date(value).toISOString().slice(0, 10); // throws on a bad date
+assert.ok(Number.isInteger(steam.client_version), 'bad client version');
+const meta = {
+  fetched: day(Date.now()),
+  source: SOURCE,
+  game: { version: steam.client_version, date: day(`${steam.version_datetime}Z`) },
+  patch: { title: clean(latest.title), date: day(latest.pub_date), link: link.href },
+};
 await mkdir(OUT, { recursive: true });
 const files = Object.entries({ meta, heroes, items });
 for (const [name, data] of files) await writeFile(new URL(`${name}.json.tmp`, OUT), JSON.stringify(data, null, 2) + '\n');

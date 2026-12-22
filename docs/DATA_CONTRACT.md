@@ -5,7 +5,9 @@ All text fields are plain text: no HTML, no SVG.
 
 `src/data/meta.json`
 ```json
-{ "fetched": "2026-12-22", "source": "https://api.deadlock-api.com" }
+{ "fetched": "2026-12-22", "source": "https://api.deadlock-api.com",
+  "game": { "version": 6916, "date": "2026-12-20" },
+  "patch": { "title": "...", "date": "2026-12-20", "link": "https://store.steampowered.com/..." } }
 ```
 
 `src/data/heroes.json` (playable heroes only, sorted by name)
