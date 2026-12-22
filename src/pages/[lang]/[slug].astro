@@ -1,0 +1,28 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { ui, type Lang } from '../../i18n';
+
+export async function getStaticPaths() {
+  return (await getCollection('guides')).map((guide) => {
+    const [lang, slug] = guide.id.split('/');
+    return { params: { lang, slug }, props: { guide } };
+  });
+}
+
+const { lang, slug } = Astro.params as { lang: Lang; slug: string };
+const { guide } = Astro.props;
+const { Content } = await render(guide);
+const t = ui[lang];
+---
+<Base lang={lang} title={guide.data.title} path={`${slug}/`}>
+  <article>
+    <h1>{guide.data.title}</h1>
+    <Content />
+    <section class="sources">
+      <h2>{t.sources}</h2>
+      <ul>{guide.data.sources.map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
+      <p>{t.checked} {guide.data.checked.toISOString().slice(0, 10)}.</p>
+    </section>
+  </article>
+</Base>

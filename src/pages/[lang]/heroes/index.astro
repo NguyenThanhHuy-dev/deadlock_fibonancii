@@ -1,0 +1,38 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DataSource from '../../../layouts/DataSource.astro';
+import Filter from '../../../layouts/Filter.astro';
+import heroes from '../../../data/heroes.json';
+import { langs, ui, type Lang } from '../../../i18n';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const levels = [...new Set(heroes.map((h) => h.complexity))].sort((a, b) => a - b);
+---
+<Base lang={lang} title={t.heroes} path="heroes/">
+  <h1>{t.heroes}</h1>
+  <DataSource lang={lang} />
+  <Filter lang={lang} total={heroes.length}>
+    <label>{t.complexity}
+      <select name="complexity">
+        <option value="">{t.all}</option>
+        {levels.map((l) => <option value={l}>{l}</option>)}
+      </select>
+    </label>
+  </Filter>
+  <ul class="cards grid">
+    {heroes.map((h) => (
+      <li data-complexity={h.complexity} data-q={[h.name, h.gunTag, ...h.tags, h.summary, ...h.abilities.map((a) => a.name)].join(' ').toLowerCase()}>
+        <a href={`${base}/${lang}/heroes/${h.slug}/`}>
+          <img src={h.image} alt="" width="160" height="160" loading="lazy" />
+          <strong lang="en">{h.name}</strong>
+          <span>{t.complexity}: {h.complexity}</span>
+          <span lang="en">{h.gunTag}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

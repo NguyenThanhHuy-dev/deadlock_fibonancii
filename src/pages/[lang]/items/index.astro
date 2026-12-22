@@ -1,0 +1,50 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DataSource from '../../../layouts/DataSource.astro';
+import Filter from '../../../layouts/Filter.astro';
+import items from '../../../data/items.json';
+import { langs, ui, type Lang } from '../../../i18n';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
+const costs = [...new Set(items.map((i) => i.cost))].sort((a, b) => a - b);
+const names = new Map(items.map((i) => [i.slug, i.name]));
+---
+<Base lang={lang} title={t.items} path="items/">
+  <h1>{t.items}</h1>
+  <DataSource lang={lang} />
+  <Filter lang={lang} total={items.length}>
+    <label>{t.slot}
+      <select name="slot">
+        <option value="">{t.all}</option>
+        {Object.entries(slots).map(([value, name]) => <option value={value}>{name}</option>)}
+      </select>
+    </label>
+    <label>{t.price}
+      <select name="cost">
+        <option value="">{t.all}</option>
+        {costs.map((c) => <option value={c}>{c === 9999 ? t.brawlOnly : c}</option>)}
+      </select>
+    </label>
+  </Filter>
+  <ul class="cards grid">
+    {items.map((i) => (
+      <li id={i.slug} class={`card ${i.slot}`} data-slot={i.slot} data-cost={i.cost}
+        data-q={[i.name, i.description, ...i.stats.map((s) => `${s.label} ${s.value}`)].join(' ').toLowerCase()}>
+        <img src={i.image} alt="" width="48" height="48" loading="lazy" />
+        <h2 lang="en">{i.name}</h2>
+        <p><span class="badge" lang="en">{slots[i.slot]}</span> {i.cost === 9999 ? t.brawlOnly : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
+        {i.description && <p class="text" lang="en">{i.description}</p>}
+        <dl class="stats" lang="en">{i.stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl>
+        {i.components.length > 0 && (
+          <p>{t.components}: {i.components.map((c, n) => (
+            <Fragment>{n > 0 && ', '}{names.has(c) ? <a href={`#${c}`} lang="en">{names.get(c)}</a> : <span lang="en">{c}</span>}</Fragment>
+          ))}</p>
+        )}
+      </li>
+    ))}
+  </ul>
+</Base>

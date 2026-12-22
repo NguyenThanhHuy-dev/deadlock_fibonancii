@@ -1,0 +1,41 @@
+export const langs = ['en', 'vi'] as const;
+export type Lang = (typeof langs)[number];
+
+export const ui = {
+  en: {
+    siteName: 'Deadlock Guide',
+    tagline: 'Game basics, macro and timings for a small group of friends.',
+    home: 'Home',
+    switchTo: 'Tiếng Việt',
+    sources: 'Sources',
+    checked: 'Checked against sources on',
+    license: 'Guide text is adapted from the listed sources, mainly the Deadlock Wiki, and shared under',
+    disclaimer: 'Unofficial fan site. Not affiliated with or endorsed by Valve.',
+    skip: 'Skip to content',
+    nav: 'Main', heroes: 'Heroes', items: 'Items',
+    heroesSummary: 'Every playable hero and their four abilities.',
+    itemsSummary: 'All shop items with effects, stats and components.',
+    search: 'Search', complexity: 'Complexity', slot: 'Slot', price: 'Price (souls)', brawlOnly: 'Street Brawl only', all: 'All',
+    results: 'Results:', noResults: 'Nothing matches these filters.',
+    abilities: 'Abilities', ultimate: 'Ultimate', tier: 'Tier', active: 'Active', passive: 'Passive',
+    components: 'Components', dataSource: 'Data source:', fetched: 'Fetched on',
+  },
+  vi: {
+    siteName: 'Cẩm nang Deadlock',
+    tagline: 'Cách chơi cơ bản, macro và mốc thời gian cho nhóm bạn chơi cùng.',
+    home: 'Trang chủ',
+    switchTo: 'English',
+    sources: 'Nguồn',
+    checked: 'Đối chiếu với nguồn ngày',
+    license: 'Nội dung được biên soạn lại từ các nguồn đã ghi, chủ yếu là Deadlock Wiki, và chia sẻ theo giấy phép',
+    disclaimer: 'Trang của người hâm mộ, không thuộc và không được Valve bảo trợ.',
+    skip: 'Bỏ qua tới nội dung',
+    nav: 'Chính', heroes: 'Tướng', items: 'Trang bị',
+    heroesSummary: 'Tất cả tướng chơi được và bốn kỹ năng của từng tướng.',
+    itemsSummary: 'Toàn bộ trang bị trong cửa hàng: hiệu ứng, chỉ số và đồ ghép.',
+    search: 'Tìm kiếm', complexity: 'Độ khó', slot: 'Loại', price: 'Giá (souls)', brawlOnly: 'Chỉ có ở Street Brawl', all: 'Tất cả',
+    results: 'Số kết quả:', noResults: 'Không có mục nào khớp bộ lọc.',
+    abilities: 'Kỹ năng', ultimate: 'Chiêu cuối', tier: 'Bậc', active: 'Kích hoạt', passive: 'Bị động',
+    components: 'Đồ ghép', dataSource: 'Nguồn dữ liệu:', fetched: 'Lấy ngày',
+  },
+} satisfies Record<Lang, Record<string, string>>;

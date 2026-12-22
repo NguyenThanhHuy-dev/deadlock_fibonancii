@@ -1,0 +1,53 @@
+---
+title: "Mốc thời gian trong trận"
+summary: "Phút nào có gì trên bản đồ, và bao lâu thì hồi lại."
+order: 3
+checked: 2026-12-22
+sources:
+  - name: "Deadlock Wiki: Cursed Apple (map)"
+    url: https://deadlock.wiki/Cursed_Apple
+  - name: "Deadlock Wiki: Strategy"
+    url: https://deadlock.wiki/Strategy
+  - name: "Deadlock Wiki: Troopers"
+    url: https://deadlock.wiki/Troopers
+  - name: "Deadlock Wiki: Sinner's Sacrifice"
+    url: https://deadlock.wiki/Sinner%27s_Sacrifice
+  - name: "Deadlock Wiki: Unstable Rift"
+    url: https://deadlock.wiki/Unstable_Rift
+---
+
+Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve chỉnh các mốc này khá thường xuyên.
+
+| Thời điểm | Sự kiện |
+|---|---|
+| 0:00 | Mid-Boss đã có sẵn trong hang. Lính ra 30 giây một đợt |
+| 2:00 | Bãi quái dễ |
+| 2:30 | Healing Snacks |
+| 3:00 | Phần lớn thùng gỗ và Buff Container |
+| 5:00 | Bridge buff, bãi quái vừa |
+| 6:00 | Mở Zipline Boost |
+| 8:00 | Bãi quái khó, Sinner's Sacrifice |
+| 10:00 | Soul Urn đầu tiên (York). Buff vĩnh viễn mạnh hơn |
+| 11:00 (±1 phút) | Unstable Rift đầu tiên |
+| 12:00 | Guardian hết giảm sát thương |
+| 18:00 | Walker hết giảm sát thương |
+| 20:00 | Lính ra 25 giây một đợt |
+| 30:00 | Buff vĩnh viễn lên bậc cao nhất |
+| 35:00 | Lính ra 20 giây một đợt, lính thêm 50% máu |
+
+## Hồi lại
+
+| Thứ gì | Bao lâu |
+|---|---|
+| Bãi quái dễ | 1:25 sau khi dọn sạch |
+| Bãi quái vừa | 4:40 sau khi dọn sạch |
+| Bãi quái khó | 5:20 sau khi dọn sạch |
+| Sinner's Sacrifice | 5:00 sau khi bị phá (nếu chung bãi quái: sau khi dọn sạch cả bãi) |
+| Thùng gỗ / Buff Container | 2:45 / 3:00 |
+| Healing Snack | 2:00 |
+| Bridge buff | Mỗi 5:00 |
+| Soul Urn | Mỗi 5 phút, luân phiên hai đường cánh. Lùi lại nếu bình đang được vác |
+| Unstable Rift | Khoảng 7 phút (±1) sau khi kết thúc |
+| Mid-Boss | 7:00 sau lần chết đầu, 6:00 sau lần hai, các lần sau 5:00 |
+
+Trang Strategy trên wiki ghi mốc Rift hơi khác (lần đầu từ 10:00 đến 12:00, sau đó mỗi 8 phút).

@@ -1,0 +1,39 @@
+---
+import '../styles/global.css';
+import { ui, type Lang } from '../i18n';
+
+interface Props { lang: Lang; title: string; path: string }
+const { lang, title, path } = Astro.props;
+const t = ui[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const other: Lang = lang === 'en' ? 'vi' : 'en';
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header>
+      <a class="brand" href={`${base}/${lang}/`}>{t.siteName}</a>
+      <nav aria-label={t.nav}>
+        <a href={`${base}/${lang}/heroes/`} aria-current={path.startsWith('heroes/') ? 'page' : undefined}>{t.heroes}</a>
+        <a href={`${base}/${lang}/items/`} aria-current={path === 'items/' ? 'page' : undefined}>{t.items}</a>
+      </nav>
+      <a class="lang" id="lang" href={`${base}/${other}/${path}`} hreflang={other} lang={other} data-lang={other}>{t.switchTo}</a>
+    </header>
+    <main id="main"><slot /></main>
+    <footer>
+      <p>{t.license} <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
+      <p>{t.disclaimer}</p>
+    </footer>
+    <script>
+      const link = document.getElementById('lang')!;
+      link.addEventListener('click', () => localStorage.setItem('lang', link.dataset.lang!));
+    </script>
+  </body>
+</html>

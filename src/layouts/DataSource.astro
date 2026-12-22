@@ -1,0 +1,7 @@
+---
+import meta from '../data/meta.json';
+import { ui, type Lang } from '../i18n';
+
+const t = ui[Astro.props.lang as Lang];
+---
+<p class="sources">{t.dataSource} <a href={meta.source}>{meta.source}</a>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.</p>

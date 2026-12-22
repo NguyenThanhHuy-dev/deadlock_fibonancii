@@ -1,0 +1,37 @@
+---
+import { ui, type Lang } from '../i18n';
+
+interface Props { lang: Lang; total: number }
+const t = ui[Astro.props.lang];
+---
+<form class="filters" role="search">
+  <label>{t.search}<input type="search" name="q" autocomplete="off" /></label>
+  <slot />
+</form>
+<p role="status">{t.results} <span id="count">{Astro.props.total}</span></p>
+<p id="empty" hidden>{t.noResults}</p>
+
+<script>
+  // Cards carry data-q (searchable text) plus one data-<name> per <select name>.
+  const form = document.querySelector<HTMLFormElement>('.filters')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-q]')];
+  function apply() {
+    const values = [...new FormData(form)] as [string, string][];
+    let count = 0;
+    for (const card of cards) {
+      card.hidden = !values.every(([key, v]) =>
+        key === 'q' ? card.dataset.q!.includes(v.trim().toLowerCase()) : !v || card.dataset[key] === v);
+      if (!card.hidden) count++;
+    }
+    document.getElementById('count')!.textContent = String(count);
+    document.getElementById('empty')!.hidden = count > 0;
+  }
+  form.addEventListener('input', apply);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  // A component link may point at a card the filters hide.
+  addEventListener('hashchange', () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.hidden) { form.reset(); apply(); target.scrollIntoView(); }
+  });
+  apply(); // the browser may restore field values on back navigation
+</script>

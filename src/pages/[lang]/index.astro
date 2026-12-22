@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { langs, ui, type Lang } from '../../i18n';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const guides = (await getCollection('guides', (g) => g.id.startsWith(`${lang}/`)))
+  .sort((a, b) => a.data.order - b.data.order);
+---
+<Base lang={lang} title={t.siteName} path="">
+  <h1>{t.siteName}</h1>
+  <p>{t.tagline}</p>
+  <ul class="cards">
+    <li><a href={`${base}/${lang}/heroes/`}><strong>{t.heroes}</strong><span>{t.heroesSummary}</span></a></li>
+    <li><a href={`${base}/${lang}/items/`}><strong>{t.items}</strong><span>{t.itemsSummary}</span></a></li>
+    {guides.map((g) => (
+      <li>
+        <a href={`${base}/${g.id}/`}><strong>{g.data.title}</strong><span>{g.data.summary}</span></a>
+      </li>
+    ))}
+  </ul>
+</Base>
