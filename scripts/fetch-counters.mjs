@@ -77,6 +77,9 @@ for (const hero of heroes) {
   }
 }
 assert.ok(failed < heroes.length / 2, `${failed} of ${heroes.length} heroes failed`);
+// A renamed field (wins, matches) gives empty rows without any request error.
+const filled = Object.values(out).filter((h) => h.rows.length).length;
+assert.ok(filled > heroes.length / 2, `only ${filled} heroes have counter items`);
 
 await writeFile(new URL('counters.json.tmp', OUT), JSON.stringify({ heroes: out }) + '\n');
 await rename(new URL('counters.json.tmp', OUT), new URL('counters.json', OUT));

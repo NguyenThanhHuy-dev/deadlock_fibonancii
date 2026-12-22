@@ -15,6 +15,8 @@ Chỉ cần tài khoản GitHub có quyền ghi vào repo. Làm hết trên trì
 
 Bài tiếng Việt nằm ở `src/content/posts/vi/`, tiếng Anh ở `src/content/posts/en/`. Hai bản **cùng tên file** thì nút đổi ngôn ngữ chuyển qua lại giữa chúng. Chỉ có một ngôn ngữ cũng được.
 
+Bài không dùng được mã HTML (sẽ hiện thành chữ) và chỉ nhận link `http`, `https`, `mailto`.
+
 ## Sửa bài
 Mở bài trên web, kéo xuống cuối, bấm **Sửa bài này**, sửa rồi **Commit changes**. Nên thêm dòng `updated: 2026-12-23` (ngày bạn sửa). Đừng đổi tên file, link cũ sẽ hỏng.
 

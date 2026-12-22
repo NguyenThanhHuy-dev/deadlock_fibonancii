@@ -7,9 +7,10 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "node scripts/check.mjs",
-    "data": "node scripts/fetch-data.mjs && node scripts/fetch-stats.mjs && node scripts/fetch-map.mjs && (node scripts/fetch-counters.mjs || echo '::warning::counters fetch failed, kept the old counters.json') && (node scripts/fetch-builds.mjs || echo '::warning::builds fetch failed, kept the old builds.json')"
+    "data": "node scripts/fetch-data.mjs && (node scripts/fetch-stats.mjs || echo '::warning::stats fetch failed, kept the old files') && (node scripts/fetch-map.mjs || echo '::warning::map fetch failed, kept the old map.json') && (node scripts/fetch-counters.mjs || echo '::warning::counters fetch failed, kept the old counters.json') && (node scripts/fetch-builds.mjs || echo '::warning::builds fetch failed, kept the old builds.json')"
   },
   "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
     "astro": "^6.4.8"
   }
 }

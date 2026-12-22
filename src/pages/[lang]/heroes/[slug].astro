@@ -28,9 +28,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 type Row = { slug: string; matches: number; winRate: number; phase?: string };
 const stats = (heroMeta as Record<string, { items?: Row[]; counters?: Row[]; synergies?: Row[] }>)[hero.slug];
 // Rows whose slug has no page are dropped.
-const known = (rows: Row[] = [], all: { slug: string; name: string; image: string }[], href: (slug: string) => string) => {
+const known = (rows: Row[] = [], all: { slug: string; name: string; image: string; icon?: string }[], href: (slug: string) => string) => {
   const by = new Map(all.map((x) => [x.slug, x]));
-  return rows.filter((r) => by.has(r.slug)).map((r) => ({ ...r, name: by.get(r.slug)!.name, image: by.get(r.slug)!.image, href: href(r.slug) }));
+  return rows.filter((r) => by.has(r.slug)).map((r) => ({ ...r, name: by.get(r.slug)!.name, image: by.get(r.slug)!.icon ?? by.get(r.slug)!.image, href: href(r.slug) }));
 };
 const bought = known(stats?.items, items, (slug) => `${base}/${lang}/items/#${slug}`);
 const heroHref = (slug: string) => `${base}/${lang}/heroes/${slug}/`;

@@ -112,6 +112,7 @@ const heroes = rawHeroes
     id: h.id,
     name: clean(h.name),
     image: imageUrl(h.images?.icon_hero_card_webp ?? h.images?.icon_hero_card),
+    icon: imageUrl(h.images?.icon_image_small_webp ?? h.images?.icon_image_small),
     complexity: Number(h.complexity) || 0,
     gunTag: clean(h.gun_tag),
     tags: (h.tags ?? []).map(clean),
@@ -155,6 +156,11 @@ for (const list of [heroes, items]) {
 }
 assert.ok([...heroes, ...items].every((x) => Number.isInteger(x.id)), 'missing id');
 assert.ok(items.every((i) => ['weapon', 'vitality', 'spirit'].includes(i.slot) && Number.isFinite(i.cost) && Number.isFinite(i.tier)), 'bad item slot, cost or tier');
+
+// A moved image host or renamed property would otherwise blank the site silently.
+assert.ok(heroes.every((h) => h.image && h.icon && h.abilities.every((a) => a.image)), 'hero or ability without image');
+assert.ok(items.every((i) => i.image), 'item without image');
+assert.ok(items.filter((i) => i.stats.length).length >= items.length * 0.9, 'items lost their stats');
 
 const [latest] = [...feed].sort((a, b) => Date.parse(b.pub_date) - Date.parse(a.pub_date));
 const link = new URL(latest.link);

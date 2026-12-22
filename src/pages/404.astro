@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import { base } from '../components/nav';
+---
+<Base lang="vi" title="404" path="">
+  <h1>Không tìm thấy trang</h1>
+  <p lang="en">Page not found.</p>
+  <p><a class="btn" href={`${base}/vi/`}>Về trang chủ</a> <a class="btn" href={`${base}/en/`} lang="en">English home</a></p>
+</Base>

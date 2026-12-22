@@ -59,7 +59,7 @@ const pct = (v: number) => percent(lang, v);
               {r.list.map((h) => (
                 <li>
                   <a href={`${base}/${lang}/heroes/${h.slug}/`}>
-                    <img src={bySlug.get(h.slug)!.image} alt="" width="160" height="160" loading="lazy" />
+                    <img src={bySlug.get(h.slug)!.icon} alt="" width="128" height="128" loading="lazy" />
                     <strong lang="en">{bySlug.get(h.slug)!.name}</strong>
                     <span class="win"><span class="label">{t.winRate}: </span>{pct(h.winRate)}</span>
                     <span class="more">{t.pickRate}: {pct(h.pickRate)} · {t.matches}: {count(lang, h.matches)}</span>

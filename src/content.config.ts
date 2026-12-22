@@ -2,6 +2,8 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+const webUrl = z.url({ protocol: /^https?$/ });
+
 const guides = defineCollection({
   // id = "<lang>/<slug>"
   loader: glob({ pattern: '{en,vi}/*.md', base: './src/content' }),
@@ -10,7 +12,7 @@ const guides = defineCollection({
     summary: z.string(),
     order: z.number(),
     checked: z.coerce.date(),
-    sources: z.array(z.object({ name: z.string(), url: z.url() })).min(1),
+    sources: z.array(z.object({ name: z.string(), url: webUrl })).min(1),
   }),
 });
 
@@ -26,7 +28,7 @@ const posts = defineCollection({
     author: z.string(),
     items: z.array(z.string()).default([]),
     heroes: z.array(z.string()).default([]),
-    sources: z.array(z.object({ name: z.string(), url: z.url() })).default([]),
+    sources: z.array(z.object({ name: z.string(), url: webUrl })).default([]),
   }),
 });
 

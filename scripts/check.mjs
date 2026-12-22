@@ -57,3 +57,10 @@ for (const lang of ['en', 'vi'])
   for (const { u } of JSON.parse(readFileSync(`dist/${lang}/search.json`, 'utf8')))
     assert.ok(existsSync(`dist/${u.slice(base.length).split('#')[0]}index.html`), `search: broken link ${u}`);
 console.log('ok');
+
+// Posts can arrive by pull request: raw HTML and script links must come out harmless.
+const { default: safeMarkdown } = await import('./safe-markdown.mjs');
+const tree = { children: [{ type: 'html', value: '<img onerror=x>' }, { type: 'html', value: '<!--a--><script>x</script><!--b-->' },
+  { type: 'link', url: ' java\tscript:x' }, { type: 'link', url: 'https://a.b' }, { type: 'link', url: '../x' }] };
+safeMarkdown()(tree);
+if (JSON.stringify(tree.children.map((n) => n.url ?? n.type)) !== '["text","text","#","https://a.b","../x"]') throw new Error('safe-markdown let something through');

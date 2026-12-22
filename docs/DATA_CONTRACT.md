@@ -12,7 +12,7 @@ All text fields are plain text: no HTML, no SVG.
 
 `src/data/heroes.json` (playable heroes only, sorted by name)
 ```json
-[{ "slug": "infernus", "id": 1, "name": "Infernus", "image": "https://...webp", "complexity": 1,
+[{ "slug": "infernus", "id": 1, "name": "Infernus", "image": "https://...webp", "icon": "https://...small webp", "complexity": 1,
    "gunTag": "Rapid Fire", "tags": ["Arsonist"], "summary": "role/playstyle text or empty",
    "abilities": [{ "name": "Catalyst", "image": "https://...", "ultimate": false,
                    "description": "text", "stats": [{ "label": "Cooldown", "value": "30s" }] }] }]

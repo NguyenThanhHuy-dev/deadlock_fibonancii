@@ -4,6 +4,7 @@
     "id": 6,
     "name": "Abrams",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_sm.webp",
     "complexity": 1,
     "gunTag": "Shotgun",
     "tags": [
@@ -104,6 +105,7 @@
     "id": 77,
     "name": "Apollo",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_sm.webp",
     "complexity": 2,
     "gunTag": "Spreadshot",
     "tags": [
@@ -244,6 +246,7 @@
     "id": 88,
     "name": "Baba",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_sm.webp",
     "complexity": 1,
     "gunTag": "Heavy Artillery",
     "tags": [
@@ -420,6 +423,7 @@
     "id": 15,
     "name": "Bebop",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_sm.webp",
     "complexity": 2,
     "gunTag": "Beam Weapon",
     "tags": [
@@ -544,6 +548,7 @@
     "id": 72,
     "name": "Billy",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_sm.webp",
     "complexity": 3,
     "gunTag": "Close Range",
     "tags": [
@@ -660,6 +665,7 @@
     "id": 16,
     "name": "Calico",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_sm.webp",
     "complexity": 2,
     "gunTag": "Spreadshot",
     "tags": [
@@ -776,6 +782,7 @@
     "id": 81,
     "name": "Celeste",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_sm.webp",
     "complexity": 2,
     "gunTag": "Burst Fire",
     "tags": [
@@ -936,6 +943,7 @@
     "id": 78,
     "name": "Deadman Danny",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_sm.webp",
     "complexity": 2,
     "gunTag": "",
     "tags": [
@@ -1088,6 +1096,7 @@
     "id": 64,
     "name": "Drifter",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_sm.webp",
     "complexity": 3,
     "gunTag": "Spreadshot",
     "tags": [
@@ -1204,6 +1213,7 @@
     "id": 11,
     "name": "Dynamo",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_sm.webp",
     "complexity": 2,
     "gunTag": "Pistol",
     "tags": [
@@ -1324,6 +1334,7 @@
     "id": 76,
     "name": "Graves",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_sm.webp",
     "complexity": 2,
     "gunTag": "Pistol",
     "tags": [
@@ -1480,6 +1491,7 @@
     "id": 17,
     "name": "Grey Talon",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_sm.webp",
     "complexity": 2,
     "gunTag": "Bow",
     "tags": [
@@ -1604,6 +1616,7 @@
     "id": 13,
     "name": "Haze",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_sm.webp",
     "complexity": 1,
     "gunTag": "Rapid Fire",
     "tags": [
@@ -1732,6 +1745,7 @@
     "id": 14,
     "name": "Holliday",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_sm.webp",
     "complexity": 3,
     "gunTag": "Pistol",
     "tags": [
@@ -1868,6 +1882,7 @@
     "id": 1,
     "name": "Infernus",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_sm.webp",
     "complexity": 1,
     "gunTag": "Rapid Fire",
     "tags": [
@@ -2020,6 +2035,7 @@
     "id": 20,
     "name": "Ivy",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_sm.webp",
     "complexity": 3,
     "gunTag": "Rapid Fire",
     "tags": [
@@ -2156,6 +2172,7 @@
     "id": 12,
     "name": "Kelvin",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_sm.webp",
     "complexity": 2,
     "gunTag": "Heavy Hitter",
     "tags": [
@@ -2308,6 +2325,7 @@
     "id": 4,
     "name": "Lady Geist",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_sm.webp",
     "complexity": 2,
     "gunTag": "Pistol",
     "tags": [
@@ -2452,6 +2470,7 @@
     "id": 31,
     "name": "Lash",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_sm.webp",
     "complexity": 3,
     "gunTag": "Burst Fire",
     "tags": [
@@ -2580,6 +2599,7 @@
     "id": 8,
     "name": "McGinnis",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_sm.webp",
     "complexity": 1,
     "gunTag": "Heavy Artillery",
     "tags": [
@@ -2736,6 +2756,7 @@
     "id": 63,
     "name": "Mina",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_sm.webp",
     "complexity": 3,
     "gunTag": "Pistol",
     "tags": [
@@ -2852,6 +2873,7 @@
     "id": 52,
     "name": "Mirage",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_sm.webp",
     "complexity": 2,
     "gunTag": "Pistol",
     "tags": [
@@ -3012,6 +3034,7 @@
     "id": 18,
     "name": "Mo & Krill",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_sm.webp",
     "complexity": 3,
     "gunTag": "Spreadshot",
     "tags": [
@@ -3132,6 +3155,7 @@
     "id": 87,
     "name": "Nurse Harrow",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_sm.webp",
     "complexity": 1,
     "gunTag": "Projectile",
     "tags": [
@@ -3288,6 +3312,7 @@
     "id": 67,
     "name": "Paige",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_sm.webp",
     "complexity": 1,
     "gunTag": "Projectile",
     "tags": [
@@ -3436,6 +3461,7 @@
     "id": 10,
     "name": "Paradox",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_sm.webp",
     "complexity": 3,
     "gunTag": "Burst Fire",
     "tags": [
@@ -3596,6 +3622,7 @@
     "id": 50,
     "name": "Pocket",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_sm.webp",
     "complexity": 2,
     "gunTag": "Spreadshot",
     "tags": [
@@ -3708,6 +3735,7 @@
     "id": 84,
     "name": "Rat King",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_sm.webp",
     "complexity": 3,
     "gunTag": "Spreadshot",
     "tags": [
@@ -3868,6 +3896,7 @@
     "id": 79,
     "name": "Rem",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_sm.webp",
     "complexity": 3,
     "gunTag": "",
     "tags": [
@@ -4032,6 +4061,7 @@
     "id": 2,
     "name": "Seven",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_sm.webp",
     "complexity": 1,
     "gunTag": "Burst Fire",
     "tags": [
@@ -4164,6 +4194,7 @@
     "id": 19,
     "name": "Shiv",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_sm.webp",
     "complexity": 3,
     "gunTag": "Spreadshot",
     "tags": [
@@ -4300,6 +4331,7 @@
     "id": 80,
     "name": "Silver",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_sm.webp",
     "complexity": 1,
     "gunTag": "Long Range",
     "tags": [
@@ -4440,6 +4472,7 @@
     "id": 60,
     "name": "Sinclair",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_sm.webp",
     "complexity": 4,
     "gunTag": "Burst Fire",
     "tags": [
@@ -4576,6 +4609,7 @@
     "id": 85,
     "name": "Solomon",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_sm.webp",
     "complexity": 1,
     "gunTag": "Projectile",
     "tags": [
@@ -4740,6 +4774,7 @@
     "id": 69,
     "name": "The Doorman",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_sm.webp",
     "complexity": 1,
     "gunTag": "Pistol",
     "tags": [
@@ -4872,6 +4907,7 @@
     "id": 65,
     "name": "Venator",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_sm.webp",
     "complexity": 2,
     "gunTag": "Crossbow",
     "tags": [
@@ -5008,6 +5044,7 @@
     "id": 66,
     "name": "Victor",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_sm.webp",
     "complexity": 2,
     "gunTag": "Pistol",
     "tags": [
@@ -5132,6 +5169,7 @@
     "id": 3,
     "name": "Vindicta",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_sm.webp",
     "complexity": 1,
     "gunTag": "Long Range",
     "tags": [
@@ -5280,6 +5318,7 @@
     "id": 86,
     "name": "Violet",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_sm.webp",
     "complexity": 1,
     "gunTag": "Projectile",
     "tags": [
@@ -5428,6 +5467,7 @@
     "id": 35,
     "name": "Viscous",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_sm.webp",
     "complexity": 2,
     "gunTag": "Projectile",
     "tags": [
@@ -5564,6 +5604,7 @@
     "id": 58,
     "name": "Vyper",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_sm.webp",
     "complexity": 1,
     "gunTag": "Rapid Fire",
     "tags": [
@@ -5696,6 +5737,7 @@
     "id": 25,
     "name": "Warden",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_sm.webp",
     "complexity": 2,
     "gunTag": "Heavy Hitter",
     "tags": [
@@ -5840,6 +5882,7 @@
     "id": 7,
     "name": "Wraith",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_sm.webp",
     "complexity": 1,
     "gunTag": "Rapid Fire",
     "tags": [
@@ -5972,6 +6015,7 @@
     "id": 27,
     "name": "Yamato",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp",
+    "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_sm.webp",
     "complexity": 3,
     "gunTag": "Spreadshot",
     "tags": [

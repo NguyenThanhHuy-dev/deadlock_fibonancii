@@ -10,8 +10,8 @@ export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
 
 const lang = Astro.params.lang as Lang;
 const t = trackerUi[lang];
-const byId = (list: { id: number; slug: string; name: string; image: string }[]) =>
-  Object.fromEntries(list.map(({ id, slug, name, image }) => [id, { slug, name, image }]));
+const byId = (list: { id: number; slug: string; name: string; image: string; icon?: string }[]) =>
+  Object.fromEntries(list.map(({ id, slug, name, image, icon }) => [id, { slug, name, image: icon ?? image }]));
 const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items: byId(items) };
 ---
 <Base lang={lang} title={ui[lang].tracker} path="tracker/">
