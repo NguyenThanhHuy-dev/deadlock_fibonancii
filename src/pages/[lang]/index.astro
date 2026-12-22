@@ -17,8 +17,9 @@ const guides = (await getCollection('guides', (g) => g.id.startsWith(`${lang}/`)
   <p>{t.tagline}</p>
   <DataSource lang={lang} />
   <ul class="cards">
-    <li><a href={`${base}/${lang}/heroes/`}><strong>{t.heroes}</strong><span>{t.heroesSummary}</span></a></li>
-    <li><a href={`${base}/${lang}/items/`}><strong>{t.items}</strong><span>{t.itemsSummary}</span></a></li>
+    {(['heroes', 'items', 'tiers', 'map', 'patches'] as const).map((key) => (
+      <li><a href={`${base}/${lang}/${key}/`}><strong>{t[key]}</strong><span>{t[`${key}Summary`]}</span></a></li>
+    ))}
     {guides.map((g) => (
       <li>
         <a href={`${base}/${g.id}/`}><strong>{g.data.title}</strong><span>{g.data.summary}</span></a>

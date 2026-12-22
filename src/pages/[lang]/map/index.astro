@@ -1,0 +1,126 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DataSource from '../../../layouts/DataSource.astro';
+import map from '../../../data/map.json';
+import meta from '../../../data/meta.json';
+import { langs, ui, type Lang } from '../../../i18n';
+import { entries, mapUi, times } from '../../../i18n/map';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = mapUi[lang];
+const points: Record<string, number[][]> = map.points;
+const clock = (m: number) => `${m}:00`;
+const checked = '2026-12-22';
+const wiki = [
+  ['Cursed Apple (map)', 'Cursed_Apple'], ['Walker', 'Walker'], ['Mid-Boss', 'Midboss'], ['Soul Urn', 'Soul_Urn'],
+  ['Unstable Rift', 'Unstable_Rift'], ['The Curiosity Shop', 'The_Curiosity_Shop'], ['Sinner\'s Sacrifice', 'Sinner%27s_Sacrifice'], ['Strategy', 'Strategy'],
+];
+---
+<Base lang={lang} title={t.title} path="map/">
+  <h1>{t.title}</h1>
+  {meta.patch.date > checked && <p role="note"><strong>{ui[lang].outdated}</strong></p>}
+  <DataSource lang={lang} />
+  <p>{t.intro}</p>
+  <div class="times" role="group" aria-label={t.timeFilter}>
+    <span>{t.timeFilter}</span>
+    {times.map((m) => <button type="button" data-time={m} aria-pressed={String(m === times.at(-1))}>{clock(m)}</button>)}
+  </div>
+  <p role="status">{t.timeNote} <span id="now">{clock(times.at(-1)!)}</span></p>
+
+  <div class="viewer">
+    <div class="scroll">
+      <div class="map">
+        <img src={map.image} alt={t.imageAlt} width="1024" height="1024" />
+        {entries.map((e, i) => points[e.key].map(([x, y], n) => (
+          <button type="button" class={`pin ${e.group}`} style={`left:${x * 100}%;top:${y * 100}%`} data-key={e.key} data-from={e.from}
+            aria-label={`${i + 1}. ${e.name}`} aria-controls="info" aria-pressed="false" title={e.name}
+            tabindex={n ? -1 : undefined} aria-hidden={n ? 'true' : undefined}>{i + 1}</button>
+        )))}
+      </div>
+    </div>
+    <div id="info" class="info" aria-live="polite" hidden>
+      <div></div>
+      <button type="button" id="close">{t.close}</button>
+    </div>
+  </div>
+
+  <h2>{t.list}</h2>
+  <ol class="list">
+    {entries.map((e) => (
+      <li id={e.key} class={e.group} data-from={e.from}>
+        <h3 lang="en">{e.name}</h3>
+        <p>{e[lang]}</p>
+        {e.time && <p><strong>{e.time[lang]}</strong></p>}
+        <p class="later" hidden>{t.notYet} {clock(e.from)}</p>
+      </li>
+    ))}
+  </ol>
+
+  <p class="sources">{t.midbossNote}</p>
+  <h2>{t.sources}</h2>
+  <ul>
+    {wiki.map(([name, page]) => <li><a href={`https://deadlock.wiki/${page}`}>Deadlock Wiki: {name}</a></li>)}
+    <li><a href={map.source}>deadlock-api.com: map</a></li>
+  </ul>
+  <p class="sources">{t.checked} <time datetime={checked}>{checked}</time>. {t.snapshot} <time datetime={map.fetched}>{map.fetched}</time>.</p>
+</Base>
+
+<script>
+  const pins = [...document.querySelectorAll<HTMLButtonElement>('.pin')];
+  const info = document.getElementById('info')!;
+  let opener: HTMLButtonElement | undefined;
+
+  function show(key?: string) {
+    info.hidden = !key;
+    for (const pin of pins) pin.setAttribute('aria-pressed', String(pin.dataset.key === key));
+    if (!key) return;
+    const copy = document.getElementById(key)!.cloneNode(true) as HTMLElement;
+    const number = pins.find((p) => p.dataset.key === key)!.textContent;
+    copy.querySelector('h3')!.prepend(`${number}. `);
+    info.firstElementChild!.replaceChildren(...copy.children);
+  }
+  for (const pin of pins) pin.addEventListener('click', () => { opener = pin; show(pin.dataset.key); });
+  const close = () => { show(); opener?.focus(); };
+  document.getElementById('close')!.addEventListener('click', close);
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !info.hidden) close(); });
+
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-time]')];
+  for (const button of buttons) button.addEventListener('click', () => {
+    const now = Number(button.dataset.time);
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
+    for (const pin of pins) pin.hidden = Number(pin.dataset.from) > now;
+    for (const li of document.querySelectorAll<HTMLElement>('.list li'))
+      li.querySelector<HTMLElement>('.later')!.hidden = Number(li.dataset.from) <= now;
+    document.getElementById('now')!.textContent = `${now}:00`;
+    show();
+  });
+</script>
+
+<style is:global>
+  .area { --pin: #ece6da; }
+  .structure { --pin: #e8b25c; }
+  .shop { --pin: #6fc36a; }
+  .camp { --pin: #f08a7a; }
+  .event { --pin: #b58cf0; }
+  .times { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  .times button, .info button { min-width: 44px; min-height: 44px; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--muted); border-radius: 6px; cursor: pointer; }
+  .times button[aria-pressed='true'] { background: var(--accent); color: var(--bg); font-weight: 700; }
+  .times button:focus-visible, .info button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .scroll { overflow-x: auto; }
+  /* Below this width the pins pile up, so phones pan instead. */
+  .map { position: relative; min-width: 36rem; background: #8b8578; border-radius: 8px; }
+  .map img { display: block; width: 100%; height: auto; }
+  .pin { position: absolute; transform: translate(-50%, -50%); width: 24px; height: 24px; padding: 0; font: 700 12px/1 system-ui, sans-serif; color: #14120f; background: var(--pin); border: 2px solid #14120f; border-radius: 50%; cursor: pointer; }
+  .pin.area { border-radius: 4px; }
+  .pin:hover, .pin:focus-visible, .pin[aria-pressed='true'] { z-index: 1; outline: 3px solid #fff; box-shadow: 0 0 0 6px #14120f; }
+  .info { position: sticky; bottom: .5rem; z-index: 2; max-height: 45vh; overflow-y: auto; padding: .75rem 1rem; background: var(--panel); border: 1px solid var(--accent); border-radius: 8px; }
+  .info h3 { margin-top: 0; }
+  .list { padding-left: 2.5rem; }
+  .list li { margin-bottom: 1rem; }
+  .list li::marker { font-weight: 700; color: var(--pin); }
+  .list h3 { margin: 0; font-size: 1.1rem; }
+  .list p { margin: .25rem 0; }
+  .later { color: var(--muted); font-style: italic; }
+</style>

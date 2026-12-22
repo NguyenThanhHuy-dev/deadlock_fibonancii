@@ -97,7 +97,7 @@ const [rawHeroes, rawItems, steam, feed] = await Promise.all(
 const byClass = new Map(rawItems.map((i) => [i.class_name, i]));
 
 const heroes = rawHeroes
-  .filter((h) => h.player_selectable && !h.disabled && !h.in_development)
+  .filter((h) => h.player_selectable && !h.disabled)
   .map((h) => ({
     slug: slugify(h.name),
     name: clean(h.name),

@@ -1,0 +1,7306 @@
+{
+  "abrams": {
+    "items": [
+      {
+        "slug": "close-quarters",
+        "matches": 886772,
+        "winRate": 0.516,
+        "phase": "early"
+      },
+      {
+        "slug": "melee-lifesteal",
+        "matches": 843336,
+        "winRate": 0.517,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 583515,
+        "winRate": 0.518,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-strike",
+        "matches": 345713,
+        "winRate": 0.516,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 295824,
+        "winRate": 0.497,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 270601,
+        "winRate": 0.524,
+        "phase": "early"
+      },
+      {
+        "slug": "melee-charge",
+        "matches": 967041,
+        "winRate": 0.518,
+        "phase": "mid"
+      },
+      {
+        "slug": "stalker",
+        "matches": 738378,
+        "winRate": 0.521,
+        "phase": "mid"
+      },
+      {
+        "slug": "hunter-s-aura",
+        "matches": 698971,
+        "winRate": 0.532,
+        "phase": "mid"
+      },
+      {
+        "slug": "bullet-resist-shredder",
+        "matches": 630598,
+        "winRate": 0.527,
+        "phase": "mid"
+      },
+      {
+        "slug": "lifestrike",
+        "matches": 601521,
+        "winRate": 0.527,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-resilience",
+        "matches": 529346,
+        "winRate": 0.529,
+        "phase": "mid"
+      },
+      {
+        "slug": "crushing-fists",
+        "matches": 703126,
+        "winRate": 0.552,
+        "phase": "late"
+      },
+      {
+        "slug": "phantom-strike",
+        "matches": 364385,
+        "winRate": 0.581,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 199981,
+        "winRate": 0.583,
+        "phase": "late"
+      },
+      {
+        "slug": "spellbreaker",
+        "matches": 185739,
+        "winRate": 0.578,
+        "phase": "late"
+      },
+      {
+        "slug": "colossus",
+        "matches": 182129,
+        "winRate": 0.6,
+        "phase": "late"
+      },
+      {
+        "slug": "plated-armor",
+        "matches": 150573,
+        "winRate": 0.552,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 217528,
+        "winRate": 0.444
+      },
+      {
+        "slug": "seven",
+        "matches": 196667,
+        "winRate": 0.447
+      },
+      {
+        "slug": "paige",
+        "matches": 161715,
+        "winRate": 0.453
+      },
+      {
+        "slug": "rat-king",
+        "matches": 205507,
+        "winRate": 0.465
+      },
+      {
+        "slug": "baba",
+        "matches": 41004,
+        "winRate": 0.475
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 180425,
+        "winRate": 0.586
+      },
+      {
+        "slug": "paige",
+        "matches": 157883,
+        "winRate": 0.582
+      },
+      {
+        "slug": "seven",
+        "matches": 220612,
+        "winRate": 0.581
+      },
+      {
+        "slug": "rat-king",
+        "matches": 93451,
+        "winRate": 0.581
+      },
+      {
+        "slug": "baba",
+        "matches": 30646,
+        "winRate": 0.555
+      }
+    ]
+  },
+  "apollo": {
+    "items": [
+      {
+        "slug": "extra-spirit",
+        "matches": 704325,
+        "winRate": 0.502,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 652136,
+        "winRate": 0.498,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 546626,
+        "winRate": 0.5,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-regeneration",
+        "matches": 313264,
+        "winRate": 0.498,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 166863,
+        "winRate": 0.516,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 143459,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 732260,
+        "winRate": 0.502,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 602578,
+        "winRate": 0.51,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 601365,
+        "winRate": 0.509,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 586387,
+        "winRate": 0.503,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 481254,
+        "winRate": 0.505,
+        "phase": "mid"
+      },
+      {
+        "slug": "enchanter-s-emblem",
+        "matches": 453298,
+        "winRate": 0.512,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 638634,
+        "winRate": 0.52,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 363243,
+        "winRate": 0.569,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 272068,
+        "winRate": 0.522,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 208567,
+        "winRate": 0.577,
+        "phase": "late"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 181154,
+        "winRate": 0.531,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 101908,
+        "winRate": 0.585,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 170408,
+        "winRate": 0.425
+      },
+      {
+        "slug": "paige",
+        "matches": 118211,
+        "winRate": 0.434
+      },
+      {
+        "slug": "seven",
+        "matches": 150703,
+        "winRate": 0.439
+      },
+      {
+        "slug": "rat-king",
+        "matches": 156880,
+        "winRate": 0.442
+      },
+      {
+        "slug": "haze",
+        "matches": 165176,
+        "winRate": 0.451
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 133449,
+        "winRate": 0.575
+      },
+      {
+        "slug": "rat-king",
+        "matches": 98060,
+        "winRate": 0.567
+      },
+      {
+        "slug": "paige",
+        "matches": 121628,
+        "winRate": 0.566
+      },
+      {
+        "slug": "seven",
+        "matches": 160041,
+        "winRate": 0.561
+      },
+      {
+        "slug": "haze",
+        "matches": 178721,
+        "winRate": 0.549
+      }
+    ]
+  },
+  "baba": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 223947,
+        "winRate": 0.539,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-regeneration",
+        "matches": 185647,
+        "winRate": 0.531,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-strike",
+        "matches": 144782,
+        "winRate": 0.556,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 143499,
+        "winRate": 0.563,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 104382,
+        "winRate": 0.551,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 76586,
+        "winRate": 0.52,
+        "phase": "early"
+      },
+      {
+        "slug": "radiant-regeneration",
+        "matches": 149719,
+        "winRate": 0.533,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 147184,
+        "winRate": 0.58,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 137909,
+        "winRate": 0.516,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 135604,
+        "winRate": 0.573,
+        "phase": "mid"
+      },
+      {
+        "slug": "reactive-barrier",
+        "matches": 131627,
+        "winRate": 0.558,
+        "phase": "mid"
+      },
+      {
+        "slug": "duration-extender",
+        "matches": 129985,
+        "winRate": 0.569,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 92883,
+        "winRate": 0.599,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 76380,
+        "winRate": 0.583,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 69278,
+        "winRate": 0.579,
+        "phase": "late"
+      },
+      {
+        "slug": "indomitable",
+        "matches": 63240,
+        "winRate": 0.591,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 24772,
+        "winRate": 0.56,
+        "phase": "late"
+      },
+      {
+        "slug": "plated-armor",
+        "matches": 22191,
+        "winRate": 0.549,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "rat-king",
+        "matches": 45552,
+        "winRate": 0.465
+      },
+      {
+        "slug": "graves",
+        "matches": 51906,
+        "winRate": 0.468
+      },
+      {
+        "slug": "seven",
+        "matches": 48498,
+        "winRate": 0.471
+      },
+      {
+        "slug": "paige",
+        "matches": 38084,
+        "winRate": 0.478
+      },
+      {
+        "slug": "haze",
+        "matches": 53509,
+        "winRate": 0.498
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 47004,
+        "winRate": 0.608
+      },
+      {
+        "slug": "paige",
+        "matches": 30825,
+        "winRate": 0.606
+      },
+      {
+        "slug": "rat-king",
+        "matches": 39920,
+        "winRate": 0.598
+      },
+      {
+        "slug": "seven",
+        "matches": 39240,
+        "winRate": 0.596
+      },
+      {
+        "slug": "haze",
+        "matches": 44684,
+        "winRate": 0.582
+      }
+    ]
+  },
+  "bebop": {
+    "items": [
+      {
+        "slug": "spirit-strike",
+        "matches": 988477,
+        "winRate": 0.484,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 920362,
+        "winRate": 0.477,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 910487,
+        "winRate": 0.484,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 781496,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 433745,
+        "winRate": 0.475,
+        "phase": "early"
+      },
+      {
+        "slug": "headshot-booster",
+        "matches": 376027,
+        "winRate": 0.49,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-snatch",
+        "matches": 867405,
+        "winRate": 0.491,
+        "phase": "mid"
+      },
+      {
+        "slug": "enduring-speed",
+        "matches": 848859,
+        "winRate": 0.492,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 829877,
+        "winRate": 0.483,
+        "phase": "mid"
+      },
+      {
+        "slug": "trophy-collector",
+        "matches": 778926,
+        "winRate": 0.483,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 723860,
+        "winRate": 0.48,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-resilience",
+        "matches": 528450,
+        "winRate": 0.486,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 618949,
+        "winRate": 0.511,
+        "phase": "late"
+      },
+      {
+        "slug": "echo-shard",
+        "matches": 425994,
+        "winRate": 0.511,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 418666,
+        "winRate": 0.561,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 328558,
+        "winRate": 0.557,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 285217,
+        "winRate": 0.509,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 284258,
+        "winRate": 0.525,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 271035,
+        "winRate": 0.419
+      },
+      {
+        "slug": "paige",
+        "matches": 228902,
+        "winRate": 0.421
+      },
+      {
+        "slug": "graves",
+        "matches": 307864,
+        "winRate": 0.424
+      },
+      {
+        "slug": "rat-king",
+        "matches": 264701,
+        "winRate": 0.428
+      },
+      {
+        "slug": "haze",
+        "matches": 314283,
+        "winRate": 0.436
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 205586,
+        "winRate": 0.559
+      },
+      {
+        "slug": "seven",
+        "matches": 271029,
+        "winRate": 0.546
+      },
+      {
+        "slug": "rat-king",
+        "matches": 197636,
+        "winRate": 0.541
+      },
+      {
+        "slug": "paige",
+        "matches": 175284,
+        "winRate": 0.539
+      },
+      {
+        "slug": "haze",
+        "matches": 302149,
+        "winRate": 0.527
+      }
+    ]
+  },
+  "billy": {
+    "items": [
+      {
+        "slug": "melee-lifesteal",
+        "matches": 1055550,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "close-quarters",
+        "matches": 1029402,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 667375,
+        "winRate": 0.487,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-strike",
+        "matches": 642665,
+        "winRate": 0.497,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 497131,
+        "winRate": 0.507,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 220494,
+        "winRate": 0.51,
+        "phase": "early"
+      },
+      {
+        "slug": "lifestrike",
+        "matches": 950314,
+        "winRate": 0.498,
+        "phase": "mid"
+      },
+      {
+        "slug": "melee-charge",
+        "matches": 856843,
+        "winRate": 0.503,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-snatch",
+        "matches": 844323,
+        "winRate": 0.506,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 698300,
+        "winRate": 0.515,
+        "phase": "mid"
+      },
+      {
+        "slug": "battle-vest",
+        "matches": 696703,
+        "winRate": 0.494,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-resilience",
+        "matches": 659353,
+        "winRate": 0.509,
+        "phase": "mid"
+      },
+      {
+        "slug": "crushing-fists",
+        "matches": 780580,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 227174,
+        "winRate": 0.568,
+        "phase": "late"
+      },
+      {
+        "slug": "colossus",
+        "matches": 218595,
+        "winRate": 0.577,
+        "phase": "late"
+      },
+      {
+        "slug": "plated-armor",
+        "matches": 150040,
+        "winRate": 0.533,
+        "phase": "late"
+      },
+      {
+        "slug": "spellbreaker",
+        "matches": 146889,
+        "winRate": 0.556,
+        "phase": "late"
+      },
+      {
+        "slug": "crippling-headshot",
+        "matches": 132621,
+        "winRate": 0.545,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 245565,
+        "winRate": 0.413
+      },
+      {
+        "slug": "seven",
+        "matches": 244874,
+        "winRate": 0.422
+      },
+      {
+        "slug": "paige",
+        "matches": 179724,
+        "winRate": 0.425
+      },
+      {
+        "slug": "rat-king",
+        "matches": 232502,
+        "winRate": 0.437
+      },
+      {
+        "slug": "haze",
+        "matches": 256319,
+        "winRate": 0.448
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 179943,
+        "winRate": 0.564
+      },
+      {
+        "slug": "paige",
+        "matches": 168523,
+        "winRate": 0.56
+      },
+      {
+        "slug": "graves",
+        "matches": 217726,
+        "winRate": 0.557
+      },
+      {
+        "slug": "rat-king",
+        "matches": 133336,
+        "winRate": 0.553
+      },
+      {
+        "slug": "haze",
+        "matches": 233824,
+        "winRate": 0.535
+      }
+    ]
+  },
+  "calico": {
+    "items": [
+      {
+        "slug": "melee-lifesteal",
+        "matches": 588178,
+        "winRate": 0.497,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-strike",
+        "matches": 480047,
+        "winRate": 0.495,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 441261,
+        "winRate": 0.499,
+        "phase": "early"
+      },
+      {
+        "slug": "close-quarters",
+        "matches": 377053,
+        "winRate": 0.502,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 169008,
+        "winRate": 0.505,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 131033,
+        "winRate": 0.497,
+        "phase": "early"
+      },
+      {
+        "slug": "stalker",
+        "matches": 556146,
+        "winRate": 0.499,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-snatch",
+        "matches": 462509,
+        "winRate": 0.5,
+        "phase": "mid"
+      },
+      {
+        "slug": "cold-front",
+        "matches": 429478,
+        "winRate": 0.499,
+        "phase": "mid"
+      },
+      {
+        "slug": "hunter-s-aura",
+        "matches": 409296,
+        "winRate": 0.513,
+        "phase": "mid"
+      },
+      {
+        "slug": "enduring-speed",
+        "matches": 365029,
+        "winRate": 0.503,
+        "phase": "mid"
+      },
+      {
+        "slug": "lifestrike",
+        "matches": 344207,
+        "winRate": 0.505,
+        "phase": "mid"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 379377,
+        "winRate": 0.522,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 215096,
+        "winRate": 0.547,
+        "phase": "late"
+      },
+      {
+        "slug": "crushing-fists",
+        "matches": 167661,
+        "winRate": 0.56,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 144762,
+        "winRate": 0.561,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 109140,
+        "winRate": 0.569,
+        "phase": "late"
+      },
+      {
+        "slug": "scourge",
+        "matches": 101953,
+        "winRate": 0.573,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 131539,
+        "winRate": 0.427
+      },
+      {
+        "slug": "seven",
+        "matches": 117331,
+        "winRate": 0.433
+      },
+      {
+        "slug": "paige",
+        "matches": 94325,
+        "winRate": 0.436
+      },
+      {
+        "slug": "rat-king",
+        "matches": 122778,
+        "winRate": 0.449
+      },
+      {
+        "slug": "baba",
+        "matches": 23095,
+        "winRate": 0.457
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "rat-king",
+        "matches": 59574,
+        "winRate": 0.562
+      },
+      {
+        "slug": "graves",
+        "matches": 99667,
+        "winRate": 0.561
+      },
+      {
+        "slug": "seven",
+        "matches": 128788,
+        "winRate": 0.56
+      },
+      {
+        "slug": "paige",
+        "matches": 108464,
+        "winRate": 0.556
+      },
+      {
+        "slug": "haze",
+        "matches": 144615,
+        "winRate": 0.535
+      }
+    ]
+  },
+  "celeste": {
+    "items": [
+      {
+        "slug": "mystic-expansion",
+        "matches": 888317,
+        "winRate": 0.49,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 831619,
+        "winRate": 0.492,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 736942,
+        "winRate": 0.492,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 678084,
+        "winRate": 0.494,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 448674,
+        "winRate": 0.504,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 345693,
+        "winRate": 0.476,
+        "phase": "early"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 834081,
+        "winRate": 0.498,
+        "phase": "mid"
+      },
+      {
+        "slug": "opening-rounds",
+        "matches": 746491,
+        "winRate": 0.494,
+        "phase": "mid"
+      },
+      {
+        "slug": "healbane",
+        "matches": 663433,
+        "winRate": 0.498,
+        "phase": "mid"
+      },
+      {
+        "slug": "torment-pulse",
+        "matches": 656103,
+        "winRate": 0.502,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 634504,
+        "winRate": 0.495,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-shielding",
+        "matches": 541186,
+        "winRate": 0.502,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 334887,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 329888,
+        "winRate": 0.53,
+        "phase": "late"
+      },
+      {
+        "slug": "witchmail",
+        "matches": 289851,
+        "winRate": 0.542,
+        "phase": "late"
+      },
+      {
+        "slug": "spellslinger",
+        "matches": 240502,
+        "winRate": 0.553,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 235371,
+        "winRate": 0.504,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 219158,
+        "winRate": 0.524,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "paige",
+        "matches": 149623,
+        "winRate": 0.417
+      },
+      {
+        "slug": "seven",
+        "matches": 197881,
+        "winRate": 0.42
+      },
+      {
+        "slug": "rat-king",
+        "matches": 194345,
+        "winRate": 0.423
+      },
+      {
+        "slug": "graves",
+        "matches": 223265,
+        "winRate": 0.426
+      },
+      {
+        "slug": "haze",
+        "matches": 219135,
+        "winRate": 0.435
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 173966,
+        "winRate": 0.557
+      },
+      {
+        "slug": "paige",
+        "matches": 163014,
+        "winRate": 0.547
+      },
+      {
+        "slug": "seven",
+        "matches": 171886,
+        "winRate": 0.545
+      },
+      {
+        "slug": "rat-king",
+        "matches": 155800,
+        "winRate": 0.545
+      },
+      {
+        "slug": "haze",
+        "matches": 185881,
+        "winRate": 0.538
+      }
+    ]
+  },
+  "deadman-danny": {
+    "items": [
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 505906,
+        "winRate": 0.514,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 430533,
+        "winRate": 0.513,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 428809,
+        "winRate": 0.512,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 419017,
+        "winRate": 0.514,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 310535,
+        "winRate": 0.517,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 123306,
+        "winRate": 0.507,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 511634,
+        "winRate": 0.514,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 464754,
+        "winRate": 0.518,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 420402,
+        "winRate": 0.524,
+        "phase": "mid"
+      },
+      {
+        "slug": "opening-rounds",
+        "matches": 379797,
+        "winRate": 0.519,
+        "phase": "mid"
+      },
+      {
+        "slug": "reactive-barrier",
+        "matches": 373460,
+        "winRate": 0.518,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 364275,
+        "winRate": 0.524,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 367576,
+        "winRate": 0.537,
+        "phase": "late"
+      },
+      {
+        "slug": "indomitable",
+        "matches": 192590,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 190587,
+        "winRate": 0.571,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 185341,
+        "winRate": 0.528,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 79377,
+        "winRate": 0.56,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 71137,
+        "winRate": 0.579,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 113525,
+        "winRate": 0.443
+      },
+      {
+        "slug": "graves",
+        "matches": 119454,
+        "winRate": 0.447
+      },
+      {
+        "slug": "paige",
+        "matches": 82717,
+        "winRate": 0.45
+      },
+      {
+        "slug": "rat-king",
+        "matches": 104650,
+        "winRate": 0.45
+      },
+      {
+        "slug": "haze",
+        "matches": 121509,
+        "winRate": 0.478
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 82226,
+        "winRate": 0.59
+      },
+      {
+        "slug": "seven",
+        "matches": 78917,
+        "winRate": 0.584
+      },
+      {
+        "slug": "paige",
+        "matches": 75737,
+        "winRate": 0.58
+      },
+      {
+        "slug": "rat-king",
+        "matches": 103605,
+        "winRate": 0.575
+      },
+      {
+        "slug": "haze",
+        "matches": 84137,
+        "winRate": 0.558
+      }
+    ]
+  },
+  "drifter": {
+    "items": [
+      {
+        "slug": "close-quarters",
+        "matches": 954917,
+        "winRate": 0.524,
+        "phase": "early"
+      },
+      {
+        "slug": "melee-lifesteal",
+        "matches": 938462,
+        "winRate": 0.518,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-strike",
+        "matches": 838775,
+        "winRate": 0.517,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 789947,
+        "winRate": 0.526,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 653781,
+        "winRate": 0.526,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 611846,
+        "winRate": 0.519,
+        "phase": "early"
+      },
+      {
+        "slug": "stalker",
+        "matches": 1273955,
+        "winRate": 0.522,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-snatch",
+        "matches": 857381,
+        "winRate": 0.524,
+        "phase": "mid"
+      },
+      {
+        "slug": "point-blank",
+        "matches": 802713,
+        "winRate": 0.531,
+        "phase": "mid"
+      },
+      {
+        "slug": "hunter-s-aura",
+        "matches": 797585,
+        "winRate": 0.545,
+        "phase": "mid"
+      },
+      {
+        "slug": "fortitude",
+        "matches": 764606,
+        "winRate": 0.533,
+        "phase": "mid"
+      },
+      {
+        "slug": "melee-charge",
+        "matches": 684656,
+        "winRate": 0.527,
+        "phase": "mid"
+      },
+      {
+        "slug": "crushing-fists",
+        "matches": 425971,
+        "winRate": 0.566,
+        "phase": "late"
+      },
+      {
+        "slug": "vampiric-burst",
+        "matches": 347085,
+        "winRate": 0.574,
+        "phase": "late"
+      },
+      {
+        "slug": "lucky-shot",
+        "matches": 257393,
+        "winRate": 0.625,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 254512,
+        "winRate": 0.587,
+        "phase": "late"
+      },
+      {
+        "slug": "silencer",
+        "matches": 222874,
+        "winRate": 0.618,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 191492,
+        "winRate": 0.578,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 302609,
+        "winRate": 0.447
+      },
+      {
+        "slug": "seven",
+        "matches": 305841,
+        "winRate": 0.454
+      },
+      {
+        "slug": "paige",
+        "matches": 212690,
+        "winRate": 0.457
+      },
+      {
+        "slug": "rat-king",
+        "matches": 304441,
+        "winRate": 0.466
+      },
+      {
+        "slug": "baba",
+        "matches": 59563,
+        "winRate": 0.477
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 243748,
+        "winRate": 0.596
+      },
+      {
+        "slug": "rat-king",
+        "matches": 176267,
+        "winRate": 0.593
+      },
+      {
+        "slug": "paige",
+        "matches": 255740,
+        "winRate": 0.587
+      },
+      {
+        "slug": "graves",
+        "matches": 283743,
+        "winRate": 0.585
+      },
+      {
+        "slug": "lady-geist",
+        "matches": 110154,
+        "winRate": 0.563
+      }
+    ]
+  },
+  "dynamo": {
+    "items": [
+      {
+        "slug": "mystic-expansion",
+        "matches": 729826,
+        "winRate": 0.529,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 707300,
+        "winRate": 0.529,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 442621,
+        "winRate": 0.529,
+        "phase": "early"
+      },
+      {
+        "slug": "headshot-booster",
+        "matches": 384934,
+        "winRate": 0.527,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 382873,
+        "winRate": 0.524,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 292593,
+        "winRate": 0.513,
+        "phase": "early"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 661355,
+        "winRate": 0.536,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 625098,
+        "winRate": 0.532,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 622957,
+        "winRate": 0.534,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 529617,
+        "winRate": 0.542,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 525441,
+        "winRate": 0.53,
+        "phase": "mid"
+      },
+      {
+        "slug": "duration-extender",
+        "matches": 459502,
+        "winRate": 0.538,
+        "phase": "mid"
+      },
+      {
+        "slug": "refresher",
+        "matches": 462127,
+        "winRate": 0.555,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 400701,
+        "winRate": 0.54,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 213349,
+        "winRate": 0.547,
+        "phase": "late"
+      },
+      {
+        "slug": "unstoppable",
+        "matches": 163705,
+        "winRate": 0.559,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 162337,
+        "winRate": 0.578,
+        "phase": "late"
+      },
+      {
+        "slug": "healing-tempo",
+        "matches": 132821,
+        "winRate": 0.569,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 183210,
+        "winRate": 0.455
+      },
+      {
+        "slug": "graves",
+        "matches": 169836,
+        "winRate": 0.456
+      },
+      {
+        "slug": "paige",
+        "matches": 166125,
+        "winRate": 0.466
+      },
+      {
+        "slug": "rat-king",
+        "matches": 156851,
+        "winRate": 0.467
+      },
+      {
+        "slug": "haze",
+        "matches": 201844,
+        "winRate": 0.485
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "paige",
+        "matches": 35310,
+        "winRate": 0.603
+      },
+      {
+        "slug": "seven",
+        "matches": 153295,
+        "winRate": 0.598
+      },
+      {
+        "slug": "graves",
+        "matches": 191767,
+        "winRate": 0.597
+      },
+      {
+        "slug": "rat-king",
+        "matches": 151011,
+        "winRate": 0.585
+      },
+      {
+        "slug": "haze",
+        "matches": 188246,
+        "winRate": 0.578
+      }
+    ]
+  },
+  "graves": {
+    "items": [
+      {
+        "slug": "restorative-shot",
+        "matches": 1101074,
+        "winRate": 0.572,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 1057894,
+        "winRate": 0.573,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 987899,
+        "winRate": 0.572,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 720634,
+        "winRate": 0.581,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 277606,
+        "winRate": 0.561,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 159335,
+        "winRate": 0.556,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 969439,
+        "winRate": 0.574,
+        "phase": "mid"
+      },
+      {
+        "slug": "toxic-bullets",
+        "matches": 914128,
+        "winRate": 0.583,
+        "phase": "mid"
+      },
+      {
+        "slug": "stamina-mastery",
+        "matches": 848165,
+        "winRate": 0.581,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 799769,
+        "winRate": 0.586,
+        "phase": "mid"
+      },
+      {
+        "slug": "tesla-bullets",
+        "matches": 759131,
+        "winRate": 0.579,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 727625,
+        "winRate": 0.589,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 600061,
+        "winRate": 0.595,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 592749,
+        "winRate": 0.613,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 414690,
+        "winRate": 0.619,
+        "phase": "late"
+      },
+      {
+        "slug": "capacitor",
+        "matches": 410825,
+        "winRate": 0.583,
+        "phase": "late"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 281234,
+        "winRate": 0.603,
+        "phase": "late"
+      },
+      {
+        "slug": "siphon-bullets",
+        "matches": 253255,
+        "winRate": 0.636,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "paige",
+        "matches": 207235,
+        "winRate": 0.492
+      },
+      {
+        "slug": "seven",
+        "matches": 250147,
+        "winRate": 0.494
+      },
+      {
+        "slug": "rat-king",
+        "matches": 232109,
+        "winRate": 0.499
+      },
+      {
+        "slug": "haze",
+        "matches": 293500,
+        "winRate": 0.516
+      },
+      {
+        "slug": "baba",
+        "matches": 51906,
+        "winRate": 0.532
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "paige",
+        "matches": 157683,
+        "winRate": 0.634
+      },
+      {
+        "slug": "seven",
+        "matches": 233372,
+        "winRate": 0.632
+      },
+      {
+        "slug": "rat-king",
+        "matches": 248443,
+        "winRate": 0.631
+      },
+      {
+        "slug": "haze",
+        "matches": 212535,
+        "winRate": 0.615
+      },
+      {
+        "slug": "baba",
+        "matches": 47004,
+        "winRate": 0.608
+      }
+    ]
+  },
+  "grey-talon": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 528949,
+        "winRate": 0.478,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 526342,
+        "winRate": 0.477,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 456033,
+        "winRate": 0.478,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 330549,
+        "winRate": 0.482,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 283293,
+        "winRate": 0.479,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 148096,
+        "winRate": 0.479,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 502275,
+        "winRate": 0.481,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 502261,
+        "winRate": 0.481,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 499203,
+        "winRate": 0.479,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 403513,
+        "winRate": 0.48,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 397383,
+        "winRate": 0.487,
+        "phase": "mid"
+      },
+      {
+        "slug": "stamina-mastery",
+        "matches": 380275,
+        "winRate": 0.49,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 432983,
+        "winRate": 0.498,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 292910,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 257761,
+        "winRate": 0.55,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 199986,
+        "winRate": 0.503,
+        "phase": "late"
+      },
+      {
+        "slug": "indomitable",
+        "matches": 68941,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 52823,
+        "winRate": 0.553,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 121351,
+        "winRate": 0.415
+      },
+      {
+        "slug": "paige",
+        "matches": 89312,
+        "winRate": 0.416
+      },
+      {
+        "slug": "seven",
+        "matches": 113218,
+        "winRate": 0.42
+      },
+      {
+        "slug": "rat-king",
+        "matches": 105386,
+        "winRate": 0.423
+      },
+      {
+        "slug": "haze",
+        "matches": 129527,
+        "winRate": 0.428
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 79156,
+        "winRate": 0.552
+      },
+      {
+        "slug": "seven",
+        "matches": 92310,
+        "winRate": 0.541
+      },
+      {
+        "slug": "rat-king",
+        "matches": 85427,
+        "winRate": 0.539
+      },
+      {
+        "slug": "paige",
+        "matches": 71253,
+        "winRate": 0.536
+      },
+      {
+        "slug": "haze",
+        "matches": 107860,
+        "winRate": 0.526
+      }
+    ]
+  },
+  "haze": {
+    "items": [
+      {
+        "slug": "rapid-rounds",
+        "matches": 1183632,
+        "winRate": 0.546,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 1011945,
+        "winRate": 0.549,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 771030,
+        "winRate": 0.549,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 456674,
+        "winRate": 0.543,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 296165,
+        "winRate": 0.547,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 200523,
+        "winRate": 0.53,
+        "phase": "early"
+      },
+      {
+        "slug": "swift-striker",
+        "matches": 1250974,
+        "winRate": 0.548,
+        "phase": "mid"
+      },
+      {
+        "slug": "burst-fire",
+        "matches": 1063086,
+        "winRate": 0.561,
+        "phase": "mid"
+      },
+      {
+        "slug": "surge-of-power",
+        "matches": 955634,
+        "winRate": 0.556,
+        "phase": "mid"
+      },
+      {
+        "slug": "active-reload",
+        "matches": 903150,
+        "winRate": 0.545,
+        "phase": "mid"
+      },
+      {
+        "slug": "bullet-resist-shredder",
+        "matches": 835771,
+        "winRate": 0.564,
+        "phase": "mid"
+      },
+      {
+        "slug": "bullet-lifesteal",
+        "matches": 811376,
+        "winRate": 0.55,
+        "phase": "mid"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 788068,
+        "winRate": 0.587,
+        "phase": "late"
+      },
+      {
+        "slug": "capacitor",
+        "matches": 594285,
+        "winRate": 0.578,
+        "phase": "late"
+      },
+      {
+        "slug": "silencer",
+        "matches": 488946,
+        "winRate": 0.642,
+        "phase": "late"
+      },
+      {
+        "slug": "lucky-shot",
+        "matches": 413211,
+        "winRate": 0.632,
+        "phase": "late"
+      },
+      {
+        "slug": "vampiric-burst",
+        "matches": 352085,
+        "winRate": 0.591,
+        "phase": "late"
+      },
+      {
+        "slug": "crippling-headshot",
+        "matches": 236900,
+        "winRate": 0.625,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 293500,
+        "winRate": 0.484
+      },
+      {
+        "slug": "paige",
+        "matches": 214277,
+        "winRate": 0.486
+      },
+      {
+        "slug": "seven",
+        "matches": 328036,
+        "winRate": 0.487
+      },
+      {
+        "slug": "rat-king",
+        "matches": 204962,
+        "winRate": 0.495
+      },
+      {
+        "slug": "baba",
+        "matches": 53509,
+        "winRate": 0.502
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 117510,
+        "winRate": 0.627
+      },
+      {
+        "slug": "paige",
+        "matches": 193764,
+        "winRate": 0.616
+      },
+      {
+        "slug": "graves",
+        "matches": 212535,
+        "winRate": 0.615
+      },
+      {
+        "slug": "rat-king",
+        "matches": 319566,
+        "winRate": 0.603
+      },
+      {
+        "slug": "lady-geist",
+        "matches": 127856,
+        "winRate": 0.593
+      }
+    ]
+  },
+  "holliday": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 575491,
+        "winRate": 0.47,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 372306,
+        "winRate": 0.47,
+        "phase": "early"
+      },
+      {
+        "slug": "headshot-booster",
+        "matches": 359800,
+        "winRate": 0.463,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 241884,
+        "winRate": 0.469,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 226151,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 217527,
+        "winRate": 0.469,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 552926,
+        "winRate": 0.473,
+        "phase": "mid"
+      },
+      {
+        "slug": "recharging-rush",
+        "matches": 434479,
+        "winRate": 0.473,
+        "phase": "mid"
+      },
+      {
+        "slug": "stamina-mastery",
+        "matches": 390141,
+        "winRate": 0.479,
+        "phase": "mid"
+      },
+      {
+        "slug": "sharpshooter",
+        "matches": 333886,
+        "winRate": 0.476,
+        "phase": "mid"
+      },
+      {
+        "slug": "swift-striker",
+        "matches": 315389,
+        "winRate": 0.475,
+        "phase": "mid"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 297839,
+        "winRate": 0.478,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 149398,
+        "winRate": 0.503,
+        "phase": "late"
+      },
+      {
+        "slug": "lucky-shot",
+        "matches": 146403,
+        "winRate": 0.536,
+        "phase": "late"
+      },
+      {
+        "slug": "crippling-headshot",
+        "matches": 127889,
+        "winRate": 0.521,
+        "phase": "late"
+      },
+      {
+        "slug": "glass-cannon",
+        "matches": 118526,
+        "winRate": 0.528,
+        "phase": "late"
+      },
+      {
+        "slug": "spellslinger",
+        "matches": 113759,
+        "winRate": 0.543,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 88745,
+        "winRate": 0.498,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 122362,
+        "winRate": 0.405
+      },
+      {
+        "slug": "graves",
+        "matches": 136985,
+        "winRate": 0.408
+      },
+      {
+        "slug": "rat-king",
+        "matches": 111768,
+        "winRate": 0.41
+      },
+      {
+        "slug": "paige",
+        "matches": 100087,
+        "winRate": 0.414
+      },
+      {
+        "slug": "victor",
+        "matches": 69180,
+        "winRate": 0.429
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 65156,
+        "winRate": 0.541
+      },
+      {
+        "slug": "seven",
+        "matches": 110263,
+        "winRate": 0.535
+      },
+      {
+        "slug": "paige",
+        "matches": 61688,
+        "winRate": 0.526
+      },
+      {
+        "slug": "rat-king",
+        "matches": 102194,
+        "winRate": 0.525
+      },
+      {
+        "slug": "haze",
+        "matches": 126117,
+        "winRate": 0.51
+      }
+    ]
+  },
+  "infernus": {
+    "items": [
+      {
+        "slug": "extra-spirit",
+        "matches": 918904,
+        "winRate": 0.493,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 826736,
+        "winRate": 0.492,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 817155,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 367289,
+        "winRate": 0.502,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 213677,
+        "winRate": 0.482,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 171480,
+        "winRate": 0.508,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 1028556,
+        "winRate": 0.494,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 952157,
+        "winRate": 0.498,
+        "phase": "mid"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 922575,
+        "winRate": 0.494,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 874936,
+        "winRate": 0.504,
+        "phase": "mid"
+      },
+      {
+        "slug": "duration-extender",
+        "matches": 849299,
+        "winRate": 0.496,
+        "phase": "mid"
+      },
+      {
+        "slug": "toxic-bullets",
+        "matches": 843020,
+        "winRate": 0.496,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 705328,
+        "winRate": 0.532,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 573446,
+        "winRate": 0.534,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 531206,
+        "winRate": 0.529,
+        "phase": "late"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 441108,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "leech",
+        "matches": 277307,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 201354,
+        "winRate": 0.562,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 236711,
+        "winRate": 0.427
+      },
+      {
+        "slug": "paige",
+        "matches": 184683,
+        "winRate": 0.431
+      },
+      {
+        "slug": "rat-king",
+        "matches": 199037,
+        "winRate": 0.435
+      },
+      {
+        "slug": "seven",
+        "matches": 239187,
+        "winRate": 0.439
+      },
+      {
+        "slug": "haze",
+        "matches": 267794,
+        "winRate": 0.447
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 208726,
+        "winRate": 0.558
+      },
+      {
+        "slug": "paige",
+        "matches": 142529,
+        "winRate": 0.557
+      },
+      {
+        "slug": "seven",
+        "matches": 170835,
+        "winRate": 0.556
+      },
+      {
+        "slug": "rat-king",
+        "matches": 187787,
+        "winRate": 0.551
+      },
+      {
+        "slug": "haze",
+        "matches": 195337,
+        "winRate": 0.535
+      }
+    ]
+  },
+  "ivy": {
+    "items": [
+      {
+        "slug": "extended-magazine",
+        "matches": 424453,
+        "winRate": 0.508,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 309446,
+        "winRate": 0.516,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 228775,
+        "winRate": 0.515,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 192749,
+        "winRate": 0.526,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 184118,
+        "winRate": 0.503,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 123233,
+        "winRate": 0.514,
+        "phase": "early"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 449592,
+        "winRate": 0.509,
+        "phase": "mid"
+      },
+      {
+        "slug": "tesla-bullets",
+        "matches": 405859,
+        "winRate": 0.514,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 285655,
+        "winRate": 0.526,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 252265,
+        "winRate": 0.523,
+        "phase": "mid"
+      },
+      {
+        "slug": "active-reload",
+        "matches": 238060,
+        "winRate": 0.514,
+        "phase": "mid"
+      },
+      {
+        "slug": "healing-booster",
+        "matches": 227906,
+        "winRate": 0.52,
+        "phase": "mid"
+      },
+      {
+        "slug": "capacitor",
+        "matches": 283451,
+        "winRate": 0.519,
+        "phase": "late"
+      },
+      {
+        "slug": "healing-tempo",
+        "matches": 173335,
+        "winRate": 0.56,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 149788,
+        "winRate": 0.56,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 128866,
+        "winRate": 0.565,
+        "phase": "late"
+      },
+      {
+        "slug": "siphon-bullets",
+        "matches": 108274,
+        "winRate": 0.551,
+        "phase": "late"
+      },
+      {
+        "slug": "lightning-scroll",
+        "matches": 107662,
+        "winRate": 0.563,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 113410,
+        "winRate": 0.442
+      },
+      {
+        "slug": "seven",
+        "matches": 115271,
+        "winRate": 0.448
+      },
+      {
+        "slug": "rat-king",
+        "matches": 104734,
+        "winRate": 0.451
+      },
+      {
+        "slug": "paige",
+        "matches": 103895,
+        "winRate": 0.456
+      },
+      {
+        "slug": "haze",
+        "matches": 135259,
+        "winRate": 0.47
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "paige",
+        "matches": 25251,
+        "winRate": 0.586
+      },
+      {
+        "slug": "graves",
+        "matches": 122487,
+        "winRate": 0.585
+      },
+      {
+        "slug": "seven",
+        "matches": 105075,
+        "winRate": 0.574
+      },
+      {
+        "slug": "rat-king",
+        "matches": 102928,
+        "winRate": 0.571
+      },
+      {
+        "slug": "haze",
+        "matches": 117846,
+        "winRate": 0.558
+      }
+    ]
+  },
+  "kelvin": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 253414,
+        "winRate": 0.496,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 232223,
+        "winRate": 0.496,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 203659,
+        "winRate": 0.5,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 127472,
+        "winRate": 0.5,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 108169,
+        "winRate": 0.495,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 76529,
+        "winRate": 0.471,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 233202,
+        "winRate": 0.497,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 218834,
+        "winRate": 0.506,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 192680,
+        "winRate": 0.517,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 185664,
+        "winRate": 0.517,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 169401,
+        "winRate": 0.507,
+        "phase": "mid"
+      },
+      {
+        "slug": "healbane",
+        "matches": 167743,
+        "winRate": 0.503,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 164591,
+        "winRate": 0.535,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 137494,
+        "winRate": 0.536,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 87795,
+        "winRate": 0.529,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 81595,
+        "winRate": 0.577,
+        "phase": "late"
+      },
+      {
+        "slug": "healing-tempo",
+        "matches": 54055,
+        "winRate": 0.551,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 34868,
+        "winRate": 0.587,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 53150,
+        "winRate": 0.419
+      },
+      {
+        "slug": "seven",
+        "matches": 54172,
+        "winRate": 0.426
+      },
+      {
+        "slug": "paige",
+        "matches": 49126,
+        "winRate": 0.433
+      },
+      {
+        "slug": "haze",
+        "matches": 60007,
+        "winRate": 0.435
+      },
+      {
+        "slug": "rat-king",
+        "matches": 51089,
+        "winRate": 0.438
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 59781,
+        "winRate": 0.566
+      },
+      {
+        "slug": "paige",
+        "matches": 10959,
+        "winRate": 0.559
+      },
+      {
+        "slug": "seven",
+        "matches": 57951,
+        "winRate": 0.557
+      },
+      {
+        "slug": "rat-king",
+        "matches": 36040,
+        "winRate": 0.556
+      },
+      {
+        "slug": "haze",
+        "matches": 69398,
+        "winRate": 0.545
+      }
+    ]
+  },
+  "lady-geist": {
+    "items": [
+      {
+        "slug": "mystic-burst",
+        "matches": 714496,
+        "winRate": 0.532,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 713601,
+        "winRate": 0.534,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 469253,
+        "winRate": 0.539,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 386243,
+        "winRate": 0.529,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 271517,
+        "winRate": 0.54,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-regeneration",
+        "matches": 253887,
+        "winRate": 0.501,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 694985,
+        "winRate": 0.536,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 657640,
+        "winRate": 0.537,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 584542,
+        "winRate": 0.546,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 573376,
+        "winRate": 0.539,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 513324,
+        "winRate": 0.544,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 501459,
+        "winRate": 0.534,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 466377,
+        "winRate": 0.569,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 415918,
+        "winRate": 0.565,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 369580,
+        "winRate": 0.589,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 291170,
+        "winRate": 0.568,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 250361,
+        "winRate": 0.534,
+        "phase": "late"
+      },
+      {
+        "slug": "leech",
+        "matches": 191233,
+        "winRate": 0.529,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "paige",
+        "matches": 117494,
+        "winRate": 0.459
+      },
+      {
+        "slug": "graves",
+        "matches": 151870,
+        "winRate": 0.465
+      },
+      {
+        "slug": "seven",
+        "matches": 164924,
+        "winRate": 0.467
+      },
+      {
+        "slug": "rat-king",
+        "matches": 161500,
+        "winRate": 0.469
+      },
+      {
+        "slug": "haze",
+        "matches": 193197,
+        "winRate": 0.477
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 180221,
+        "winRate": 0.595
+      },
+      {
+        "slug": "haze",
+        "matches": 127856,
+        "winRate": 0.593
+      },
+      {
+        "slug": "seven",
+        "matches": 117481,
+        "winRate": 0.591
+      },
+      {
+        "slug": "rat-king",
+        "matches": 74867,
+        "winRate": 0.591
+      },
+      {
+        "slug": "paige",
+        "matches": 160477,
+        "winRate": 0.584
+      }
+    ]
+  },
+  "lash": {
+    "items": [
+      {
+        "slug": "mystic-burst",
+        "matches": 1146703,
+        "winRate": 0.526,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 1140017,
+        "winRate": 0.527,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 907386,
+        "winRate": 0.53,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 872402,
+        "winRate": 0.53,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 870662,
+        "winRate": 0.522,
+        "phase": "early"
+      },
+      {
+        "slug": "headshot-booster",
+        "matches": 740379,
+        "winRate": 0.521,
+        "phase": "early"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 1086992,
+        "winRate": 0.53,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 972626,
+        "winRate": 0.524,
+        "phase": "mid"
+      },
+      {
+        "slug": "stamina-mastery",
+        "matches": 902878,
+        "winRate": 0.535,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 884252,
+        "winRate": 0.532,
+        "phase": "mid"
+      },
+      {
+        "slug": "quicksilver-reload",
+        "matches": 853925,
+        "winRate": 0.53,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 608642,
+        "winRate": 0.527,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 685255,
+        "winRate": 0.542,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 435375,
+        "winRate": 0.588,
+        "phase": "late"
+      },
+      {
+        "slug": "refresher",
+        "matches": 431891,
+        "winRate": 0.515,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 372026,
+        "winRate": 0.6,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 340362,
+        "winRate": 0.531,
+        "phase": "late"
+      },
+      {
+        "slug": "magic-carpet",
+        "matches": 210523,
+        "winRate": 0.617,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 240241,
+        "winRate": 0.458
+      },
+      {
+        "slug": "graves",
+        "matches": 253195,
+        "winRate": 0.459
+      },
+      {
+        "slug": "rat-king",
+        "matches": 197027,
+        "winRate": 0.463
+      },
+      {
+        "slug": "paige",
+        "matches": 194234,
+        "winRate": 0.466
+      },
+      {
+        "slug": "baba",
+        "matches": 45465,
+        "winRate": 0.482
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 171380,
+        "winRate": 0.603
+      },
+      {
+        "slug": "seven",
+        "matches": 198648,
+        "winRate": 0.595
+      },
+      {
+        "slug": "paige",
+        "matches": 148576,
+        "winRate": 0.587
+      },
+      {
+        "slug": "rat-king",
+        "matches": 216289,
+        "winRate": 0.585
+      },
+      {
+        "slug": "haze",
+        "matches": 210116,
+        "winRate": 0.578
+      }
+    ]
+  },
+  "mcginnis": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 381796,
+        "winRate": 0.518,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 322599,
+        "winRate": 0.523,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 231484,
+        "winRate": 0.503,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 201631,
+        "winRate": 0.518,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 199180,
+        "winRate": 0.522,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 140644,
+        "winRate": 0.508,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 328844,
+        "winRate": 0.521,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 319158,
+        "winRate": 0.53,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 275803,
+        "winRate": 0.526,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 274874,
+        "winRate": 0.526,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 263574,
+        "winRate": 0.522,
+        "phase": "mid"
+      },
+      {
+        "slug": "intensifying-magazine",
+        "matches": 260181,
+        "winRate": 0.508,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 274314,
+        "winRate": 0.55,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 181375,
+        "winRate": 0.547,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 155717,
+        "winRate": 0.521,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 115175,
+        "winRate": 0.579,
+        "phase": "late"
+      },
+      {
+        "slug": "lightning-scroll",
+        "matches": 104955,
+        "winRate": 0.556,
+        "phase": "late"
+      },
+      {
+        "slug": "healing-tempo",
+        "matches": 61645,
+        "winRate": 0.552,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 98220,
+        "winRate": 0.433
+      },
+      {
+        "slug": "rat-king",
+        "matches": 95826,
+        "winRate": 0.435
+      },
+      {
+        "slug": "paige",
+        "matches": 84352,
+        "winRate": 0.442
+      },
+      {
+        "slug": "graves",
+        "matches": 154100,
+        "winRate": 0.46
+      },
+      {
+        "slug": "haze",
+        "matches": 106085,
+        "winRate": 0.468
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 5436,
+        "winRate": 0.597
+      },
+      {
+        "slug": "paige",
+        "matches": 38025,
+        "winRate": 0.577
+      },
+      {
+        "slug": "seven",
+        "matches": 91197,
+        "winRate": 0.574
+      },
+      {
+        "slug": "rat-king",
+        "matches": 66413,
+        "winRate": 0.57
+      },
+      {
+        "slug": "haze",
+        "matches": 101311,
+        "winRate": 0.561
+      }
+    ]
+  },
+  "mina": {
+    "items": [
+      {
+        "slug": "extra-spirit",
+        "matches": 1012619,
+        "winRate": 0.446,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 996453,
+        "winRate": 0.447,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 957336,
+        "winRate": 0.448,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 873024,
+        "winRate": 0.45,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 403618,
+        "winRate": 0.456,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 333174,
+        "winRate": 0.439,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 1019489,
+        "winRate": 0.447,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 965440,
+        "winRate": 0.45,
+        "phase": "mid"
+      },
+      {
+        "slug": "quicksilver-reload",
+        "matches": 958564,
+        "winRate": 0.449,
+        "phase": "mid"
+      },
+      {
+        "slug": "stamina-mastery",
+        "matches": 913996,
+        "winRate": 0.453,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-shredder",
+        "matches": 692912,
+        "winRate": 0.453,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-rend",
+        "matches": 635809,
+        "winRate": 0.461,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 827901,
+        "winRate": 0.473,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 647746,
+        "winRate": 0.506,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 329981,
+        "winRate": 0.496,
+        "phase": "late"
+      },
+      {
+        "slug": "mercurial-magnum",
+        "matches": 197794,
+        "winRate": 0.515,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 153877,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "indomitable",
+        "matches": 147831,
+        "winRate": 0.522,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "rat-king",
+        "matches": 168133,
+        "winRate": 0.375
+      },
+      {
+        "slug": "paige",
+        "matches": 155697,
+        "winRate": 0.379
+      },
+      {
+        "slug": "graves",
+        "matches": 252167,
+        "winRate": 0.383
+      },
+      {
+        "slug": "seven",
+        "matches": 235093,
+        "winRate": 0.39
+      },
+      {
+        "slug": "victor",
+        "matches": 138114,
+        "winRate": 0.407
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 146911,
+        "winRate": 0.525
+      },
+      {
+        "slug": "paige",
+        "matches": 178113,
+        "winRate": 0.511
+      },
+      {
+        "slug": "seven",
+        "matches": 118360,
+        "winRate": 0.508
+      },
+      {
+        "slug": "rat-king",
+        "matches": 254376,
+        "winRate": 0.507
+      },
+      {
+        "slug": "haze",
+        "matches": 133361,
+        "winRate": 0.491
+      }
+    ]
+  },
+  "mirage": {
+    "items": [
+      {
+        "slug": "mystic-regeneration",
+        "matches": 366049,
+        "winRate": 0.447,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 203126,
+        "winRate": 0.436,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 200026,
+        "winRate": 0.452,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 162436,
+        "winRate": 0.442,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 65965,
+        "winRate": 0.444,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 57174,
+        "winRate": 0.435,
+        "phase": "early"
+      },
+      {
+        "slug": "toxic-bullets",
+        "matches": 328526,
+        "winRate": 0.456,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 321313,
+        "winRate": 0.452,
+        "phase": "mid"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 317351,
+        "winRate": 0.452,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 295232,
+        "winRate": 0.45,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 287832,
+        "winRate": 0.462,
+        "phase": "mid"
+      },
+      {
+        "slug": "healbane",
+        "matches": 265620,
+        "winRate": 0.454,
+        "phase": "mid"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 328369,
+        "winRate": 0.469,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 265383,
+        "winRate": 0.487,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 155803,
+        "winRate": 0.485,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 131458,
+        "winRate": 0.493,
+        "phase": "late"
+      },
+      {
+        "slug": "inhibitor",
+        "matches": 99932,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 78205,
+        "winRate": 0.536,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 86468,
+        "winRate": 0.375
+      },
+      {
+        "slug": "paige",
+        "matches": 65786,
+        "winRate": 0.379
+      },
+      {
+        "slug": "rat-king",
+        "matches": 74048,
+        "winRate": 0.383
+      },
+      {
+        "slug": "seven",
+        "matches": 86551,
+        "winRate": 0.393
+      },
+      {
+        "slug": "haze",
+        "matches": 100835,
+        "winRate": 0.401
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "paige",
+        "matches": 53989,
+        "winRate": 0.516
+      },
+      {
+        "slug": "graves",
+        "matches": 81430,
+        "winRate": 0.515
+      },
+      {
+        "slug": "seven",
+        "matches": 53755,
+        "winRate": 0.509
+      },
+      {
+        "slug": "rat-king",
+        "matches": 79480,
+        "winRate": 0.502
+      },
+      {
+        "slug": "haze",
+        "matches": 61223,
+        "winRate": 0.491
+      }
+    ]
+  },
+  "mo-krill": {
+    "items": [
+      {
+        "slug": "mystic-burst",
+        "matches": 437059,
+        "winRate": 0.488,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 291032,
+        "winRate": 0.495,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 209538,
+        "winRate": 0.483,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 181303,
+        "winRate": 0.493,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 93114,
+        "winRate": 0.484,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 86777,
+        "winRate": 0.474,
+        "phase": "early"
+      },
+      {
+        "slug": "torment-pulse",
+        "matches": 394273,
+        "winRate": 0.499,
+        "phase": "mid"
+      },
+      {
+        "slug": "quicksilver-reload",
+        "matches": 360441,
+        "winRate": 0.489,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 339327,
+        "winRate": 0.504,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 298091,
+        "winRate": 0.499,
+        "phase": "mid"
+      },
+      {
+        "slug": "cold-front",
+        "matches": 294547,
+        "winRate": 0.498,
+        "phase": "mid"
+      },
+      {
+        "slug": "trophy-collector",
+        "matches": 281906,
+        "winRate": 0.496,
+        "phase": "mid"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 212787,
+        "winRate": 0.534,
+        "phase": "late"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 162217,
+        "winRate": 0.546,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 138034,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 124891,
+        "winRate": 0.579,
+        "phase": "late"
+      },
+      {
+        "slug": "scourge",
+        "matches": 108247,
+        "winRate": 0.579,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 103032,
+        "winRate": 0.54,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 92548,
+        "winRate": 0.416
+      },
+      {
+        "slug": "paige",
+        "matches": 81065,
+        "winRate": 0.426
+      },
+      {
+        "slug": "graves",
+        "matches": 106465,
+        "winRate": 0.427
+      },
+      {
+        "slug": "rat-king",
+        "matches": 90408,
+        "winRate": 0.438
+      },
+      {
+        "slug": "baba",
+        "matches": 18632,
+        "winRate": 0.439
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "paige",
+        "matches": 46578,
+        "winRate": 0.559
+      },
+      {
+        "slug": "graves",
+        "matches": 67491,
+        "winRate": 0.559
+      },
+      {
+        "slug": "seven",
+        "matches": 105472,
+        "winRate": 0.554
+      },
+      {
+        "slug": "rat-king",
+        "matches": 44881,
+        "winRate": 0.55
+      },
+      {
+        "slug": "haze",
+        "matches": 142321,
+        "winRate": 0.527
+      }
+    ]
+  },
+  "nurse-harrow": {
+    "items": [
+      {
+        "slug": "extended-magazine",
+        "matches": 475327,
+        "winRate": 0.51,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 340551,
+        "winRate": 0.515,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 337380,
+        "winRate": 0.519,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 326957,
+        "winRate": 0.513,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 252192,
+        "winRate": 0.508,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 176078,
+        "winRate": 0.497,
+        "phase": "early"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 574949,
+        "winRate": 0.511,
+        "phase": "mid"
+      },
+      {
+        "slug": "healing-booster",
+        "matches": 449231,
+        "winRate": 0.503,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 365215,
+        "winRate": 0.534,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 355869,
+        "winRate": 0.513,
+        "phase": "mid"
+      },
+      {
+        "slug": "arcane-surge",
+        "matches": 329541,
+        "winRate": 0.524,
+        "phase": "mid"
+      },
+      {
+        "slug": "kinetic-dash",
+        "matches": 310754,
+        "winRate": 0.507,
+        "phase": "mid"
+      },
+      {
+        "slug": "healing-tempo",
+        "matches": 290562,
+        "winRate": 0.522,
+        "phase": "late"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 221360,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 212706,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 144638,
+        "winRate": 0.569,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 94848,
+        "winRate": 0.504,
+        "phase": "late"
+      },
+      {
+        "slug": "cheat-death",
+        "matches": 88275,
+        "winRate": 0.569,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 120243,
+        "winRate": 0.443
+      },
+      {
+        "slug": "graves",
+        "matches": 132821,
+        "winRate": 0.447
+      },
+      {
+        "slug": "paige",
+        "matches": 113741,
+        "winRate": 0.453
+      },
+      {
+        "slug": "rat-king",
+        "matches": 129897,
+        "winRate": 0.461
+      },
+      {
+        "slug": "baba",
+        "matches": 25857,
+        "winRate": 0.464
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 134837,
+        "winRate": 0.579
+      },
+      {
+        "slug": "graves",
+        "matches": 110455,
+        "winRate": 0.578
+      },
+      {
+        "slug": "rat-king",
+        "matches": 91363,
+        "winRate": 0.57
+      },
+      {
+        "slug": "paige",
+        "matches": 21065,
+        "winRate": 0.567
+      },
+      {
+        "slug": "baba",
+        "matches": 25605,
+        "winRate": 0.563
+      }
+    ]
+  },
+  "paige": {
+    "items": [
+      {
+        "slug": "mystic-expansion",
+        "matches": 754532,
+        "winRate": 0.571,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 713097,
+        "winRate": 0.568,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 636411,
+        "winRate": 0.564,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 583820,
+        "winRate": 0.568,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 511978,
+        "winRate": 0.567,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 366524,
+        "winRate": 0.564,
+        "phase": "early"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 676875,
+        "winRate": 0.578,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 626450,
+        "winRate": 0.575,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 601246,
+        "winRate": 0.57,
+        "phase": "mid"
+      },
+      {
+        "slug": "guardian-ward",
+        "matches": 588164,
+        "winRate": 0.567,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 582765,
+        "winRate": 0.573,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 564663,
+        "winRate": 0.573,
+        "phase": "mid"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 469039,
+        "winRate": 0.583,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 411587,
+        "winRate": 0.594,
+        "phase": "late"
+      },
+      {
+        "slug": "divine-barrier",
+        "matches": 348603,
+        "winRate": 0.585,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 277353,
+        "winRate": 0.611,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 239775,
+        "winRate": 0.594,
+        "phase": "late"
+      },
+      {
+        "slug": "vortex-web",
+        "matches": 185651,
+        "winRate": 0.577,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 192508,
+        "winRate": 0.504
+      },
+      {
+        "slug": "graves",
+        "matches": 207235,
+        "winRate": 0.508
+      },
+      {
+        "slug": "rat-king",
+        "matches": 163633,
+        "winRate": 0.508
+      },
+      {
+        "slug": "haze",
+        "matches": 214277,
+        "winRate": 0.514
+      },
+      {
+        "slug": "baba",
+        "matches": 38084,
+        "winRate": 0.522
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 157683,
+        "winRate": 0.634
+      },
+      {
+        "slug": "seven",
+        "matches": 171612,
+        "winRate": 0.623
+      },
+      {
+        "slug": "haze",
+        "matches": 193764,
+        "winRate": 0.616
+      },
+      {
+        "slug": "rat-king",
+        "matches": 199059,
+        "winRate": 0.613
+      },
+      {
+        "slug": "baba",
+        "matches": 30825,
+        "winRate": 0.606
+      }
+    ]
+  },
+  "paradox": {
+    "items": [
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 600563,
+        "winRate": 0.467,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 565923,
+        "winRate": 0.466,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 503310,
+        "winRate": 0.467,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 308356,
+        "winRate": 0.47,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 272309,
+        "winRate": 0.474,
+        "phase": "early"
+      },
+      {
+        "slug": "headshot-booster",
+        "matches": 238240,
+        "winRate": 0.458,
+        "phase": "early"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 652197,
+        "winRate": 0.471,
+        "phase": "mid"
+      },
+      {
+        "slug": "sharpshooter",
+        "matches": 584133,
+        "winRate": 0.469,
+        "phase": "mid"
+      },
+      {
+        "slug": "express-shot",
+        "matches": 556490,
+        "winRate": 0.474,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 549980,
+        "winRate": 0.473,
+        "phase": "mid"
+      },
+      {
+        "slug": "long-range",
+        "matches": 498738,
+        "winRate": 0.47,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 479771,
+        "winRate": 0.481,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 444894,
+        "winRate": 0.519,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 310618,
+        "winRate": 0.545,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 236141,
+        "winRate": 0.494,
+        "phase": "late"
+      },
+      {
+        "slug": "glass-cannon",
+        "matches": 156778,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "crippling-headshot",
+        "matches": 111731,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "echo-shard",
+        "matches": 99925,
+        "winRate": 0.499,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 169381,
+        "winRate": 0.397
+      },
+      {
+        "slug": "seven",
+        "matches": 158769,
+        "winRate": 0.403
+      },
+      {
+        "slug": "rat-king",
+        "matches": 143768,
+        "winRate": 0.406
+      },
+      {
+        "slug": "paige",
+        "matches": 137299,
+        "winRate": 0.408
+      },
+      {
+        "slug": "victor",
+        "matches": 103406,
+        "winRate": 0.428
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 123923,
+        "winRate": 0.532
+      },
+      {
+        "slug": "seven",
+        "matches": 148935,
+        "winRate": 0.529
+      },
+      {
+        "slug": "paige",
+        "matches": 76278,
+        "winRate": 0.522
+      },
+      {
+        "slug": "rat-king",
+        "matches": 147655,
+        "winRate": 0.518
+      },
+      {
+        "slug": "haze",
+        "matches": 145089,
+        "winRate": 0.515
+      }
+    ]
+  },
+  "pocket": {
+    "items": [
+      {
+        "slug": "mystic-burst",
+        "matches": 563674,
+        "winRate": 0.444,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 473136,
+        "winRate": 0.451,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 393243,
+        "winRate": 0.435,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 324565,
+        "winRate": 0.437,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 255842,
+        "winRate": 0.432,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 218810,
+        "winRate": 0.468,
+        "phase": "early"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 541027,
+        "winRate": 0.448,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 498043,
+        "winRate": 0.452,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 425271,
+        "winRate": 0.447,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 421241,
+        "winRate": 0.472,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 419440,
+        "winRate": 0.469,
+        "phase": "mid"
+      },
+      {
+        "slug": "cultist-sacrifice",
+        "matches": 372644,
+        "winRate": 0.437,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 396714,
+        "winRate": 0.49,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 284876,
+        "winRate": 0.49,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 188154,
+        "winRate": 0.516,
+        "phase": "late"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 142899,
+        "winRate": 0.514,
+        "phase": "late"
+      },
+      {
+        "slug": "ethereal-shift",
+        "matches": 103051,
+        "winRate": 0.55,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 85907,
+        "winRate": 0.528,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 116610,
+        "winRate": 0.378
+      },
+      {
+        "slug": "graves",
+        "matches": 119541,
+        "winRate": 0.38
+      },
+      {
+        "slug": "rat-king",
+        "matches": 108053,
+        "winRate": 0.385
+      },
+      {
+        "slug": "paige",
+        "matches": 96126,
+        "winRate": 0.386
+      },
+      {
+        "slug": "haze",
+        "matches": 142415,
+        "winRate": 0.406
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 103270,
+        "winRate": 0.512
+      },
+      {
+        "slug": "seven",
+        "matches": 96612,
+        "winRate": 0.508
+      },
+      {
+        "slug": "paige",
+        "matches": 69326,
+        "winRate": 0.504
+      },
+      {
+        "slug": "rat-king",
+        "matches": 95745,
+        "winRate": 0.502
+      },
+      {
+        "slug": "haze",
+        "matches": 95338,
+        "winRate": 0.493
+      }
+    ]
+  },
+  "rat-king": {
+    "items": [
+      {
+        "slug": "extra-health",
+        "matches": 955653,
+        "winRate": 0.563,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 805261,
+        "winRate": 0.563,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 705379,
+        "winRate": 0.559,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 552377,
+        "winRate": 0.571,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 528369,
+        "winRate": 0.562,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 493856,
+        "winRate": 0.557,
+        "phase": "early"
+      },
+      {
+        "slug": "fortitude",
+        "matches": 877355,
+        "winRate": 0.565,
+        "phase": "mid"
+      },
+      {
+        "slug": "opening-rounds",
+        "matches": 817245,
+        "winRate": 0.563,
+        "phase": "mid"
+      },
+      {
+        "slug": "enduring-speed",
+        "matches": 752424,
+        "winRate": 0.563,
+        "phase": "mid"
+      },
+      {
+        "slug": "ballistic-enchantment",
+        "matches": 695416,
+        "winRate": 0.572,
+        "phase": "mid"
+      },
+      {
+        "slug": "berserker",
+        "matches": 694473,
+        "winRate": 0.569,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 561958,
+        "winRate": 0.572,
+        "phase": "mid"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 440030,
+        "winRate": 0.569,
+        "phase": "late"
+      },
+      {
+        "slug": "siphon-bullets",
+        "matches": 357608,
+        "winRate": 0.601,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 346807,
+        "winRate": 0.57,
+        "phase": "late"
+      },
+      {
+        "slug": "witchmail",
+        "matches": 189515,
+        "winRate": 0.591,
+        "phase": "late"
+      },
+      {
+        "slug": "plated-armor",
+        "matches": 174791,
+        "winRate": 0.549,
+        "phase": "late"
+      },
+      {
+        "slug": "spellslinger",
+        "matches": 166230,
+        "winRate": 0.612,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "seven",
+        "matches": 202813,
+        "winRate": 0.489
+      },
+      {
+        "slug": "paige",
+        "matches": 163633,
+        "winRate": 0.492
+      },
+      {
+        "slug": "graves",
+        "matches": 232109,
+        "winRate": 0.501
+      },
+      {
+        "slug": "haze",
+        "matches": 204962,
+        "winRate": 0.505
+      },
+      {
+        "slug": "victor",
+        "matches": 178807,
+        "winRate": 0.522
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 248443,
+        "winRate": 0.631
+      },
+      {
+        "slug": "seven",
+        "matches": 270218,
+        "winRate": 0.615
+      },
+      {
+        "slug": "paige",
+        "matches": 199059,
+        "winRate": 0.613
+      },
+      {
+        "slug": "haze",
+        "matches": 319566,
+        "winRate": 0.603
+      },
+      {
+        "slug": "victor",
+        "matches": 73867,
+        "winRate": 0.6
+      }
+    ]
+  },
+  "rem": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 798858,
+        "winRate": 0.473,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 714927,
+        "winRate": 0.475,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 571333,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 551859,
+        "winRate": 0.474,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 487356,
+        "winRate": 0.479,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 409844,
+        "winRate": 0.457,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 726978,
+        "winRate": 0.474,
+        "phase": "mid"
+      },
+      {
+        "slug": "healing-booster",
+        "matches": 720926,
+        "winRate": 0.475,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 632096,
+        "winRate": 0.48,
+        "phase": "mid"
+      },
+      {
+        "slug": "guardian-ward",
+        "matches": 547143,
+        "winRate": 0.473,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 544332,
+        "winRate": 0.484,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 515710,
+        "winRate": 0.492,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 446145,
+        "winRate": 0.523,
+        "phase": "late"
+      },
+      {
+        "slug": "healing-tempo",
+        "matches": 430154,
+        "winRate": 0.527,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 353283,
+        "winRate": 0.511,
+        "phase": "late"
+      },
+      {
+        "slug": "divine-barrier",
+        "matches": 282017,
+        "winRate": 0.511,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 186825,
+        "winRate": 0.577,
+        "phase": "late"
+      },
+      {
+        "slug": "cursed-relic",
+        "matches": 176233,
+        "winRate": 0.498,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 234111,
+        "winRate": 0.396
+      },
+      {
+        "slug": "seven",
+        "matches": 205772,
+        "winRate": 0.396
+      },
+      {
+        "slug": "rat-king",
+        "matches": 218605,
+        "winRate": 0.415
+      },
+      {
+        "slug": "paige",
+        "matches": 210597,
+        "winRate": 0.417
+      },
+      {
+        "slug": "haze",
+        "matches": 228456,
+        "winRate": 0.422
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "paige",
+        "matches": 33914,
+        "winRate": 0.542
+      },
+      {
+        "slug": "seven",
+        "matches": 215768,
+        "winRate": 0.537
+      },
+      {
+        "slug": "graves",
+        "matches": 190234,
+        "winRate": 0.535
+      },
+      {
+        "slug": "rat-king",
+        "matches": 174804,
+        "winRate": 0.531
+      },
+      {
+        "slug": "baba",
+        "matches": 39879,
+        "winRate": 0.514
+      }
+    ]
+  },
+  "seven": {
+    "items": [
+      {
+        "slug": "monster-rounds",
+        "matches": 965430,
+        "winRate": 0.564,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 615923,
+        "winRate": 0.57,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 573963,
+        "winRate": 0.578,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 561042,
+        "winRate": 0.575,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 352822,
+        "winRate": 0.573,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 348359,
+        "winRate": 0.556,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 998231,
+        "winRate": 0.573,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 940052,
+        "winRate": 0.576,
+        "phase": "mid"
+      },
+      {
+        "slug": "cultist-sacrifice",
+        "matches": 732498,
+        "winRate": 0.568,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 698424,
+        "winRate": 0.587,
+        "phase": "mid"
+      },
+      {
+        "slug": "healbane",
+        "matches": 670940,
+        "winRate": 0.572,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 614047,
+        "winRate": 0.575,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 948630,
+        "winRate": 0.587,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 558035,
+        "winRate": 0.603,
+        "phase": "late"
+      },
+      {
+        "slug": "unstoppable",
+        "matches": 342460,
+        "winRate": 0.595,
+        "phase": "late"
+      },
+      {
+        "slug": "infuser",
+        "matches": 306010,
+        "winRate": 0.602,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 301327,
+        "winRate": 0.635,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 266617,
+        "winRate": 0.593,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "paige",
+        "matches": 192508,
+        "winRate": 0.496
+      },
+      {
+        "slug": "graves",
+        "matches": 250147,
+        "winRate": 0.506
+      },
+      {
+        "slug": "rat-king",
+        "matches": 202813,
+        "winRate": 0.511
+      },
+      {
+        "slug": "haze",
+        "matches": 328036,
+        "winRate": 0.513
+      },
+      {
+        "slug": "baba",
+        "matches": 48498,
+        "winRate": 0.529
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 233372,
+        "winRate": 0.632
+      },
+      {
+        "slug": "haze",
+        "matches": 117510,
+        "winRate": 0.627
+      },
+      {
+        "slug": "paige",
+        "matches": 171612,
+        "winRate": 0.623
+      },
+      {
+        "slug": "rat-king",
+        "matches": 270218,
+        "winRate": 0.615
+      },
+      {
+        "slug": "victor",
+        "matches": 119503,
+        "winRate": 0.601
+      }
+    ]
+  },
+  "shiv": {
+    "items": [
+      {
+        "slug": "restorative-shot",
+        "matches": 1144626,
+        "winRate": 0.47,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 957343,
+        "winRate": 0.469,
+        "phase": "early"
+      },
+      {
+        "slug": "close-quarters",
+        "matches": 692332,
+        "winRate": 0.463,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-regeneration",
+        "matches": 587510,
+        "winRate": 0.463,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 406709,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 285757,
+        "winRate": 0.464,
+        "phase": "early"
+      },
+      {
+        "slug": "healbane",
+        "matches": 1211673,
+        "winRate": 0.476,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 908969,
+        "winRate": 0.478,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 891190,
+        "winRate": 0.481,
+        "phase": "mid"
+      },
+      {
+        "slug": "decay",
+        "matches": 802757,
+        "winRate": 0.476,
+        "phase": "mid"
+      },
+      {
+        "slug": "enchanter-s-emblem",
+        "matches": 769960,
+        "winRate": 0.482,
+        "phase": "mid"
+      },
+      {
+        "slug": "torment-pulse",
+        "matches": 738118,
+        "winRate": 0.499,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 631797,
+        "winRate": 0.522,
+        "phase": "late"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 459057,
+        "winRate": 0.507,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 408717,
+        "winRate": 0.521,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 276417,
+        "winRate": 0.566,
+        "phase": "late"
+      },
+      {
+        "slug": "plated-armor",
+        "matches": 275613,
+        "winRate": 0.511,
+        "phase": "late"
+      },
+      {
+        "slug": "leech",
+        "matches": 271821,
+        "winRate": 0.519,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 291464,
+        "winRate": 0.393
+      },
+      {
+        "slug": "paige",
+        "matches": 207662,
+        "winRate": 0.399
+      },
+      {
+        "slug": "seven",
+        "matches": 264637,
+        "winRate": 0.402
+      },
+      {
+        "slug": "haze",
+        "matches": 280070,
+        "winRate": 0.409
+      },
+      {
+        "slug": "rat-king",
+        "matches": 353606,
+        "winRate": 0.421
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "rat-king",
+        "matches": 98200,
+        "winRate": 0.541
+      },
+      {
+        "slug": "graves",
+        "matches": 318259,
+        "winRate": 0.537
+      },
+      {
+        "slug": "paige",
+        "matches": 286710,
+        "winRate": 0.535
+      },
+      {
+        "slug": "seven",
+        "matches": 348690,
+        "winRate": 0.534
+      },
+      {
+        "slug": "haze",
+        "matches": 437008,
+        "winRate": 0.513
+      }
+    ]
+  },
+  "silver": {
+    "items": [
+      {
+        "slug": "close-quarters",
+        "matches": 913799,
+        "winRate": 0.477,
+        "phase": "early"
+      },
+      {
+        "slug": "melee-lifesteal",
+        "matches": 900675,
+        "winRate": 0.477,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 843457,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 224913,
+        "winRate": 0.459,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 216009,
+        "winRate": 0.47,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 198267,
+        "winRate": 0.472,
+        "phase": "early"
+      },
+      {
+        "slug": "stalker",
+        "matches": 870006,
+        "winRate": 0.482,
+        "phase": "mid"
+      },
+      {
+        "slug": "hunter-s-aura",
+        "matches": 766880,
+        "winRate": 0.492,
+        "phase": "mid"
+      },
+      {
+        "slug": "berserker",
+        "matches": 704895,
+        "winRate": 0.5,
+        "phase": "mid"
+      },
+      {
+        "slug": "point-blank",
+        "matches": 686225,
+        "winRate": 0.483,
+        "phase": "mid"
+      },
+      {
+        "slug": "battle-vest",
+        "matches": 590795,
+        "winRate": 0.478,
+        "phase": "mid"
+      },
+      {
+        "slug": "weighted-shots",
+        "matches": 588065,
+        "winRate": 0.493,
+        "phase": "mid"
+      },
+      {
+        "slug": "unstoppable",
+        "matches": 223340,
+        "winRate": 0.535,
+        "phase": "late"
+      },
+      {
+        "slug": "frenzy",
+        "matches": 218026,
+        "winRate": 0.577,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 215186,
+        "winRate": 0.545,
+        "phase": "late"
+      },
+      {
+        "slug": "spellbreaker",
+        "matches": 158188,
+        "winRate": 0.53,
+        "phase": "late"
+      },
+      {
+        "slug": "silencer",
+        "matches": 149157,
+        "winRate": 0.586,
+        "phase": "late"
+      },
+      {
+        "slug": "phantom-strike",
+        "matches": 144183,
+        "winRate": 0.562,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 206245,
+        "winRate": 0.394
+      },
+      {
+        "slug": "seven",
+        "matches": 202088,
+        "winRate": 0.407
+      },
+      {
+        "slug": "paige",
+        "matches": 157393,
+        "winRate": 0.412
+      },
+      {
+        "slug": "rat-king",
+        "matches": 211983,
+        "winRate": 0.415
+      },
+      {
+        "slug": "baba",
+        "matches": 42171,
+        "winRate": 0.433
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 187071,
+        "winRate": 0.55
+      },
+      {
+        "slug": "paige",
+        "matches": 157236,
+        "winRate": 0.549
+      },
+      {
+        "slug": "rat-king",
+        "matches": 127450,
+        "winRate": 0.544
+      },
+      {
+        "slug": "graves",
+        "matches": 216711,
+        "winRate": 0.541
+      },
+      {
+        "slug": "haze",
+        "matches": 199422,
+        "winRate": 0.522
+      }
+    ]
+  },
+  "sinclair": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 359539,
+        "winRate": 0.461,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 323820,
+        "winRate": 0.461,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 304733,
+        "winRate": 0.459,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 198685,
+        "winRate": 0.464,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 106854,
+        "winRate": 0.449,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 85735,
+        "winRate": 0.472,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 346837,
+        "winRate": 0.463,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 317288,
+        "winRate": 0.459,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 292936,
+        "winRate": 0.47,
+        "phase": "mid"
+      },
+      {
+        "slug": "enchanter-s-emblem",
+        "matches": 248447,
+        "winRate": 0.469,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-duration",
+        "matches": 237580,
+        "winRate": 0.478,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 236714,
+        "winRate": 0.477,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 267771,
+        "winRate": 0.481,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 169120,
+        "winRate": 0.536,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 129760,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 117827,
+        "winRate": 0.519,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 114265,
+        "winRate": 0.497,
+        "phase": "late"
+      },
+      {
+        "slug": "diviner-s-kevlar",
+        "matches": 41641,
+        "winRate": 0.548,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 89724,
+        "winRate": 0.402
+      },
+      {
+        "slug": "haze",
+        "matches": 86765,
+        "winRate": 0.407
+      },
+      {
+        "slug": "rat-king",
+        "matches": 74678,
+        "winRate": 0.41
+      },
+      {
+        "slug": "seven",
+        "matches": 80223,
+        "winRate": 0.411
+      },
+      {
+        "slug": "paige",
+        "matches": 63092,
+        "winRate": 0.413
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 47929,
+        "winRate": 0.531
+      },
+      {
+        "slug": "seven",
+        "matches": 69733,
+        "winRate": 0.523
+      },
+      {
+        "slug": "rat-king",
+        "matches": 71896,
+        "winRate": 0.519
+      },
+      {
+        "slug": "paige",
+        "matches": 25164,
+        "winRate": 0.516
+      },
+      {
+        "slug": "haze",
+        "matches": 77491,
+        "winRate": 0.51
+      }
+    ]
+  },
+  "solomon": {
+    "items": [
+      {
+        "slug": "mystic-expansion",
+        "matches": 340747,
+        "winRate": 0.488,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 339994,
+        "winRate": 0.487,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 310273,
+        "winRate": 0.49,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 208089,
+        "winRate": 0.487,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 99028,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 95191,
+        "winRate": 0.456,
+        "phase": "early"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 358614,
+        "winRate": 0.488,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 335903,
+        "winRate": 0.488,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 328681,
+        "winRate": 0.488,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 310651,
+        "winRate": 0.488,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 277608,
+        "winRate": 0.487,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 191316,
+        "winRate": 0.494,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 275889,
+        "winRate": 0.502,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 164180,
+        "winRate": 0.529,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 130864,
+        "winRate": 0.485,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 103603,
+        "winRate": 0.517,
+        "phase": "late"
+      },
+      {
+        "slug": "magic-carpet",
+        "matches": 84169,
+        "winRate": 0.539,
+        "phase": "late"
+      },
+      {
+        "slug": "lightning-scroll",
+        "matches": 78588,
+        "winRate": 0.51,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "rat-king",
+        "matches": 68809,
+        "winRate": 0.416
+      },
+      {
+        "slug": "graves",
+        "matches": 82675,
+        "winRate": 0.425
+      },
+      {
+        "slug": "seven",
+        "matches": 78719,
+        "winRate": 0.427
+      },
+      {
+        "slug": "paige",
+        "matches": 62012,
+        "winRate": 0.431
+      },
+      {
+        "slug": "haze",
+        "matches": 87323,
+        "winRate": 0.441
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 59754,
+        "winRate": 0.566
+      },
+      {
+        "slug": "seven",
+        "matches": 53638,
+        "winRate": 0.551
+      },
+      {
+        "slug": "haze",
+        "matches": 59084,
+        "winRate": 0.544
+      },
+      {
+        "slug": "rat-king",
+        "matches": 85683,
+        "winRate": 0.539
+      },
+      {
+        "slug": "paige",
+        "matches": 19726,
+        "winRate": 0.537
+      }
+    ]
+  },
+  "the-doorman": {
+    "items": [
+      {
+        "slug": "mystic-expansion",
+        "matches": 513451,
+        "winRate": 0.455,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 510571,
+        "winRate": 0.456,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 500767,
+        "winRate": 0.459,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 358224,
+        "winRate": 0.464,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 261481,
+        "winRate": 0.452,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 254026,
+        "winRate": 0.46,
+        "phase": "early"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 467067,
+        "winRate": 0.467,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 455341,
+        "winRate": 0.466,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 454602,
+        "winRate": 0.464,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 444137,
+        "winRate": 0.463,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 348319,
+        "winRate": 0.464,
+        "phase": "mid"
+      },
+      {
+        "slug": "slowing-hex",
+        "matches": 311298,
+        "winRate": 0.445,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 337729,
+        "winRate": 0.494,
+        "phase": "late"
+      },
+      {
+        "slug": "cheat-death",
+        "matches": 247807,
+        "winRate": 0.503,
+        "phase": "late"
+      },
+      {
+        "slug": "vortex-web",
+        "matches": 244654,
+        "winRate": 0.45,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 239465,
+        "winRate": 0.489,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 203620,
+        "winRate": 0.534,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 148515,
+        "winRate": 0.55,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 139112,
+        "winRate": 0.387
+      },
+      {
+        "slug": "rat-king",
+        "matches": 113200,
+        "winRate": 0.389
+      },
+      {
+        "slug": "seven",
+        "matches": 129761,
+        "winRate": 0.394
+      },
+      {
+        "slug": "paige",
+        "matches": 105892,
+        "winRate": 0.406
+      },
+      {
+        "slug": "haze",
+        "matches": 145092,
+        "winRate": 0.415
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 92669,
+        "winRate": 0.535
+      },
+      {
+        "slug": "seven",
+        "matches": 105619,
+        "winRate": 0.531
+      },
+      {
+        "slug": "rat-king",
+        "matches": 137461,
+        "winRate": 0.518
+      },
+      {
+        "slug": "paige",
+        "matches": 22316,
+        "winRate": 0.51
+      },
+      {
+        "slug": "haze",
+        "matches": 114354,
+        "winRate": 0.505
+      }
+    ]
+  },
+  "venator": {
+    "items": [
+      {
+        "slug": "restorative-shot",
+        "matches": 1049784,
+        "winRate": 0.454,
+        "phase": "early"
+      },
+      {
+        "slug": "close-quarters",
+        "matches": 835273,
+        "winRate": 0.454,
+        "phase": "early"
+      },
+      {
+        "slug": "monster-rounds",
+        "matches": 718940,
+        "winRate": 0.448,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 640703,
+        "winRate": 0.461,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 580543,
+        "winRate": 0.458,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 437692,
+        "winRate": 0.457,
+        "phase": "early"
+      },
+      {
+        "slug": "battle-vest",
+        "matches": 969762,
+        "winRate": 0.456,
+        "phase": "mid"
+      },
+      {
+        "slug": "fortitude",
+        "matches": 766218,
+        "winRate": 0.462,
+        "phase": "mid"
+      },
+      {
+        "slug": "enduring-speed",
+        "matches": 718482,
+        "winRate": 0.464,
+        "phase": "mid"
+      },
+      {
+        "slug": "bullet-lifesteal",
+        "matches": 676661,
+        "winRate": 0.46,
+        "phase": "mid"
+      },
+      {
+        "slug": "swift-striker",
+        "matches": 665118,
+        "winRate": 0.457,
+        "phase": "mid"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 634071,
+        "winRate": 0.459,
+        "phase": "mid"
+      },
+      {
+        "slug": "vampiric-burst",
+        "matches": 503200,
+        "winRate": 0.494,
+        "phase": "late"
+      },
+      {
+        "slug": "silencer",
+        "matches": 377534,
+        "winRate": 0.53,
+        "phase": "late"
+      },
+      {
+        "slug": "siphon-bullets",
+        "matches": 347261,
+        "winRate": 0.525,
+        "phase": "late"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 262391,
+        "winRate": 0.501,
+        "phase": "late"
+      },
+      {
+        "slug": "crippling-headshot",
+        "matches": 233636,
+        "winRate": 0.497,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 213900,
+        "winRate": 0.493,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "paige",
+        "matches": 190174,
+        "winRate": 0.382
+      },
+      {
+        "slug": "rat-king",
+        "matches": 238511,
+        "winRate": 0.384
+      },
+      {
+        "slug": "graves",
+        "matches": 280313,
+        "winRate": 0.386
+      },
+      {
+        "slug": "seven",
+        "matches": 304782,
+        "winRate": 0.399
+      },
+      {
+        "slug": "haze",
+        "matches": 349706,
+        "winRate": 0.419
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 135712,
+        "winRate": 0.53
+      },
+      {
+        "slug": "graves",
+        "matches": 235122,
+        "winRate": 0.521
+      },
+      {
+        "slug": "paige",
+        "matches": 219945,
+        "winRate": 0.519
+      },
+      {
+        "slug": "rat-king",
+        "matches": 230869,
+        "winRate": 0.513
+      },
+      {
+        "slug": "haze",
+        "matches": 149593,
+        "winRate": 0.499
+      }
+    ]
+  },
+  "victor": {
+    "items": [
+      {
+        "slug": "extra-spirit",
+        "matches": 703686,
+        "winRate": 0.533,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 637074,
+        "winRate": 0.54,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 421738,
+        "winRate": 0.539,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 377802,
+        "winRate": 0.515,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 373309,
+        "winRate": 0.516,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-regeneration",
+        "matches": 167833,
+        "winRate": 0.509,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 761537,
+        "winRate": 0.535,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 688563,
+        "winRate": 0.535,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-vulnerability",
+        "matches": 687187,
+        "winRate": 0.538,
+        "phase": "mid"
+      },
+      {
+        "slug": "enduring-speed",
+        "matches": 680483,
+        "winRate": 0.539,
+        "phase": "mid"
+      },
+      {
+        "slug": "healing-booster",
+        "matches": 676827,
+        "winRate": 0.534,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 574002,
+        "winRate": 0.562,
+        "phase": "mid"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 605667,
+        "winRate": 0.571,
+        "phase": "late"
+      },
+      {
+        "slug": "infuser",
+        "matches": 579178,
+        "winRate": 0.556,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 328257,
+        "winRate": 0.598,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 284179,
+        "winRate": 0.608,
+        "phase": "late"
+      },
+      {
+        "slug": "refresher",
+        "matches": 269795,
+        "winRate": 0.633,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 196781,
+        "winRate": 0.604,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 164683,
+        "winRate": 0.46
+      },
+      {
+        "slug": "paige",
+        "matches": 124586,
+        "winRate": 0.465
+      },
+      {
+        "slug": "seven",
+        "matches": 183483,
+        "winRate": 0.471
+      },
+      {
+        "slug": "rat-king",
+        "matches": 178807,
+        "winRate": 0.478
+      },
+      {
+        "slug": "haze",
+        "matches": 195219,
+        "winRate": 0.49
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 119503,
+        "winRate": 0.601
+      },
+      {
+        "slug": "rat-king",
+        "matches": 73867,
+        "winRate": 0.6
+      },
+      {
+        "slug": "graves",
+        "matches": 198050,
+        "winRate": 0.598
+      },
+      {
+        "slug": "paige",
+        "matches": 160266,
+        "winRate": 0.594
+      },
+      {
+        "slug": "haze",
+        "matches": 148348,
+        "winRate": 0.585
+      }
+    ]
+  },
+  "vindicta": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 825213,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 760677,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 599670,
+        "winRate": 0.489,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 533943,
+        "winRate": 0.493,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 295263,
+        "winRate": 0.483,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 282000,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 780984,
+        "winRate": 0.492,
+        "phase": "mid"
+      },
+      {
+        "slug": "sharpshooter",
+        "matches": 726621,
+        "winRate": 0.495,
+        "phase": "mid"
+      },
+      {
+        "slug": "long-range",
+        "matches": 653568,
+        "winRate": 0.496,
+        "phase": "mid"
+      },
+      {
+        "slug": "burst-fire",
+        "matches": 618890,
+        "winRate": 0.505,
+        "phase": "mid"
+      },
+      {
+        "slug": "swift-striker",
+        "matches": 601347,
+        "winRate": 0.497,
+        "phase": "mid"
+      },
+      {
+        "slug": "opening-rounds",
+        "matches": 574089,
+        "winRate": 0.491,
+        "phase": "mid"
+      },
+      {
+        "slug": "spellslinger",
+        "matches": 238653,
+        "winRate": 0.548,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 235510,
+        "winRate": 0.508,
+        "phase": "late"
+      },
+      {
+        "slug": "mercurial-magnum",
+        "matches": 227152,
+        "winRate": 0.526,
+        "phase": "late"
+      },
+      {
+        "slug": "vampiric-burst",
+        "matches": 182869,
+        "winRate": 0.549,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 182026,
+        "winRate": 0.556,
+        "phase": "late"
+      },
+      {
+        "slug": "indomitable",
+        "matches": 144688,
+        "winRate": 0.553,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 197482,
+        "winRate": 0.427
+      },
+      {
+        "slug": "paige",
+        "matches": 146604,
+        "winRate": 0.431
+      },
+      {
+        "slug": "rat-king",
+        "matches": 178011,
+        "winRate": 0.432
+      },
+      {
+        "slug": "seven",
+        "matches": 194602,
+        "winRate": 0.435
+      },
+      {
+        "slug": "haze",
+        "matches": 219796,
+        "winRate": 0.448
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 142309,
+        "winRate": 0.558
+      },
+      {
+        "slug": "seven",
+        "matches": 117402,
+        "winRate": 0.557
+      },
+      {
+        "slug": "paige",
+        "matches": 110565,
+        "winRate": 0.552
+      },
+      {
+        "slug": "rat-king",
+        "matches": 134980,
+        "winRate": 0.544
+      },
+      {
+        "slug": "haze",
+        "matches": 133027,
+        "winRate": 0.537
+      }
+    ]
+  },
+  "violet": {
+    "items": [
+      {
+        "slug": "extra-charge",
+        "matches": 576594,
+        "winRate": 0.494,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 520277,
+        "winRate": 0.496,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 358884,
+        "winRate": 0.495,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 302599,
+        "winRate": 0.493,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 255211,
+        "winRate": 0.505,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-regeneration",
+        "matches": 246150,
+        "winRate": 0.492,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 532542,
+        "winRate": 0.497,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 521150,
+        "winRate": 0.496,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 355067,
+        "winRate": 0.505,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-shot",
+        "matches": 354697,
+        "winRate": 0.497,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-shielding",
+        "matches": 340062,
+        "winRate": 0.498,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 320190,
+        "winRate": 0.508,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 387892,
+        "winRate": 0.523,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 176503,
+        "winRate": 0.516,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 164571,
+        "winRate": 0.566,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 141045,
+        "winRate": 0.542,
+        "phase": "late"
+      },
+      {
+        "slug": "escalating-exposure",
+        "matches": 130271,
+        "winRate": 0.557,
+        "phase": "late"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 110702,
+        "winRate": 0.5,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 134916,
+        "winRate": 0.424
+      },
+      {
+        "slug": "paige",
+        "matches": 95253,
+        "winRate": 0.428
+      },
+      {
+        "slug": "rat-king",
+        "matches": 103270,
+        "winRate": 0.429
+      },
+      {
+        "slug": "seven",
+        "matches": 124324,
+        "winRate": 0.432
+      },
+      {
+        "slug": "haze",
+        "matches": 137176,
+        "winRate": 0.454
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 89638,
+        "winRate": 0.571
+      },
+      {
+        "slug": "seven",
+        "matches": 76368,
+        "winRate": 0.558
+      },
+      {
+        "slug": "paige",
+        "matches": 69873,
+        "winRate": 0.556
+      },
+      {
+        "slug": "rat-king",
+        "matches": 139804,
+        "winRate": 0.55
+      },
+      {
+        "slug": "haze",
+        "matches": 88781,
+        "winRate": 0.539
+      }
+    ]
+  },
+  "viscous": {
+    "items": [
+      {
+        "slug": "mystic-burst",
+        "matches": 356857,
+        "winRate": 0.465,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-expansion",
+        "matches": 320519,
+        "winRate": 0.474,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-strike",
+        "matches": 252063,
+        "winRate": 0.484,
+        "phase": "early"
+      },
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 235940,
+        "winRate": 0.463,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-charge",
+        "matches": 207431,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "melee-lifesteal",
+        "matches": 174144,
+        "winRate": 0.489,
+        "phase": "early"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 300208,
+        "winRate": 0.469,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-snatch",
+        "matches": 275347,
+        "winRate": 0.488,
+        "phase": "mid"
+      },
+      {
+        "slug": "greater-expansion",
+        "matches": 274619,
+        "winRate": 0.489,
+        "phase": "mid"
+      },
+      {
+        "slug": "superior-cooldown",
+        "matches": 230706,
+        "winRate": 0.48,
+        "phase": "mid"
+      },
+      {
+        "slug": "compress-cooldown",
+        "matches": 227070,
+        "winRate": 0.469,
+        "phase": "mid"
+      },
+      {
+        "slug": "rapid-recharge",
+        "matches": 178320,
+        "winRate": 0.492,
+        "phase": "mid"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 164885,
+        "winRate": 0.506,
+        "phase": "late"
+      },
+      {
+        "slug": "crushing-fists",
+        "matches": 132769,
+        "winRate": 0.526,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 130543,
+        "winRate": 0.507,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 74217,
+        "winRate": 0.538,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 46066,
+        "winRate": 0.547,
+        "phase": "late"
+      },
+      {
+        "slug": "phantom-strike",
+        "matches": 39582,
+        "winRate": 0.548,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 90424,
+        "winRate": 0.392
+      },
+      {
+        "slug": "seven",
+        "matches": 85206,
+        "winRate": 0.394
+      },
+      {
+        "slug": "rat-king",
+        "matches": 90030,
+        "winRate": 0.405
+      },
+      {
+        "slug": "haze",
+        "matches": 96032,
+        "winRate": 0.416
+      },
+      {
+        "slug": "paige",
+        "matches": 79047,
+        "winRate": 0.417
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 93177,
+        "winRate": 0.541
+      },
+      {
+        "slug": "paige",
+        "matches": 16419,
+        "winRate": 0.536
+      },
+      {
+        "slug": "seven",
+        "matches": 108491,
+        "winRate": 0.532
+      },
+      {
+        "slug": "rat-king",
+        "matches": 53029,
+        "winRate": 0.529
+      },
+      {
+        "slug": "haze",
+        "matches": 121593,
+        "winRate": 0.51
+      }
+    ]
+  },
+  "vyper": {
+    "items": [
+      {
+        "slug": "close-quarters",
+        "matches": 427345,
+        "winRate": 0.484,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 416356,
+        "winRate": 0.482,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 309456,
+        "winRate": 0.479,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-stamina",
+        "matches": 207061,
+        "winRate": 0.482,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 132397,
+        "winRate": 0.486,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 105524,
+        "winRate": 0.474,
+        "phase": "early"
+      },
+      {
+        "slug": "burst-fire",
+        "matches": 451512,
+        "winRate": 0.49,
+        "phase": "mid"
+      },
+      {
+        "slug": "quicksilver-reload",
+        "matches": 388217,
+        "winRate": 0.484,
+        "phase": "mid"
+      },
+      {
+        "slug": "split-shot",
+        "matches": 331715,
+        "winRate": 0.49,
+        "phase": "mid"
+      },
+      {
+        "slug": "tesla-bullets",
+        "matches": 305902,
+        "winRate": 0.487,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 274378,
+        "winRate": 0.481,
+        "phase": "mid"
+      },
+      {
+        "slug": "bullet-lifesteal",
+        "matches": 252329,
+        "winRate": 0.489,
+        "phase": "mid"
+      },
+      {
+        "slug": "mercurial-magnum",
+        "matches": 329557,
+        "winRate": 0.516,
+        "phase": "late"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 157002,
+        "winRate": 0.551,
+        "phase": "late"
+      },
+      {
+        "slug": "capacitor",
+        "matches": 147126,
+        "winRate": 0.507,
+        "phase": "late"
+      },
+      {
+        "slug": "vampiric-burst",
+        "matches": 131093,
+        "winRate": 0.546,
+        "phase": "late"
+      },
+      {
+        "slug": "silencer",
+        "matches": 111768,
+        "winRate": 0.594,
+        "phase": "late"
+      },
+      {
+        "slug": "unstoppable",
+        "matches": 93294,
+        "winRate": 0.56,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 98959,
+        "winRate": 0.401
+      },
+      {
+        "slug": "paige",
+        "matches": 74716,
+        "winRate": 0.42
+      },
+      {
+        "slug": "rat-king",
+        "matches": 93671,
+        "winRate": 0.422
+      },
+      {
+        "slug": "seven",
+        "matches": 104082,
+        "winRate": 0.422
+      },
+      {
+        "slug": "baba",
+        "matches": 19992,
+        "winRate": 0.437
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 57328,
+        "winRate": 0.555
+      },
+      {
+        "slug": "paige",
+        "matches": 80041,
+        "winRate": 0.547
+      },
+      {
+        "slug": "graves",
+        "matches": 101975,
+        "winRate": 0.547
+      },
+      {
+        "slug": "rat-king",
+        "matches": 87891,
+        "winRate": 0.538
+      },
+      {
+        "slug": "haze",
+        "matches": 55714,
+        "winRate": 0.528
+      }
+    ]
+  },
+  "warden": {
+    "items": [
+      {
+        "slug": "high-velocity-rounds",
+        "matches": 581400,
+        "winRate": 0.519,
+        "phase": "early"
+      },
+      {
+        "slug": "extended-magazine",
+        "matches": 471462,
+        "winRate": 0.519,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 396681,
+        "winRate": 0.528,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 303234,
+        "winRate": 0.517,
+        "phase": "early"
+      },
+      {
+        "slug": "sprint-boots",
+        "matches": 295119,
+        "winRate": 0.529,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 208294,
+        "winRate": 0.526,
+        "phase": "early"
+      },
+      {
+        "slug": "quicksilver-reload",
+        "matches": 627778,
+        "winRate": 0.518,
+        "phase": "mid"
+      },
+      {
+        "slug": "titanic-magazine",
+        "matches": 604602,
+        "winRate": 0.519,
+        "phase": "mid"
+      },
+      {
+        "slug": "opening-rounds",
+        "matches": 519700,
+        "winRate": 0.518,
+        "phase": "mid"
+      },
+      {
+        "slug": "fleetfoot",
+        "matches": 493263,
+        "winRate": 0.529,
+        "phase": "mid"
+      },
+      {
+        "slug": "swift-striker",
+        "matches": 460970,
+        "winRate": 0.528,
+        "phase": "mid"
+      },
+      {
+        "slug": "enduring-speed",
+        "matches": 438757,
+        "winRate": 0.528,
+        "phase": "mid"
+      },
+      {
+        "slug": "mercurial-magnum",
+        "matches": 565587,
+        "winRate": 0.533,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 392699,
+        "winRate": 0.568,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 203549,
+        "winRate": 0.581,
+        "phase": "late"
+      },
+      {
+        "slug": "juggernaut",
+        "matches": 198464,
+        "winRate": 0.559,
+        "phase": "late"
+      },
+      {
+        "slug": "siphon-bullets",
+        "matches": 94296,
+        "winRate": 0.584,
+        "phase": "late"
+      },
+      {
+        "slug": "silencer",
+        "matches": 70154,
+        "winRate": 0.607,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 130952,
+        "winRate": 0.449
+      },
+      {
+        "slug": "seven",
+        "matches": 148369,
+        "winRate": 0.45
+      },
+      {
+        "slug": "paige",
+        "matches": 105783,
+        "winRate": 0.452
+      },
+      {
+        "slug": "rat-king",
+        "matches": 128439,
+        "winRate": 0.455
+      },
+      {
+        "slug": "haze",
+        "matches": 177459,
+        "winRate": 0.469
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 87668,
+        "winRate": 0.589
+      },
+      {
+        "slug": "rat-king",
+        "matches": 96108,
+        "winRate": 0.584
+      },
+      {
+        "slug": "paige",
+        "matches": 113946,
+        "winRate": 0.581
+      },
+      {
+        "slug": "graves",
+        "matches": 147771,
+        "winRate": 0.576
+      },
+      {
+        "slug": "haze",
+        "matches": 96246,
+        "winRate": 0.565
+      }
+    ]
+  },
+  "wraith": {
+    "items": [
+      {
+        "slug": "monster-rounds",
+        "matches": 554146,
+        "winRate": 0.467,
+        "phase": "early"
+      },
+      {
+        "slug": "rapid-rounds",
+        "matches": 490278,
+        "winRate": 0.469,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 488164,
+        "winRate": 0.47,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-health",
+        "matches": 207035,
+        "winRate": 0.465,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-regen",
+        "matches": 182863,
+        "winRate": 0.457,
+        "phase": "early"
+      },
+      {
+        "slug": "grit",
+        "matches": 87892,
+        "winRate": 0.483,
+        "phase": "early"
+      },
+      {
+        "slug": "quicksilver-reload",
+        "matches": 606052,
+        "winRate": 0.469,
+        "phase": "mid"
+      },
+      {
+        "slug": "swift-striker",
+        "matches": 535111,
+        "winRate": 0.47,
+        "phase": "mid"
+      },
+      {
+        "slug": "tesla-bullets",
+        "matches": 518804,
+        "winRate": 0.474,
+        "phase": "mid"
+      },
+      {
+        "slug": "surge-of-power",
+        "matches": 462062,
+        "winRate": 0.473,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 333916,
+        "winRate": 0.494,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 280254,
+        "winRate": 0.487,
+        "phase": "mid"
+      },
+      {
+        "slug": "mercurial-magnum",
+        "matches": 400631,
+        "winRate": 0.51,
+        "phase": "late"
+      },
+      {
+        "slug": "ricochet",
+        "matches": 369489,
+        "winRate": 0.513,
+        "phase": "late"
+      },
+      {
+        "slug": "capacitor",
+        "matches": 298459,
+        "winRate": 0.497,
+        "phase": "late"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 242592,
+        "winRate": 0.548,
+        "phase": "late"
+      },
+      {
+        "slug": "spiritual-overflow",
+        "matches": 241418,
+        "winRate": 0.555,
+        "phase": "late"
+      },
+      {
+        "slug": "leech",
+        "matches": 145551,
+        "winRate": 0.529,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "paige",
+        "matches": 101633,
+        "winRate": 0.401
+      },
+      {
+        "slug": "rat-king",
+        "matches": 112851,
+        "winRate": 0.405
+      },
+      {
+        "slug": "graves",
+        "matches": 131289,
+        "winRate": 0.407
+      },
+      {
+        "slug": "seven",
+        "matches": 139042,
+        "winRate": 0.414
+      },
+      {
+        "slug": "haze",
+        "matches": 168237,
+        "winRate": 0.426
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "seven",
+        "matches": 70753,
+        "winRate": 0.537
+      },
+      {
+        "slug": "paige",
+        "matches": 96843,
+        "winRate": 0.533
+      },
+      {
+        "slug": "graves",
+        "matches": 124251,
+        "winRate": 0.529
+      },
+      {
+        "slug": "rat-king",
+        "matches": 133715,
+        "winRate": 0.526
+      },
+      {
+        "slug": "haze",
+        "matches": 64554,
+        "winRate": 0.511
+      }
+    ]
+  },
+  "yamato": {
+    "items": [
+      {
+        "slug": "spirit-strike",
+        "matches": 643752,
+        "winRate": 0.483,
+        "phase": "early"
+      },
+      {
+        "slug": "restorative-shot",
+        "matches": 594540,
+        "winRate": 0.48,
+        "phase": "early"
+      },
+      {
+        "slug": "melee-lifesteal",
+        "matches": 534603,
+        "winRate": 0.485,
+        "phase": "early"
+      },
+      {
+        "slug": "extra-spirit",
+        "matches": 415940,
+        "winRate": 0.481,
+        "phase": "early"
+      },
+      {
+        "slug": "mystic-burst",
+        "matches": 276038,
+        "winRate": 0.491,
+        "phase": "early"
+      },
+      {
+        "slug": "close-quarters",
+        "matches": 86472,
+        "winRate": 0.477,
+        "phase": "early"
+      },
+      {
+        "slug": "spirit-snatch",
+        "matches": 642841,
+        "winRate": 0.488,
+        "phase": "mid"
+      },
+      {
+        "slug": "improved-spirit",
+        "matches": 568329,
+        "winRate": 0.48,
+        "phase": "mid"
+      },
+      {
+        "slug": "healbane",
+        "matches": 496051,
+        "winRate": 0.485,
+        "phase": "mid"
+      },
+      {
+        "slug": "mystic-shot",
+        "matches": 481697,
+        "winRate": 0.485,
+        "phase": "mid"
+      },
+      {
+        "slug": "spirit-lifesteal",
+        "matches": 471728,
+        "winRate": 0.483,
+        "phase": "mid"
+      },
+      {
+        "slug": "tankbuster",
+        "matches": 450418,
+        "winRate": 0.495,
+        "phase": "mid"
+      },
+      {
+        "slug": "boundless-spirit",
+        "matches": 486830,
+        "winRate": 0.508,
+        "phase": "late"
+      },
+      {
+        "slug": "mystic-reverb",
+        "matches": 263280,
+        "winRate": 0.564,
+        "phase": "late"
+      },
+      {
+        "slug": "arctic-blast",
+        "matches": 169746,
+        "winRate": 0.53,
+        "phase": "late"
+      },
+      {
+        "slug": "transcendent-cooldown",
+        "matches": 144713,
+        "winRate": 0.52,
+        "phase": "late"
+      },
+      {
+        "slug": "spirit-burn",
+        "matches": 144249,
+        "winRate": 0.575,
+        "phase": "late"
+      },
+      {
+        "slug": "leech",
+        "matches": 125921,
+        "winRate": 0.525,
+        "phase": "late"
+      }
+    ],
+    "counters": [
+      {
+        "slug": "graves",
+        "matches": 155977,
+        "winRate": 0.407
+      },
+      {
+        "slug": "paige",
+        "matches": 108414,
+        "winRate": 0.411
+      },
+      {
+        "slug": "seven",
+        "matches": 141253,
+        "winRate": 0.413
+      },
+      {
+        "slug": "rat-king",
+        "matches": 155873,
+        "winRate": 0.426
+      },
+      {
+        "slug": "haze",
+        "matches": 163864,
+        "winRate": 0.435
+      }
+    ],
+    "synergies": [
+      {
+        "slug": "graves",
+        "matches": 147827,
+        "winRate": 0.549
+      },
+      {
+        "slug": "rat-king",
+        "matches": 66803,
+        "winRate": 0.549
+      },
+      {
+        "slug": "paige",
+        "matches": 148005,
+        "winRate": 0.543
+      },
+      {
+        "slug": "seven",
+        "matches": 160008,
+        "winRate": 0.541
+      },
+      {
+        "slug": "haze",
+        "matches": 175021,
+        "winRate": 0.522
+      }
+    ]
+  }
+}

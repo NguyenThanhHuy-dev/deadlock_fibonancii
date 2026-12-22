@@ -1,0 +1,87 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DataSource from '../../../layouts/DataSource.astro';
+import heroes from '../../../data/heroes.json';
+import meta from '../../../data/meta.json';
+import tiers from '../../../data/tiers.json';
+import { langs, type Lang } from '../../../i18n';
+import { metaUi, percent, count } from '../../../i18n/meta';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = metaUi[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const bySlug = new Map(heroes.map((h) => [h.slug, h]));
+const modes = ['standard', 'ranked', 'street_brawl'] as const;
+const ranks = ['all', 'low', 'mid', 'high'] as const;
+const letters = ['S', 'A', 'B', 'C', 'D'];
+const brackets = tiers.brackets.map((b) => ({ ...b, mode: b.mode as (typeof modes)[number], rank: b.rank as (typeof ranks)[number] }));
+const pct = (v: number) => percent(lang, v);
+---
+<Base lang={lang} title={t.tiers} path="tiers/">
+  <h1>{t.tiers}</h1>
+  <p class="sources">
+    {t.source} <a href={meta.source}>api.deadlock-api.com</a>.
+    {t.window} <time datetime={tiers.from}>{tiers.from}</time> {t.to} <time datetime={tiers.to}>{tiers.to}</time>.
+    {t.minMatches} {count(lang, tiers.minMatches)}.<br />
+    {t.thresholds} S ≥ {pct(0.53)}, A ≥ {pct(0.51)}, B ≥ {pct(0.49)}, C ≥ {pct(0.47)}, D {t.below} {pct(0.47)}.
+  </p>
+  <form class="filters" id="bracket">
+    <label>{t.mode}<select name="mode">{modes.map((m) => <option value={m}>{t[m]}</option>)}</select></label>
+    <label>{t.rank}<select name="rank">{ranks.map((r) => <option value={r}>{t[r]}</option>)}</select></label>
+  </form>
+  <p role="status" class="sources" id="shown"></p>
+  <p id="nodata" hidden={brackets.length > 0}>{t.noData}</p>
+  {brackets.map((b) => (
+    <section class="bracket" data-mode={b.mode} data-rank={b.rank}>
+      <h2>{t[b.mode]} · {t[b.rank]}</h2>
+      <p>{t.totalMatches} {count(lang, b.matches)}</p>
+      {b.heroes.length === 0 && <p>{t.noData}</p>}
+      {letters.map((letter) => {
+        const list = b.heroes.filter((h) => h.tier === letter && bySlug.has(h.slug)).sort((x, y) => y.winRate - x.winRate);
+        return list.length > 0 && (
+          <Fragment>
+            <h3 class="tier">{t.tier} {letter}</h3>
+            <ul class="cards grid">
+              {list.map((h) => (
+                <li>
+                  <a href={`${base}/${lang}/heroes/${h.slug}/`}>
+                    <img src={bySlug.get(h.slug)!.image} alt="" width="160" height="160" loading="lazy" />
+                    <strong lang="en">{bySlug.get(h.slug)!.name}</strong>
+                    <span>{t.winRate}: {pct(h.winRate)}</span>
+                    <span>{t.pickRate}: {pct(h.pickRate)}</span>
+                    <span>{t.matches}: {count(lang, h.matches)}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </Fragment>
+        );
+      })}
+    </section>
+  ))}
+  <DataSource lang={lang} />
+</Base>
+
+<script>
+  // Without JS every bracket stays visible under its own heading.
+  const form = document.querySelector<HTMLFormElement>('#bracket')!;
+  const sections = [...document.querySelectorAll<HTMLElement>('.bracket')];
+  const mode = form.elements.namedItem('mode') as HTMLSelectElement;
+  const rank = form.elements.namedItem('rank') as HTMLSelectElement;
+  function apply() {
+    for (const option of rank.options)
+      option.disabled = !sections.some((s) => s.dataset.mode === mode.value && s.dataset.rank === option.value);
+    if (rank.selectedOptions[0].disabled) rank.value = 'all';
+    let shown = '';
+    for (const s of sections) {
+      s.hidden = s.dataset.mode !== mode.value || s.dataset.rank !== rank.value;
+      if (!s.hidden) shown = s.querySelector('h2')!.textContent!;
+    }
+    document.getElementById('shown')!.textContent = shown;
+    document.getElementById('nodata')!.hidden = shown !== '';
+  }
+  form.addEventListener('change', apply);
+  apply();
+</script>

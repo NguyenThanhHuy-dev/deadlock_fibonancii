@@ -238,6 +238,181 @@
     ]
   },
   {
+    "slug": "baba",
+    "name": "Baba",
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
+    "complexity": 1,
+    "gunTag": "Heavy Artillery",
+    "tags": [
+      "Cackling",
+      "Beady",
+      "Hexing"
+    ],
+    "summary": "",
+    "abilities": [
+      {
+        "name": "Threadsap",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/threadsap.webp",
+        "ultimate": false,
+        "description": "Weave a scraggly thread that follows your crosshair before bursting along its path, dealing spirit damage and stealing enemy Spirit, increased in effectiveness for Baba. While holding stolen Spirit, Baba deals bonus spirit damage with every bullet.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "26s"
+          },
+          {
+            "label": "Charge Delay",
+            "value": "6s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "35m"
+          },
+          {
+            "label": "Spirit Stolen per Hit",
+            "value": "10"
+          },
+          {
+            "label": "Stolen Spirit Effectiveness",
+            "value": "175%"
+          },
+          {
+            "label": "Spirit Damage Per Bullet",
+            "value": "18"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "10s"
+          },
+          {
+            "label": "Max Spirit Stolen",
+            "value": "45"
+          },
+          {
+            "label": "Damage",
+            "value": "50"
+          }
+        ]
+      },
+      {
+        "name": "Granny Long Legs",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/strafing_run.webp",
+        "ultimate": false,
+        "description": "Your bench's legs extend, granting bonus move speed, higher jumps, Debuff Resistance and Melee Resistance. Light Melee: Perform a kick that knocks enemies back and deals spirit damage. Heavy Melee: Perform a ground pound that applies knockup, slow, and deals spirit damage. Hold Crouch / slide to charge a high jump, release to jump.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "30s"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+5m"
+          },
+          {
+            "label": "Debuff Resist",
+            "value": "+25%"
+          },
+          {
+            "label": "Melee Resist",
+            "value": "+25%"
+          },
+          {
+            "label": "Light Melee Spirit Damage",
+            "value": "26"
+          },
+          {
+            "label": "Light Melee Knockback",
+            "value": "8m"
+          },
+          {
+            "label": "Heavy Melee Damage",
+            "value": "75"
+          },
+          {
+            "label": "Heavy Melee Movement Slow",
+            "value": "50%"
+          },
+          {
+            "label": "Heavy Melee Slow Duration",
+            "value": "2s"
+          }
+        ]
+      },
+      {
+        "name": "Baba's Brew",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/teapot_brew.webp",
+        "ultimate": false,
+        "description": "Brew a pot of tea that applies a magical effect in an area when thrown, cycling over time in a random order between a soothing barrier, Silence, or scalding burn that deals spirit damage over time and reduces spirit resist. Press to pause or resume brewing.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "28s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "12m"
+          },
+          {
+            "label": "Barrier",
+            "value": "90"
+          },
+          {
+            "label": "Barrier Duration",
+            "value": "8s"
+          },
+          {
+            "label": "Burn DPS",
+            "value": "12"
+          },
+          {
+            "label": "Burn Spirit Resist",
+            "value": "-15%"
+          },
+          {
+            "label": "Burn Duration",
+            "value": "8s"
+          }
+        ]
+      },
+      {
+        "name": "Feed The Birds",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/pigeon_launcher.webp",
+        "ultimate": true,
+        "description": "Cover targets in front of you with bread, adding a stacking slow. When the channel ends a flock of pigeons bombard the targets, dealing spirit damage and hexing each target into a pigeon, increasing in both damage and duration based on bread count.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "150s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "20m"
+          },
+          {
+            "label": "Max Damage",
+            "value": "650"
+          },
+          {
+            "label": "Max Pigeon Duration",
+            "value": "2.75s"
+          },
+          {
+            "label": "Time To Max Stacks",
+            "value": "4s"
+          },
+          {
+            "label": "Max Slow",
+            "value": "32%"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "bebop",
     "name": "Bebop",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_card.webp",
@@ -5057,6 +5232,153 @@
           {
             "label": "Headshot Damage",
             "value": "+20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "violet",
+    "name": "Violet",
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_card.webp",
+    "complexity": 1,
+    "gunTag": "Projectile",
+    "tags": [
+      "Ambitious",
+      "Nimble",
+      "Creative"
+    ],
+    "summary": "",
+    "abilities": [
+      {
+        "name": "Living Ink",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_livingink.webp",
+        "ultimate": false,
+        "description": "Empower ( a b i l i t y1 ): Your next 3 bullets come to life, allowing you to steer them as they travel. The bullets deal increased bullet damage and splash spirit damage in a small area. Each successful hit against a hero reduces all ability cooldowns, and half for all item cooldowns. Draw: Paint a solid stroke of ink instead that blocks projectiles and characters from passing through. The stroke can be destroyed with a heavy melee, but deals spirit damage to the attacker.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "22s"
+          },
+          {
+            "label": "Charges",
+            "value": "2"
+          },
+          {
+            "label": "Charge Delay",
+            "value": "7s"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          },
+          {
+            "label": "Damage",
+            "value": "35"
+          },
+          {
+            "label": "Cooldown Reduction per Hit",
+            "value": "1.5s"
+          },
+          {
+            "label": "Bullet Damage",
+            "value": "120%"
+          },
+          {
+            "label": "Max Drawing Size",
+            "value": "25m"
+          },
+          {
+            "label": "Drawing Duration",
+            "value": "20s"
+          }
+        ]
+      },
+      {
+        "name": "Flow State",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_brush.webp",
+        "ultimate": false,
+        "description": "Drag a brush that continues to travel forward, leaving a trail that grants bonus slide distance for allies and a fading slow and spirit damage to enemies it passes through, increased the further it travels. Re-activate the ability to flick the brush forward, ending the ability early but dealing spirit damage in a larger area.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "23s"
+          },
+          {
+            "label": "Minimum Damage",
+            "value": "50"
+          },
+          {
+            "label": "Max Damage",
+            "value": "100"
+          },
+          {
+            "label": "Slide Distance",
+            "value": "+100%"
+          },
+          {
+            "label": "Time for Max Damage",
+            "value": "2s"
+          },
+          {
+            "label": "Fading Move Speed",
+            "value": "-60%"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "2s"
+          }
+        ]
+      },
+      {
+        "name": "Still Life",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_portrait.webp",
+        "ultimate": false,
+        "description": "Choose a hero to be your subject, dealing spirit damage over time as long as you are looking at them. If the sketch is completed they take additional spirit damage, suffer from stun, and drop a sketch that can be picked up. For each collected sketch, you permanently gain stats based on the hero.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "35s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "25m"
+          },
+          {
+            "label": "Damage Per Second",
+            "value": "30"
+          },
+          {
+            "label": "Damage",
+            "value": "60"
+          }
+        ]
+      },
+      {
+        "name": "Abstract Landscape",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_landscape.webp",
+        "ultimate": true,
+        "description": "Create a circular display of ink that blocks vision and grants allies Spirit. Enemies inside are revealed, and leaving causes them to take spirit damage and suffer from Silence and slow, destroying the ink in the process.",
+        "stats": [
+          {
+            "label": "Cooldown",
+            "value": "180s"
+          },
+          {
+            "label": "Duration",
+            "value": "6s"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+25"
+          },
+          {
+            "label": "Damage",
+            "value": "100"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-30%"
           }
         ]
       }

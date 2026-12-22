@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import patches from '../../../data/patches.json';
+import { langs, type Lang } from '../../../i18n';
+import { metaUi } from '../../../i18n/meta';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = metaUi[lang];
+---
+<Base lang={lang} title={t.patches} path="patches/">
+  <h1>{t.patches}</h1>
+  <p class="sources">{t.englishOnly}</p>
+  {patches.length === 0 && <p>{t.noData}</p>}
+  {patches.map((p, n) => (
+    <article class="card">
+      <h2 lang="en">{p.title}</h2>
+      <p><time datetime={p.date}>{p.date}</time> · <a href={p.link}>{t.official}<span class="skip">: {p.title}</span></a></p>
+      {p.lines.length > 0 && (
+        <details open={n === 0}>
+          <summary>{t.lines} ({p.lines.length})</summary>
+          <ul lang="en">{p.lines.map((line) => <li>{line}</li>)}</ul>
+        </details>
+      )}
+    </article>
+  ))}
+</Base>

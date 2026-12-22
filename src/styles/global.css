@@ -20,12 +20,12 @@ th { background: var(--panel); }
 .sources { font-size: .9rem; color: var(--muted); }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
 header { flex-wrap: wrap; gap: .5rem; }
-nav { display: flex; gap: .25rem; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem; }
 nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; }
 nav a { padding: 0 .5rem; }
 nav a[aria-current] { font-weight: 700; }
 main { overflow-wrap: break-word; }
-@media (max-width: 30rem) { nav { order: 3; width: 100%; } }
+@media (max-width: 40rem) { nav { order: 3; width: 100%; } }
 [hidden] { display: none !important; }
 .filters { display: flex; flex-wrap: wrap; gap: .75rem; }
 .filters label { display: grid; gap: .25rem; flex: 1 1 10rem; }
@@ -48,3 +48,11 @@ main { overflow-wrap: break-word; }
 .spirit { --slot: #b58cf0; }
 .card:is(.weapon, .vitality, .spirit) { border-top: 4px solid var(--slot); }
 .badge { display: inline-block; padding: 0 .5rem; border: 1px solid var(--slot); border-radius: 4px; color: var(--slot); font-weight: 700; }
+
+/* Tier list, patch notes, hero stats */
+.tier { border-left: 4px solid var(--accent); padding-left: .5rem; }
+.meta-rows { padding-left: 1.25rem; }
+.meta-rows a, summary { display: inline-block; min-height: 44px; line-height: 44px; }
+.meta-rows span { display: block; font-size: .9rem; color: var(--muted); }
+summary { display: list-item; cursor: pointer; }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

@@ -21,8 +21,9 @@ const other: Lang = lang === 'en' ? 'vi' : 'en';
     <header>
       <a class="brand" href={`${base}/${lang}/`}>{t.siteName}</a>
       <nav aria-label={t.nav}>
-        <a href={`${base}/${lang}/heroes/`} aria-current={path.startsWith('heroes/') ? 'page' : undefined}>{t.heroes}</a>
-        <a href={`${base}/${lang}/items/`} aria-current={path === 'items/' ? 'page' : undefined}>{t.items}</a>
+        {(['heroes', 'items', 'tiers', 'map', 'patches'] as const).map((key) => (
+          <a href={`${base}/${lang}/${key}/`} aria-current={path.startsWith(`${key}/`) ? 'page' : undefined}>{t[key]}</a>
+        ))}
       </nav>
       <a class="lang" id="lang" href={`${base}/${other}/${path}`} hreflang={other} lang={other} data-lang={other}>{t.switchTo}</a>
     </header>

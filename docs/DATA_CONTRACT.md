@@ -26,3 +26,33 @@ All text fields are plain text: no HTML, no SVG.
    "stats": [{ "label": "Bonus Health", "value": "+175" }], "components": ["slug"] }]
 ```
 `slot` is `weapon`, `vitality` or `spirit`.
+
+# Phase 2 data contract
+
+`scripts/fetch-stats.mjs` writes these files. Window: the last 14 days.
+
+`src/data/tiers.json`
+```json
+{ "from": "2026-12-08", "to": "2026-12-22", "minMatches": 200,
+  "brackets": [{ "mode": "standard", "rank": "all", "matches": 12345,
+                 "heroes": [{ "slug": "infernus", "matches": 900, "winRate": 0.512, "pickRate": 0.21, "tier": "A" }] }] }
+```
+`mode` is `standard` (game_mode normal, match_mode unranked), `ranked` or `street_brawl`.
+`rank` is `all`, `low`, `mid` or `high` (badge ranges; street_brawl has `all` only). A bracket with no data is omitted.
+`tier` is S (winRate >= 0.53), A (>= 0.51), B (>= 0.49), C (>= 0.47), D (below). Heroes under `minMatches` are omitted.
+
+`src/data/hero-meta.json` (keyed by hero slug, standard and ranked together)
+```json
+{ "infernus": {
+    "items": [{ "slug": "extra-health", "matches": 500, "winRate": 0.55, "phase": "early" }],
+    "counters": [{ "slug": "seven", "matches": 300, "winRate": 0.45 }],
+    "synergies": [{ "slug": "paige", "matches": 300, "winRate": 0.56 }] } }
+```
+`items`: most bought items, up to 6 per phase (`early` cost <= 800, `mid` 1600-3200, `late` 6400).
+`counters`: up to 5 enemy heroes this hero wins least against; `winRate` is this hero's.
+`synergies`: up to 5 allies with the best win rate together.
+
+`src/data/patches.json` (newest first, up to 10)
+```json
+[{ "title": "...", "date": "2026-12-20", "link": "https://...", "source": "steam", "lines": ["plain text"] }]
+```
