@@ -59,7 +59,7 @@ const tabs = [['', t.all, items.length] as const,
       <ul>
         {g.list.map((i) => (
           <li class={i.slot} data-slot={i.slot} data-cost={g.cost}
-            data-q={[i.name, i.description, translate(lang, i.description), ...i.stats.map((s) => `${s.label} ${translate(lang, s.label)} ${s.value}`)].join(' ').toLowerCase()}>
+            data-q={[i.name, i.description, translate(lang, i.description), ...('extra' in i ? (i.extra as string[]).flatMap((e) => [e, translate(lang, e)]) : []), ...i.stats.map((s) => `${s.label} ${translate(lang, s.label)} ${s.value}`)].join(' ').toLowerCase()}>
             <a id={i.slug} href={`#${i.slug}`} data-tile aria-haspopup="dialog">
               <img src={i.image} alt="" width="48" height="48" loading="lazy" />
               <span class="name" lang="en">{i.name}</span>

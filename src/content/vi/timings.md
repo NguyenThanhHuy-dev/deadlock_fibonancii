@@ -35,6 +35,8 @@ Thời gian tính theo đồng hồ trong game, chế độ Standard (Thường)
 | 30:00 | Buff vĩnh viễn lên bậc cao nhất |
 | 35:00 | Lính ra 20 giây một đợt, lính thêm 50% máu |
 
+**Riêng khi The Broker hoạt động (sự kiện Giáng sinh, cập nhật 22/12/2026):** các đợt quà miễn phí xuất hiện ở 7:00 (bậc 1), 14:00 (bậc 2), 21:00 (bậc 3) và 28:00 (bậc 4) trong Thường/Xếp hạng. Đây là mốc sự kiện tạm thời, không áp dụng quanh năm. [Nguồn: thông báo cập nhật của Valve](https://steamdb.info/patchnotes/27609124/).
+
 ## Thời gian tái xuất hiện
 
 | Đối tượng | Thời gian tái xuất hiện |

@@ -20,7 +20,7 @@ All text fields are plain text: no HTML, no SVG.
 ```
 `abilities` holds the 4 signature abilities in in-game order; the fourth is the ultimate. `upgrades` is always 3 tiers: the source text, or (when it has none) an empty `description` and the bonuses in `stats`. Items with no display name yet (name = class name) are left out.
 
-`src/data/event-items.json`: temporary event gifts (image under `/seasonal/`), same shape as items plus `event: true`, slug `event-...`, name and description from the game localization file (SteamDB GameTracking-Deadlock), else derived from the class name. May be `[]`. Not used by stats, builds or counters.
+`src/data/event-items.json`: temporary event gifts (image under `/seasonal/`), same shape as items plus `event: true` and `extra` (further paragraphs, may be `[]`), slug `event-...`, name and description from the game localization file (SteamDB GameTracking-Deadlock), else derived from the class name. May be `[]`. Not used by stats, builds or counters.
 
 `src/data/items.json` (shopable items only, sorted by cost then name)
 ```json

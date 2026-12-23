@@ -190,12 +190,22 @@ const toItem = (i) => {
 };
 const byCost = (a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'en');
 const items = shop.map(toItem).sort(byCost);
+// Some gifts have further paragraphs under <class>_<part>_desc.
+function extraText(i) {
+  const own = `${i.class_name}_`;
+  // A longer class name sharing the prefix (white_elephant_gift) owns its keys.
+  const others = shopable.map((o) => `${o.class_name}_`).filter((o) => o !== own && o.startsWith(own));
+  return [...eventText.keys()]
+    .filter((k) => k.startsWith(own) && k.endsWith('_desc') && k !== `${own}desc` && !others.some((o) => k.startsWith(o)))
+    .map((k) => fill(eventText.get(k), i.properties))
+    .filter(Boolean);
+}
 const events = shopable.filter(seasonal)
   .map((i) => {
     const item = toItem({ ...i, name: eventName(i) });
     const description = fill(eventText.get(`${i.class_name}_desc`), i.properties) || item.description;
     // The slug comes from the class name so links survive a rename.
-    return { ...item, description, slug: `event-${slugify(i.class_name.replace(/^upgrade_/, ''))}`, event: true };
+    return { ...item, description, extra: extraText(i), slug: `event-${slugify(i.class_name.replace(/^upgrade_/, ''))}`, event: true };
   })
   .sort(byCost);
 

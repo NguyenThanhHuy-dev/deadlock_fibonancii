@@ -27,6 +27,7 @@ for (const i of items) for (const c of i.components) upgrades.set(c, [...(upgrad
       </div>
       <p><span class="badge" lang="en">{slots[i.slot]}</span> {'event' in i ? `${h.free} · ${t.tier} ${i.tier}` : i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
       {i.description ? <GameText lang={lang} text={i.description} /> : <p>{h.noDescription}</p>}
+      {'extra' in i && (i.extra as string[]).map((text) => <GameText lang={lang} text={text} />)}
       <dl class="stats">{i.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
       {i.components.length > 0 && (
         <p>{t.components}:</p>

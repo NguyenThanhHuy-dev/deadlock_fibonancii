@@ -66,7 +66,8 @@ Kỹ năng và điểm nâng cấp kỹ năng được mở khóa theo tổng So
 
 - **Vị trí:** ở căn cứ, cửa hàng bên đường (Side Shop) cạnh Guardian phe mình (đóng khi Guardian đó bị phá) và hai cửa hàng bí mật trung lập (Secret Shop).
 - **Ô trang bị:** đầu trận có 9 ô. Mở thêm tối đa 3 ô khi đội phá Walker địch.
-- **Trang bị kích hoạt (Active):** tối đa 4 món.
+- **Trang bị kích hoạt (Active):** thông thường tối đa 4 món. Trong thời gian The Broker hoạt động ở sự kiện Giáng sinh (cập nhật 22/12/2026), có thêm 1 ô trang bị kích hoạt tạm thời.
+- **Trang bị sự kiện:** riêng khi The Broker hoạt động, người chơi có 4 ô dành cho trang bị sự kiện. Ở phút 7, 14, 21 và 28 của trận Thường/Xếp hạng, quầy lần lượt cung cấp trang bị bậc 1, 2, 3 và 4; mỗi đợt chọn một trong các lựa chọn được đưa ra, không tốn Souls. Street Brawl có thêm lựa chọn quà ở mỗi hiệp. Trang bị có thể kèm hiệu ứng bất lợi. Đây là ngoại lệ tạm thời, không phải cơ chế cửa hàng thông thường. [Thông báo cập nhật 22/12/2026](https://steamdb.info/patchnotes/27609124/).
 - **Bán lại:** được hoàn một nửa. Nếu chưa rời phạm vi cửa hàng từ lúc mua thì được hoàn đủ.
 - **Nâng cấp:** khi ghép trang bị, giá trang bị thành phần được trừ vào giá món nâng cấp.
 - **Thưởng đầu tư:** mua trang bị trong cùng một nhánh (Weapon, Vitality hoặc Spirit) để nhận chỉ số cộng thêm theo lượng Souls đã chi. Mốc **4.800** tăng mạnh nhất.
