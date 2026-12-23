@@ -1,7 +1,8 @@
 ---
 import GameText from './GameText.astro';
 import { translate } from '../translations';
-import items from '../data/items.json';
+import shop from '../data/items.json';
+import events from '../data/event-items.json';
 import { ui, type Lang } from '../i18n';
 import { heroUi } from '../i18n/heroes';
 
@@ -10,6 +11,7 @@ const { lang } = Astro.props;
 const t = ui[lang];
 const h = heroUi[lang];
 const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
+const items = [...shop, ...events.map((e) => ({ ...e, event: true }))];
 const names = new Map(items.map((i) => [i.slug, i.name]));
 // Reverse of `components`: what each item can be upgraded into.
 const upgrades = new Map<string, typeof items>();
@@ -23,7 +25,7 @@ for (const i of items) for (const c of i.components) upgrades.set(c, [...(upgrad
         <img src={i.image} alt="" width="56" height="56" loading="lazy" />
         <h2 id={`title-${i.slug}`} lang="en">{i.name}</h2>
       </div>
-      <p><span class="badge" lang="en">{slots[i.slot]}</span> {i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
+      <p><span class="badge" lang="en">{slots[i.slot]}</span> {'event' in i ? `${h.free} · ${t.tier} ${i.tier}` : i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
       {i.description ? <GameText lang={lang} text={i.description} /> : <p>{h.noDescription}</p>}
       <dl class="stats">{i.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
       {i.components.length > 0 && (

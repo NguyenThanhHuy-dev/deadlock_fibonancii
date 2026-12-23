@@ -60,7 +60,7 @@ Theo wiki, Mid-Boss có lá chắn tái tạo, dung lượng 35 + 5 mỗi phút.
 
 ## Tiếng gầm
 
-Tiếng gầm báo cho cả hai đội biết Mid-Boss sắp bị hạ. Ngưỡng kích hoạt phụ thuộc chênh lệch net worth (tổng giá trị kinh tế) của đội đang đánh:
+Tiếng gầm cảnh báo cả hai đội rằng Mid-Boss đã xuống đến ngưỡng máu nhất định. Ngưỡng kích hoạt phụ thuộc chênh lệch net worth (tổng giá trị kinh tế) của đội đang đánh:
 
 - Kém 15% trở lên: 10% máu boss.
 - Hai đội ngang nhau: 30% máu.

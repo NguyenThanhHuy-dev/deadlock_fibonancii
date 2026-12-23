@@ -132,6 +132,18 @@ const entry = (slug, matches, wins) => {
 };
 const phase = (cost) => (cost <= 800 ? 'early' : cost >= 1600 && cost <= 3200 ? 'mid' : cost === 6400 ? 'late' : null);
 
+// Most-used full upgrade order, as ability slots 1-4; the first pick of a slot unlocks it.
+const byClass = new Map(rawItems.map((i) => [i.class_name, i.id]));
+async function upgradeOrder(id) {
+  const signatures = rawHeroes.find((h) => h.id === id)?.items ?? {};
+  const slots = new Map([1, 2, 3, 4].map((n) => [byClass.get(signatures[`signature${n}`]), n]));
+  const rows = await get('/v1/analytics/ability-order-stats', { ...both, hero_id: id, min_ability_upgrades: 16, min_matches: 20 });
+  const best = rows
+    .filter((r) => r.abilities.length === 16 && [1, 2, 3, 4].every((n) => r.abilities.filter((a) => slots.get(a) === n).length === 4))
+    .sort((a, b) => b.matches - a.matches)[0];
+  return best && { matches: best.matches, steps: best.abilities.map((a) => slots.get(a)) };
+}
+
 const heroMeta = {};
 for (const [id, slug] of [...heroes].sort((a, b) => a[1].localeCompare(b[1]))) {
   const bought = itemRows
@@ -153,7 +165,7 @@ for (const [id, slug] of [...heroes].sort((a, b) => a[1].localeCompare(b[1]))) {
     .sort((a, b) => b.winRate - a.winRate)
     .slice(0, 5);
   const top6 = ['early', 'mid', 'late'].flatMap((p) => bought.filter((i) => i.phase === p).slice(0, 6));
-  if (top6.length) heroMeta[slug] = { items: top6, counters, synergies };
+  if (top6.length) heroMeta[slug] = { items: top6, counters, synergies, order: await upgradeOrder(id) };
 }
 const complete = Object.values(heroMeta).filter((h) => h.items.length >= 10 && h.counters.length && h.synergies.length);
 assert.ok(complete.length >= 30, `only ${complete.length} heroes with full meta`);
@@ -165,6 +177,8 @@ const patches = feed
   .slice(0, 10)
   .map(({ at, ...p }) => p);
 assert.ok(patches.length >= 3, `only ${patches.length} patches`);
+
+assert.ok(Object.values(heroMeta).filter((h) => h.order).length >= 30, 'upgrade orders missing');
 
 const files = Object.entries({
   tiers: { from: day(window.min_unix_timestamp * 1000), to: day(to * 1000), minMatches: MIN_MATCHES, brackets },

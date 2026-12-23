@@ -54,7 +54,7 @@ sources:
 
 - **Súng:** sau khi hạ lính, ưu tiên bắn xác nhận quả cầu bay nếu đối thủ có thể deny. Đừng quên phần Souls dưới đất.
 - **Cận chiến:** đòn cận chiến kết liễu lính tự động bảo toàn phần Souls vốn nằm trong quả cầu bay (50% tổng giá trị cơ bản), nên phần này không thể bị deny theo cách thông thường. Các nguồn chưa thống nhất về việc phần 50% dưới đất còn rơi ra hay cũng được nhận ngay. Không nên hiểu rằng đòn cận chiến chỉ cho 50% tổng Souls hoặc bảo đảm nhận ngay 100%.
-- Gợi ý: dùng cận chiến khi áp sát an toàn; dùng súng nếu vào gần khiến bạn dễ bị cấu máu hoặc bị đỡ đòn (Parry).
+- Gợi ý: dùng cận chiến khi áp sát an toàn; dùng súng nếu vào gần khiến bạn dễ bị cấu rỉa hoặc bị đỡ đòn (Parry).
 
 ## Canh nhịp và tránh mất Souls (gợi ý)
 
@@ -66,7 +66,7 @@ sources:
 
 ## Bài tập (gợi ý)
 
-- Tập kết liễu rồi xác nhận quả cầu trong khu thử tướng hoặc trận bot. Dùng bộ đếm Orbs Secured nếu chế độ đó hiển thị; nếu không, tự đếm.
+- Tập kết liễu rồi bảo toàn quả cầu trong khu thử tướng hoặc trận bot. Dùng bộ đếm Orbs Secured nếu chế độ đó hiển thị; nếu không, tự đếm.
 - Trong vài phút đầu, tập bảo toàn Souls trước khi tập deny.
 - Xem lại replay đi đường, ghi số quả cầu bị deny, phần dưới đất bỏ sót và các lần đánh đổi máu bất lợi.
 

@@ -40,6 +40,30 @@
             "label": "Lifesteal vs Non-Heroes",
             "value": "35%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+2s"
+              }
+            ]
+          },
+          {
+            "description": "+2m Radius and +22.0 DPS with improved Spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -59,6 +83,20 @@
           {
             "label": "Damage",
             "value": "30"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Applies +32.0% Slow for 3s",
+            "stats": []
+          },
+          {
+            "description": "On Wall Hit: +0.8s Stun Duration",
+            "stats": []
+          },
+          {
+            "description": "-18s Cooldown On Hero Collide: +1.5 Weapon Damage for 6s",
+            "stats": []
           }
         ]
       },
@@ -80,6 +118,30 @@
             "label": "Health Regen",
             "value": "+1"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Health",
+                "value": "+200"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Melee Lifesteal",
+                "value": "+18%"
+              }
+            ]
+          },
+          {
+            "description": "+20% Debuff Resist and +9% Damage Regenerated",
+            "stats": []
+          }
         ]
       },
       {
@@ -95,6 +157,30 @@
           {
             "label": "Damage",
             "value": "100"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-30s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Stun Duration",
+                "value": "+0.8s"
+              }
+            ]
+          },
+          {
+            "description": "On cast, become Unstoppable for 5s and +6m Impact Radius",
+            "stats": []
           }
         ]
       }
@@ -141,6 +227,20 @@
             "label": "Radius",
             "value": "6.5m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Gain +25% Fire Rate and +25% Bullet Speed for 8s",
+            "stats": []
+          },
+          {
+            "description": "On Player Hit: +1 stamina restored and resets Air Jump/Dash limit",
+            "stats": []
+          },
+          {
+            "description": "Can be Recast within 4s",
+            "stats": []
+          }
         ]
       },
       {
@@ -172,6 +272,25 @@
           {
             "label": "Slow Duration",
             "value": "2s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-9s"
+              }
+            ]
+          },
+          {
+            "description": "+100 Damage +1.25s Debuff Duration",
+            "stats": []
+          },
+          {
+            "description": "Gain 75% Bullet, Spirit & Melee Lifesteal against the Riposte target for 13s",
+            "stats": []
           }
         ]
       },
@@ -205,6 +324,20 @@
             "label": "Perfect Damage",
             "value": "65"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Perfect Hit on Hero: Heal 35",
+            "stats": []
+          },
+          {
+            "description": "-12s Cooldown. Gain +60% Bullet Resist during lunge",
+            "stats": []
+          },
+          {
+            "description": "+65 Perfect Damage with improved Spirit scaling. Increased lunge speed & distance.",
+            "stats": []
+          }
         ]
       },
       {
@@ -236,6 +369,35 @@
           {
             "label": "Debuff Duration",
             "value": "1.8s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Dash Range",
+                "value": "+8m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-35s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Bonus Damage",
+                "value": "+60%"
+              }
+            ]
           }
         ]
       }
@@ -298,6 +460,25 @@
             "label": "Damage",
             "value": "50"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Spirit Damage Per Bullet",
+                "value": "+8"
+              }
+            ]
+          },
+          {
+            "description": "-12s Cooldown +6s Debuff Duration",
+            "stats": []
+          },
+          {
+            "description": "+1 Charge On Hit: Pull enemies 7m",
+            "stats": []
+          }
         ]
       },
       {
@@ -346,6 +527,20 @@
             "label": "Heavy Melee Slow Duration",
             "value": "2s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+2.5m Move Speed",
+            "stats": []
+          },
+          {
+            "description": "-7.0s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+15% Resists +50% Melee Lifesteal",
+            "stats": []
+          }
         ]
       },
       {
@@ -382,6 +577,30 @@
             "label": "Burn Duration",
             "value": "8s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Radius",
+                "value": "+3m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-14s"
+              }
+            ]
+          },
+          {
+            "description": "+33.33% Brew Effectiveness",
+            "stats": []
+          }
         ]
       },
       {
@@ -413,6 +632,25 @@
           {
             "label": "Max Slow",
             "value": "32%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+5m Cast Range +32% Max Slow",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-55s"
+              }
+            ]
+          },
+          {
+            "description": "+125 Max Damage +125 Spirit Scaling +0.5s Max Duration",
+            "stats": []
           }
         ]
       }
@@ -459,6 +697,25 @@
             "label": "Landing Radius",
             "value": "14m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-11s"
+              }
+            ]
+          },
+          {
+            "description": "On Hero Hit: Gain fast spin-up time, 2x weapon range and +30% weapon damage for 9s",
+            "stats": []
+          },
+          {
+            "description": "On Hero Hit: Set Grapple Arm cooldown to 0 and restores +18% of your missing health",
+            "stats": []
+          }
         ]
       },
       {
@@ -495,6 +752,30 @@
             "label": "Sticky Bomb Damage",
             "value": "+2.5%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-8s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+85"
+              }
+            ]
+          },
+          {
+            "description": "On Cast: +5m Move Speed and +25% Debuff Resistance for 6s",
+            "stats": []
+          }
         ]
       },
       {
@@ -510,6 +791,30 @@
           {
             "label": "Cast Range",
             "value": "30m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+20% weapon damage against victims for 6s",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cast Range",
+                "value": "+30m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-11.5s"
+              }
+            ]
           }
         ]
       },
@@ -538,6 +843,30 @@
           {
             "label": "Beam Width",
             "value": "2.9m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage Per Second",
+                "value": "+108"
+              }
+            ]
+          },
+          {
+            "description": "Hyper Beam heals Bebop for 65% of its damage on Heroes. 20% on non-hero",
+            "stats": []
           }
         ]
       }
@@ -580,6 +909,20 @@
             "label": "Damage",
             "value": "35"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-10s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+1 Charge and +2m Radius",
+            "stats": []
+          },
+          {
+            "description": "-3.0s Charge Time Now deals 50% Heavy Melee Damage",
+            "stats": []
+          }
         ]
       },
       {
@@ -599,6 +942,38 @@
           {
             "label": "Damage",
             "value": "40"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "On Impact: +25.0% weapon damage for 5s",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+0.4s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Health",
+                "value": "+15%"
+              },
+              {
+                "label": "Duration",
+                "value": "+20s"
+              },
+              {
+                "label": "Cooldown",
+                "value": "-13s"
+              }
+            ]
           }
         ]
       },
@@ -628,6 +1003,20 @@
             "label": "Health Boost Duration",
             "value": "11s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "While Blasted: +2.25m/s bonus move speed",
+            "stats": []
+          },
+          {
+            "description": "+1 Bashdown Charge on use and +7% Wrecked Bullet Amp",
+            "stats": []
+          },
+          {
+            "description": "+50 Melee Bonus Health and increases spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -655,6 +1044,25 @@
           {
             "label": "Velocity Slow",
             "value": "35%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+40% spirit resist & bullet resist",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-40s"
+              }
+            ]
+          },
+          {
+            "description": "+5m Range +1.3s of Unstoppable Per Hero pulled in",
+            "stats": []
           }
         ]
       }
@@ -693,6 +1101,30 @@
             "label": "Damage",
             "value": "45"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-3s"
+              }
+            ]
+          },
+          {
+            "description": "Per Bomb Touch: -6% Melee Resist for 6s",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Bomb Count",
+                "value": "+3"
+              }
+            ]
+          }
         ]
       },
       {
@@ -716,6 +1148,25 @@
           {
             "label": "Heal Amount",
             "value": "40"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Heal Amount",
+                "value": "+25"
+              }
+            ]
+          },
+          {
+            "description": "Heroes killed within 3s grant +200 souls",
+            "stats": []
+          },
+          {
+            "description": "+100 Damage & On Hero Hit: 60% Cooldown Refund",
+            "stats": []
           }
         ]
       },
@@ -749,6 +1200,25 @@
             "label": "Interrupt Cooldown",
             "value": "6s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Buff Duration",
+                "value": "+15s"
+              }
+            ]
+          },
+          {
+            "description": "+15 Health Regen & +40% Max Move Speed",
+            "stats": []
+          },
+          {
+            "description": "Gain Damage Amp over time, up to 18%. Lingers for 8s",
+            "stats": []
+          }
         ]
       },
       {
@@ -772,6 +1242,25 @@
           {
             "label": "Explosion Delay",
             "value": "3s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "+75 Damage and +20% Move Speed",
+            "stats": []
+          },
+          {
+            "description": "On Completion: Heal for 450 and refund all ability cooldowns",
+            "stats": []
           }
         ]
       }
@@ -822,6 +1311,25 @@
             "label": "Damage",
             "value": "15"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Spirit Lifesteal",
+                "value": "+15%"
+              }
+            ]
+          },
+          {
+            "description": "-10s Cooldown and +3m Cast Range",
+            "stats": []
+          },
+          {
+            "description": "+22 Damage and Increased Spirit Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -853,6 +1361,25 @@
           {
             "label": "Explosion Radius",
             "value": "14m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Move Speed",
+                "value": "+3.5m"
+              }
+            ]
+          },
+          {
+            "description": "+70 Barrier and Increased Barrier Spirit Scaling",
+            "stats": []
+          },
+          {
+            "description": "+0.75 Silence Duration and -20s Cooldown. Allows Shining Wonder Bounce.",
+            "stats": []
           }
         ]
       },
@@ -898,6 +1425,47 @@
             "label": "Buff Duration",
             "value": "30s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+2"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Impact Damage",
+                "value": "+70"
+              },
+              {
+                "label": "Cooldown",
+                "value": "-22s"
+              },
+              {
+                "label": "Cast Range",
+                "value": "+5m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Spirit Amp per Stack",
+                "value": "+5%"
+              },
+              {
+                "label": "Fire Rate per Stack",
+                "value": "+9%"
+              }
+            ]
+          }
         ]
       },
       {
@@ -933,6 +1501,20 @@
           {
             "label": "Max Linger Duration",
             "value": "3.25"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "-14% Move Speed and -14% Dash Distance",
+            "stats": []
+          },
+          {
+            "description": "+90 Damage and Increased Spirit Scaling",
+            "stats": []
+          },
+          {
+            "description": "+6 Max Bounces and -30s Cooldown",
+            "stats": []
           }
         ]
       }
@@ -991,6 +1573,20 @@
             "label": "Explode Delay",
             "value": "6.0s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-12s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+30 Damage +45 Marked Damage",
+            "stats": []
+          },
+          {
+            "description": "+2 Missiles, Longer Range, and Improved Spirit Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -1018,6 +1614,20 @@
           {
             "label": "Self Damage",
             "value": "10% Max Health"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Heat vents faster while grounded",
+            "stats": []
+          },
+          {
+            "description": "On Hero Hit: Heal and take no self damage",
+            "stats": []
+          },
+          {
+            "description": "On Hero Hit: -50% Cooldown and +120 Spirit Damage",
+            "stats": []
           }
         ]
       },
@@ -1055,6 +1665,25 @@
             "label": "Debuff Duration",
             "value": "7.0s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-8s"
+              }
+            ]
+          },
+          {
+            "description": "+60 Burst Damage On Backblast Hit: +18% Fire Rate for 7s",
+            "stats": []
+          },
+          {
+            "description": "-10% Bullet Resist Shred On Backblast Hit: Apply a Mark",
+            "stats": []
+          }
         ]
       },
       {
@@ -1086,6 +1715,30 @@
           {
             "label": "Bonus Damage",
             "value": "+55%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+90"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-35s"
+              }
+            ]
+          },
+          {
+            "description": "+0.5s Stun +8.0 Damage / Meter",
+            "stats": []
           }
         ]
       }
@@ -1128,6 +1781,25 @@
             "label": "Close Range",
             "value": "8m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+40"
+              }
+            ]
+          },
+          {
+            "description": "-8.0s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "Deals 55% Heavy Melee Damage Silences enemies for 2s if close range",
+            "stats": []
+          }
         ]
       },
       {
@@ -1147,6 +1819,20 @@
           {
             "label": "Current Health per second",
             "value": "2.0%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "-8% Bullet Resist",
+            "stats": []
+          },
+          {
+            "description": "-10s Cooldown and +3s Duration",
+            "stats": []
+          },
+          {
+            "description": "+1.5% Bleed and -40.0% Incoming Healing",
+            "stats": []
           }
         ]
       },
@@ -1171,6 +1857,25 @@
           {
             "label": "Permanent Weapon Damage",
             "value": "+3%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+3m/s Move Speed when around an isolated enemy hero",
+            "stats": []
+          },
+          {
+            "description": "On isolated hero death: Heal 24% of your missing health and restores 2 Stamina",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Amplified Damage",
+                "value": "+12%"
+              }
+            ]
           }
         ]
       },
@@ -1203,6 +1908,30 @@
           {
             "label": "Max Targets",
             "value": "2"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Sprint Speed",
+                "value": "+10m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-40s"
+              }
+            ]
+          },
+          {
+            "description": "+2.75s Duration and +1 Max Target.",
+            "stats": []
           }
         ]
       }
@@ -1249,6 +1978,20 @@
             "label": "Pulse Width",
             "value": "5.5m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+1 Charge",
+            "stats": []
+          },
+          {
+            "description": "On Hit: -15% Bullet Resist and -24% Move Speed for 4s",
+            "stats": []
+          },
+          {
+            "description": "+135.0 Damage and +20m Cast Range",
+            "stats": []
+          }
         ]
       },
       {
@@ -1277,6 +2020,30 @@
             "label": "Ally Distance",
             "value": "13m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cast Range",
+                "value": "+6m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-6s"
+              }
+            ]
+          },
+          {
+            "description": "Reduces non-ult debuffs by 50% Replenishes 1 Charge",
+            "stats": []
+          }
         ]
       },
       {
@@ -1301,6 +2068,20 @@
             "label": "Friendly Heal Radius",
             "value": "8m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Aura provides +4m Move Speed during channel",
+            "stats": []
+          },
+          {
+            "description": "-20.0s Cooldown and +1.0s Duration",
+            "stats": []
+          },
+          {
+            "description": "Full move and ability use and additionally heals +2.5% of Max Health per second",
+            "stats": []
+          }
         ]
       },
       {
@@ -1324,6 +2105,35 @@
           {
             "label": "Channel Duration",
             "value": "2.75s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Singularity Radius",
+                "value": "+2m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Channel Duration",
+                "value": "+0.75s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Health as Damage",
+                "value": "+6%"
+              }
+            ]
           }
         ]
       }
@@ -1374,6 +2184,20 @@
             "label": "Dash Range",
             "value": "15m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Collecting death heals 5 health per pickup",
+            "stats": []
+          },
+          {
+            "description": "On Hit: Apply 24% Slow for 1s",
+            "stats": []
+          },
+          {
+            "description": "+2 Deadheads +4s Deadhead Lifetime",
+            "stats": []
+          }
         ]
       },
       {
@@ -1402,6 +2226,25 @@
             "label": "Damage",
             "value": "90"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+2s"
+              }
+            ]
+          },
+          {
+            "description": "+90 Damage and +10m Wall Length",
+            "stats": []
+          },
+          {
+            "description": "+1 Ghouls Raised -14s Cooldown +0.75s Immobilize Duration",
+            "stats": []
+          }
         ]
       },
       {
@@ -1429,6 +2272,30 @@
           {
             "label": "Time for Max Damage",
             "value": "4s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Spirit Resist Stolen",
+                "value": "+5%"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Weapon Damage Stolen",
+                "value": "+20%"
+              }
+            ]
+          },
+          {
+            "description": "+1 Max Steal Targets All Summons now apply Essence Theft",
+            "stats": []
           }
         ]
       },
@@ -1482,6 +2349,20 @@
             "label": "Time to Summon",
             "value": "4s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+25% Ghoul Speed -15s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+10s Duration",
+            "stats": []
+          },
+          {
+            "description": "On Death: Deal +5% Current Health as Damage -0.3s Time To Spawn",
+            "stats": []
+          }
         ]
       }
     ]
@@ -1519,6 +2400,25 @@
             "label": "Damage",
             "value": "80"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "+54.0 Damage and -2s Charge Delay",
+            "stats": []
+          },
+          {
+            "description": "Improved damage scaling Ricochets once off walls, floors, and ceilings",
+            "stats": []
+          }
         ]
       },
       {
@@ -1542,6 +2442,25 @@
           {
             "label": "Weapon Damage",
             "value": "+3"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "While airborne, +3 Weapon Damage and weapon damage applies 24% movement slow for 1.5s",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-12s"
+              }
+            ]
+          },
+          {
+            "description": "While airborne, +30% Bullet Lifesteal, +30% Spirit Lifesteal and +30% Bullet Evasion",
+            "stats": []
           }
         ]
       },
@@ -1579,6 +2498,25 @@
             "label": "Charged Shot Radius",
             "value": "+30%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "Applies -15% Bullet Resist for 10s",
+            "stats": []
+          },
+          {
+            "description": "+1s Curse Duration and +1.5m Radius",
+            "stats": []
+          }
         ]
       },
       {
@@ -1606,6 +2544,30 @@
           {
             "label": "Spirit Power Per Kill",
             "value": "8"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+85"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-40s"
+              }
+            ]
+          },
+          {
+            "description": "After hit, kills enemies that are below 22% Health",
+            "stats": []
           }
         ]
       }
@@ -1656,6 +2618,20 @@
             "label": "Sleep Movespeed",
             "value": "1.5m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-10.0% Bullet Resist Reduction for 6.0s on wake-up",
+            "stats": []
+          },
+          {
+            "description": "+1s Sleep Duration Applies 15.0 Fixation Stacks",
+            "stats": []
+          },
+          {
+            "description": "-17.0s Cooldown -40% Move and Dash Speed for 3s on wake-up",
+            "stats": []
+          }
         ]
       },
       {
@@ -1680,6 +2656,25 @@
             "label": "Spot Radius",
             "value": "18m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Invis Sprint Speed",
+                "value": "+7m"
+              }
+            ]
+          },
+          {
+            "description": "Enable 2 Ability Charges",
+            "stats": []
+          },
+          {
+            "description": "Dispels non-ult debuffs Grants +50% Bullet Lifesteal for 5s",
+            "stats": []
+          }
         ]
       },
       {
@@ -1699,6 +2694,20 @@
           {
             "label": "Max Stacks",
             "value": "40"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "40.0 Spirit damage and 12% slow for 2s to target every 20 stacks",
+            "stats": []
+          },
+          {
+            "description": "+40 Max Stacks and +5s Duration",
+            "stats": []
+          },
+          {
+            "description": "+0.11/ per Stack Scales with Weapon Damage",
+            "stats": []
           }
         ]
       },
@@ -1735,6 +2744,25 @@
           {
             "label": "Dance Movespeed",
             "value": "4m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Bullet Damage",
+                "value": "+7"
+              }
+            ]
+          },
+          {
+            "description": "+10.0% Fire Rate +3m Movespeed",
+            "stats": []
+          },
+          {
+            "description": "+40.0% Evasion -65s Cooldown",
+            "stats": []
           }
         ]
       }
@@ -1789,6 +2817,30 @@
             "label": "Arm Time",
             "value": "0.1s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-10s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "+40 Impact Damage +13.3333 Burn Damage per Second -5s Charge Time Improved Spirit Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -1821,6 +2873,20 @@
             "label": "Air Control",
             "value": "+100%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-10s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "You and allies gain a +4m/s move speed bonus for 4s on landing",
+            "stats": []
+          },
+          {
+            "description": "+0.7s Stomp Stun",
+            "stats": []
+          }
         ]
       },
       {
@@ -1844,6 +2910,20 @@
           {
             "label": "Debuff Duration",
             "value": "2s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "-20% Fading Move Speed",
+            "stats": []
+          },
+          {
+            "description": "+49.5 Damage and -6% Bullet Resist for 5s",
+            "stats": []
+          },
+          {
+            "description": "-6s Cooldown on Hero Headshots. -3s on NPC Headshots",
+            "stats": []
           }
         ]
       },
@@ -1872,6 +2952,35 @@
           {
             "label": "Extended Duration from Bounce Pad",
             "value": "1.25s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+80"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+0.75s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-40s"
+              }
+            ]
           }
         ]
       }
@@ -1930,6 +3039,25 @@
             "label": "Debuff Duration",
             "value": "8s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "Napalm Effect: +20% Lifesteal",
+            "stats": []
+          },
+          {
+            "description": "Napalm Effect: +17% Damage Taken and -33% Healing",
+            "stats": []
+          }
         ]
       },
       {
@@ -1965,6 +3093,25 @@
           {
             "label": "Slow Resistance",
             "value": "50%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-12s"
+              }
+            ]
+          },
+          {
+            "description": "+1.0s Trail Duration and +20.0 DPS",
+            "stats": []
+          },
+          {
+            "description": "Enable 2 Ability Charges with 14s Recharge time",
+            "stats": []
           }
         ]
       },
@@ -2002,6 +3149,25 @@
             "label": "Extend Per Headshot",
             "value": "+1.0s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage Per Second",
+                "value": "+16"
+              }
+            ]
+          },
+          {
+            "description": "Burn Effect: -35% Spirit Damage",
+            "stats": []
+          },
+          {
+            "description": "+3.0s Max Burn Duration",
+            "stats": []
+          }
         ]
       },
       {
@@ -2025,6 +3191,25 @@
           {
             "label": "Radius",
             "value": "12m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+100"
+              }
+            ]
+          },
+          {
+            "description": "-65.0s Cooldown and +100.0% Explosion Lifesteal",
+            "stats": []
+          },
+          {
+            "description": "+0.9s Stun Duration and +10m Radius Increased Spirit Scaling",
+            "stats": []
           }
         ]
       }
@@ -2071,6 +3256,25 @@
             "label": "Move Speed",
             "value": "-28%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "+2m Radius and increased DPS Spirit scaling",
+            "stats": []
+          },
+          {
+            "description": "Enemies caught in thorns for 2.0s are Immobilized for +1.6s",
+            "stats": []
+          }
         ]
       },
       {
@@ -2103,6 +3307,25 @@
             "label": "Tether Count",
             "value": "1"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Move Speed",
+                "value": "+2m"
+              }
+            ]
+          },
+          {
+            "description": "+8% Fire Rate and +8% Bullet Lifesteal",
+            "stats": []
+          },
+          {
+            "description": "Ability is always active",
+            "stats": []
+          }
         ]
       },
       {
@@ -2126,6 +3349,30 @@
           {
             "label": "Max Health Heal",
             "value": "6%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Health Heal",
+                "value": "+6%"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Stun Duration",
+                "value": "+0.75s"
+              }
+            ]
+          },
+          {
+            "description": "-25s Cooldown and increased Damage spirit scaling",
+            "stats": []
           }
         ]
       },
@@ -2162,6 +3409,20 @@
           {
             "label": "Buff Duration",
             "value": "8s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+32% Slow for 3s on enemies hit",
+            "stats": []
+          },
+          {
+            "description": "On Fly End: 300 Barrier to Ivy and ally that scales with Spirit",
+            "stats": []
+          },
+          {
+            "description": "Silence for 3s on enemies hit. Increases damage and barrier scaling.",
+            "stats": []
           }
         ]
       }
@@ -2216,6 +3477,20 @@
             "label": "Slow Duration",
             "value": "4s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+30 Damage and +30 Heal Amount",
+            "stats": []
+          },
+          {
+            "description": "-10 Cooldown and debuff now freezes Stamina Regen",
+            "stats": []
+          },
+          {
+            "description": "+2m Radius. Damage and Heal Spirit Scaling increased.",
+            "stats": []
+          }
         ]
       },
       {
@@ -2243,6 +3518,25 @@
           {
             "label": "Ice Trail Duration",
             "value": "18s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+2m Move Speed and +35% Bullet Resist for Kelvin while on Ice Path",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-25s"
+              }
+            ]
+          },
+          {
+            "description": "+30% Spirit and +20 Spirit for Kelvin while on Ice Path",
+            "stats": []
           }
         ]
       },
@@ -2288,6 +3582,20 @@
             "label": "Max Dash Slow",
             "value": "-18%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-20.0% to Fire Rate and Move Speed",
+            "stats": []
+          },
+          {
+            "description": "+20.0 DPS and increased Spirit Scaling",
+            "stats": []
+          },
+          {
+            "description": "-13s Cooldown and Fires 2 additional Arctic Beams within 10m of the last target hit.",
+            "stats": []
+          }
         ]
       },
       {
@@ -2315,6 +3623,25 @@
           {
             "label": "Move Speed",
             "value": "-28%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-30s"
+              }
+            ]
+          },
+          {
+            "description": "+1.5s Duration Applies -20% Fire Rate",
+            "stats": []
+          },
+          {
+            "description": "Purges non-ult debuffs for you and your allies. +75 Health Regen and increased Spirit Scaling",
+            "stats": []
           }
         ]
       }
@@ -2357,6 +3684,25 @@
             "label": "Arming Duration",
             "value": "0.8s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-5s"
+              }
+            ]
+          },
+          {
+            "description": "+2m Radius and +45.0 Damage.",
+            "stats": []
+          },
+          {
+            "description": "Bombs leave a toxic mess on the ground, dealing 30.0% of the original damage per second, for 6s.",
+            "stats": []
+          }
         ]
       },
       {
@@ -2388,6 +3734,30 @@
           {
             "label": "Max Tether Range",
             "value": "28m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage Per Second",
+                "value": "+13"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+2.5s"
+              }
+            ]
+          },
+          {
+            "description": "Enables and Grants +2 Charges. Increases spirit scaling.",
+            "stats": []
           }
         ]
       },
@@ -2433,6 +3803,25 @@
             "label": "Slow Duration",
             "value": "4s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-3s"
+              }
+            ]
+          },
+          {
+            "description": "+25.199999 Damage and +4 Blood Shards",
+            "stats": []
+          },
+          {
+            "description": "+8% Damage Amp",
+            "stats": []
+          }
         ]
       },
       {
@@ -2460,6 +3849,25 @@
           {
             "label": "Min Health Received",
             "value": "30%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-50s"
+              }
+            ]
+          },
+          {
+            "description": "Silence enemies within 25m for 3s",
+            "stats": []
+          },
+          {
+            "description": "On cast, +60 Spirit Power, +40% Fire Rate and +50% Spirit Resistance for 8s.",
+            "stats": []
           }
         ]
       }
@@ -2498,6 +3906,25 @@
             "label": "Damage Per Meter",
             "value": "5.5"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-10s"
+              }
+            ]
+          },
+          {
+            "description": "Struck enemies are knocked up and slowed by 40% for 3s",
+            "stats": []
+          },
+          {
+            "description": "Damage Per Meter +120% and improved scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -2521,6 +3948,25 @@
           {
             "label": "Jump Velocity",
             "value": "20m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-17s"
+              }
+            ]
+          },
+          {
+            "description": "+20m Cast Range and gain +7.0 Weapon Damage for 6s",
+            "stats": []
+          },
+          {
+            "description": "+1 Charges OnCast: +1 Stamina and +60% Air Control +4m Jump Velocity",
+            "stats": []
           }
         ]
       },
@@ -2553,6 +3999,20 @@
           {
             "label": "Heal vs non-heroes",
             "value": "16%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Apply -28% Move speed for 3s",
+            "stats": []
+          },
+          {
+            "description": "Apply -30% Fire Rate -16.0s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+80.0 Damage +25.0 Attack angle +15.0% Heal",
+            "stats": []
           }
         ]
       },
@@ -2589,6 +4049,30 @@
           {
             "label": "Charge Time",
             "value": "0.3s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Throw Distance",
+                "value": "+12m"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-35s"
+              }
+            ]
+          },
+          {
+            "description": "Stun enemies in Radius for 1.2s +6m Cast Range",
+            "stats": []
           }
         ]
       }
@@ -2643,6 +4127,25 @@
             "label": "Lifetime",
             "value": "35s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+10 Turret DPS and +10m Attack Range",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+2"
+              }
+            ]
+          },
+          {
+            "description": "+25% Turret Fire Rate and +12s Turret Lifetime",
+            "stats": []
+          }
         ]
       },
       {
@@ -2670,6 +4173,20 @@
           {
             "label": "Heal Radius",
             "value": "6m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+1.5s Duration",
+            "stats": []
+          },
+          {
+            "description": "-20.0s Cooldown and provides +100.0% Stamina Recovery",
+            "stats": []
+          },
+          {
+            "description": "+2.0% Max HP Regen +3m Heal Radius +40% Spirit Resist",
+            "stats": []
           }
         ]
       },
@@ -2711,6 +4228,20 @@
             "label": "Slow Duration",
             "value": "2.5s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Amplifies McGinnis's damage by +20% on hit enemies for 7s",
+            "stats": []
+          },
+          {
+            "description": "-20.0s Cooldown and +2.0s Duration",
+            "stats": []
+          },
+          {
+            "description": "Deploy 2 Mini Turrets near the wall for 8s +24% Slow",
+            "stats": []
+          }
         ]
       },
       {
@@ -2746,6 +4277,20 @@
           {
             "label": "Min Range",
             "value": "8.5m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Applies 24% movement and dash slow for 1s",
+            "stats": []
+          },
+          {
+            "description": "-45.0s Cooldown and +6.0s Duration",
+            "stats": []
+          },
+          {
+            "description": "+2m Radius and +15.0 Damage per Rocket with increased spirit scaling",
+            "stats": []
           }
         ]
       }
@@ -2792,6 +4337,25 @@
             "label": "Heal Per Kill",
             "value": "25"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+60"
+              }
+            ]
+          },
+          {
+            "description": "+30.0 Heal per Kill -8.0s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+7.0% Missing health damage and increased Heal per Kill Spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -2816,6 +4380,25 @@
             "label": "Recast Window",
             "value": "4s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "On Cast: Gain +25% Fire Rate for 8s and add 8 bullets",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-10s"
+              }
+            ]
+          },
+          {
+            "description": "+1 Recast +3m Range",
+            "stats": []
+          }
         ]
       },
       {
@@ -2831,6 +4414,20 @@
           {
             "label": "Bonus Damage",
             "value": "45"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "On Proc: +24% Slow for 3s",
+            "stats": []
+          },
+          {
+            "description": "+3.0 Spirit Damage per Bullet & +45.0 Bonus Damage with increased Spirit scaling",
+            "stats": []
+          },
+          {
+            "description": "-5 Cooldown On Proc: +25% Fire Rate for 5s",
+            "stats": []
           }
         ]
       },
@@ -2863,6 +4460,30 @@
           {
             "label": "Total Bats Released",
             "value": "75"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+1.9"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-45s"
+              }
+            ]
+          },
+          {
+            "description": "On Hit: Deal +0.5% Current Health as Damage",
+            "stats": []
           }
         ]
       }
@@ -2913,6 +4534,25 @@
             "label": "Steal Duration",
             "value": "5s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Health Steal Per Sec",
+                "value": "+7"
+              }
+            ]
+          },
+          {
+            "description": "+1 Charge +2s Duration",
+            "stats": []
+          },
+          {
+            "description": "-15% Damage Penalty Increased Spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -2957,6 +4597,20 @@
             "label": "Slow Duration",
             "value": "3s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+60 Damage",
+            "stats": []
+          },
+          {
+            "description": "-12s Cooldown +30% Evasion",
+            "stats": []
+          },
+          {
+            "description": "Recast within 6s. Increases spirit scaling.",
+            "stats": []
+          }
         ]
       },
       {
@@ -2997,6 +4651,20 @@
             "label": "Proc Max Range",
             "value": "40m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "On Proc: Apply a fading 48% Slow for 0.8s",
+            "stats": []
+          },
+          {
+            "description": "+20 Base Damage and +3s Multiplier Duration",
+            "stats": []
+          },
+          {
+            "description": "-0.75s Cooldown +1 Max Marks Stun Victim for 0.5s on Max Marks",
+            "stats": []
+          }
         ]
       },
       {
@@ -3024,6 +4692,25 @@
           {
             "label": "Interrupt Cooldown",
             "value": "5s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+3m Move Speed and +20% Fire Rate",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-65s"
+              }
+            ]
+          },
+          {
+            "description": "Cannot be interrupted by damage Barrier gains Spirit Scaling",
+            "stats": []
           }
         ]
       }
@@ -3066,6 +4753,25 @@
             "label": "Damage to Heal",
             "value": "0.35x"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+30"
+              }
+            ]
+          },
+          {
+            "description": "-5.0s Cooldown +1m Radius",
+            "stats": []
+          },
+          {
+            "description": "Adds a debuff to enemies that lets Mo & Krill deal +15% Damage to them. Stacks and lasts 16s.",
+            "stats": []
+          }
         ]
       },
       {
@@ -3098,6 +4804,20 @@
             "label": "Spirit Resist",
             "value": "+30%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+45.0 Spin DPS",
+            "stats": []
+          },
+          {
+            "description": "+4s Burrow time and +2m radius",
+            "stats": []
+          },
+          {
+            "description": "-20.0 Cooldown and +4m/s Move Speed",
+            "stats": []
+          }
         ]
       },
       {
@@ -3122,6 +4842,20 @@
             "label": "Damage",
             "value": "35"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+45 Damage and +5m Range",
+            "stats": []
+          },
+          {
+            "description": "Slow targets by -28% and reduces dash distances by -28%",
+            "stats": []
+          },
+          {
+            "description": "+1.5s Duration and -25.0 Cooldown",
+            "stats": []
+          }
         ]
       },
       {
@@ -3145,6 +4879,20 @@
           {
             "label": "Bonus Max Health Per Kill",
             "value": "50"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+100% lifesteal",
+            "stats": []
+          },
+          {
+            "description": "-30.0s Cooldown and +50.0% Bullet Resist",
+            "stats": []
+          },
+          {
+            "description": "+0.7s Duration and +35.0 Damage Per Second and increased scaling",
+            "stats": []
           }
         ]
       }
@@ -3203,6 +4951,20 @@
             "label": "Leech Crawl Range",
             "value": "8m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Leeches drain stamina and restore it to you on pickup",
+            "stats": []
+          },
+          {
+            "description": "-10s Cooldown +4 Spirit Power Per Leech",
+            "stats": []
+          },
+          {
+            "description": "+1m Radius +0.3 Spirit Scaling +8 Max Leech Stacks",
+            "stats": []
+          }
         ]
       },
       {
@@ -3239,6 +5001,20 @@
             "label": "Crash Slowdown",
             "value": "-20%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-15s Cooldown +7m Cast Range",
+            "stats": []
+          },
+          {
+            "description": "+1s Duration +20% Incoming Healing",
+            "stats": []
+          },
+          {
+            "description": "+20% Rush Speed Dispels non-ult debuffs",
+            "stats": []
+          }
         ]
       },
       {
@@ -3262,6 +5038,20 @@
           {
             "label": "Charge Per Leech",
             "value": "0.15%/s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+1 Max Charge",
+            "stats": []
+          },
+          {
+            "description": "+16 Heal Per Shot Shots restore 0.6 stamina",
+            "stats": []
+          },
+          {
+            "description": "+0.4 Spirit Scaling Shots extend non-ultimate buff durations by 6%, up to their max duration",
+            "stats": []
           }
         ]
       },
@@ -3302,6 +5092,25 @@
           {
             "label": "Fire Rate",
             "value": "-30%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-50s"
+              }
+            ]
+          },
+          {
+            "description": "-20% Move Speed and Fire Rate +30 DPS",
+            "stats": []
+          },
+          {
+            "description": "+3.0s Channel Time +0.5 Spirit Scaling Takes 50% Reduced Damage while channeling",
+            "stats": []
           }
         ]
       }
@@ -3356,6 +5165,20 @@
             "label": "Dragon Travel Range",
             "value": "20m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-12s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+1.0 Charge +2s Trail Duration +1m Radius",
+            "stats": []
+          },
+          {
+            "description": "+12m Travel Range +100.0 Damage +30.0 DPS",
+            "stats": []
+          }
         ]
       },
       {
@@ -3384,6 +5207,20 @@
             "label": "Weapon Damage",
             "value": "+25%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "On Barrier: +14% Fire Rate",
+            "stats": []
+          },
+          {
+            "description": "+100 Barrier and +2s Duration",
+            "stats": []
+          },
+          {
+            "description": "Affects up to 2 additional allies. Increases barrier scaling.",
+            "stats": []
+          }
         ]
       },
       {
@@ -3411,6 +5248,30 @@
           {
             "label": "Slow Duration",
             "value": "0.5s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-14s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Immobilize Duration",
+                "value": "+1s"
+              }
+            ]
+          },
+          {
+            "description": "+2m Radius On Hit: Reduce Spirit Resist by -18% for 6s",
+            "stats": []
           }
         ]
       },
@@ -3451,6 +5312,25 @@
           {
             "label": "Distance for Max Amp",
             "value": "250m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Heal Amount",
+                "value": "+150"
+              }
+            ]
+          },
+          {
+            "description": "Increase width by +4 Steeds -45 Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+160.0 Damage +0.5s Stun Duration +70% Max Amp",
+            "stats": []
           }
         ]
       }
@@ -3513,6 +5393,25 @@
             "label": "Slow Duration",
             "value": "0.2s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-12s"
+              }
+            ]
+          },
+          {
+            "description": "+20.0 Pulse Damage and increased Spirit scaling",
+            "stats": []
+          },
+          {
+            "description": "+4.0% Damage Amp and +1.6s Duration",
+            "stats": []
+          }
         ]
       },
       {
@@ -3557,6 +5456,20 @@
             "label": "Ally Bullet Speed",
             "value": "2x"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+3.5s Duration +3m Width +1m Height",
+            "stats": []
+          },
+          {
+            "description": "Silences enemies for 2.3s +35.0% Weapon Damage",
+            "stats": []
+          },
+          {
+            "description": "+2 Ability Charges",
+            "stats": []
+          }
         ]
       },
       {
@@ -3593,6 +5506,25 @@
             "label": "HeadShot Bonus",
             "value": "+14%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Time-Stop",
+                "value": "+0.4s"
+              }
+            ]
+          },
+          {
+            "description": "-12.0s Cooldown Increases Speed Scaling",
+            "stats": []
+          },
+          {
+            "description": "+2s Charge Hold Duration and +40% Damage Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -3612,6 +5544,20 @@
           {
             "label": "Swap Damage",
             "value": "150"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "200 Barrier for 8s. Barrier scales with Spirit",
+            "stats": []
+          },
+          {
+            "description": "-30s Cooldown and +13m Cast Range",
+            "stats": []
+          },
+          {
+            "description": "Swaps all enemies within 7m of hit target and +10% Max Health Damage",
+            "stats": []
           }
         ]
       }
@@ -3666,6 +5612,30 @@
             "label": "Amp Duration",
             "value": "15s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage Per Projectile",
+                "value": "+16"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-16s"
+              }
+            ]
+          },
+          {
+            "description": "+4% Amp Per Stack and 3m Radius",
+            "stats": []
+          }
         ]
       },
       {
@@ -3685,6 +5655,25 @@
           {
             "label": "Lifetime",
             "value": "3.8s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+70"
+              }
+            ]
+          },
+          {
+            "description": "+5.0 Weapon Damage for 6s",
+            "stats": []
+          },
+          {
+            "description": "+1.6s Lifetime and -10s Cooldown.",
+            "stats": []
           }
         ]
       },
@@ -3706,6 +5695,30 @@
             "label": "Damage",
             "value": "65"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-5s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+90"
+              }
+            ]
+          },
+          {
+            "description": "+1.5s Duration +4m Radius -32% Move Speed and Fire Rate for 4.0s",
+            "stats": []
+          }
         ]
       },
       {
@@ -3725,6 +5738,25 @@
           {
             "label": "Debuff Duration",
             "value": "10s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-35s"
+              }
+            ]
+          },
+          {
+            "description": "+3s Duration and +4m Radius",
+            "stats": []
+          },
+          {
+            "description": "Prevents all healing +13.0 DPS with increased Spirit scaling",
+            "stats": []
           }
         ]
       }
@@ -3779,6 +5811,30 @@
             "label": "Big Detonation Move Speed",
             "value": "40%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-8s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Detonation Damage",
+                "value": "+60"
+              }
+            ]
+          },
+          {
+            "description": "Add an additional final Bigger Detonation",
+            "stats": []
+          }
         ]
       },
       {
@@ -3823,6 +5879,25 @@
             "label": "Max Attached Rats",
             "value": "5"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "Increased Swarm Size +4s Debuff Duration",
+            "stats": []
+          },
+          {
+            "description": "+8 Damage and -1% Bullet Resist per Bite",
+            "stats": []
+          }
         ]
       },
       {
@@ -3846,6 +5921,25 @@
           {
             "label": "Bullet Return Chance",
             "value": "15%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+4s"
+              }
+            ]
+          },
+          {
+            "description": "-8s Cooldown +20% Bullet Return Chance",
+            "stats": []
+          },
+          {
+            "description": "Reduce all damage to a max of 250 +10% Max Health as Barrier",
+            "stats": []
           }
         ]
       },
@@ -3886,6 +5980,20 @@
           {
             "label": "Flag Duration",
             "value": "12s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+2m Move Speed -25s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+5s Flag Duration +8m Radius",
+            "stats": []
+          },
+          {
+            "description": "+150 Damage and +10% Damage Reduction",
+            "stats": []
           }
         ]
       }
@@ -3940,6 +6048,25 @@
             "label": "Cooldown On Pillow Hit",
             "value": "-5s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-7s"
+              }
+            ]
+          },
+          {
+            "description": "+2m Radius and applies -35% Fire Rate",
+            "stats": []
+          },
+          {
+            "description": "+100 Damage and +1 Charge",
+            "stats": []
+          }
         ]
       },
       {
@@ -3971,6 +6098,25 @@
           {
             "label": "Regen Duration",
             "value": "2s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-8s"
+              }
+            ]
+          },
+          {
+            "description": "35% Bonus Item Range, Duration, and Barrier Effectiveness while napping",
+            "stats": []
+          },
+          {
+            "description": "+15% Spirit Power and +35 Spirit Power while napping and for 10s after napping Improved Spirit Scaling",
+            "stats": []
           }
         ]
       },
@@ -4007,6 +6153,20 @@
           {
             "label": "Duration",
             "value": "50s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+1 Helper +1.5m/s Move Speed",
+            "stats": []
+          },
+          {
+            "description": "+1 Helper +15% Trooper Damage and Resist",
+            "stats": []
+          },
+          {
+            "description": "+1 Helper +15% Spirit Resist",
+            "stats": []
           }
         ]
       },
@@ -4051,6 +6211,20 @@
           {
             "label": "Channel Damage Resist",
             "value": "30%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "-1 Stamina On Wake and no Stamina Regen while sleeping",
+            "stats": []
+          },
+          {
+            "description": "+3m Radius and +0.75s Sleep Duration",
+            "stats": []
+          },
+          {
+            "description": "-55s cooldown Reduced damage and unstoppable while channeling",
+            "stats": []
           }
         ]
       }
@@ -4097,6 +6271,25 @@
             "label": "Lifetime",
             "value": "5s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "-28% move speed on hit targets and +1s Lifetime",
+            "stats": []
+          },
+          {
+            "description": "+58.5 DPS and +1.75m radius",
+            "stats": []
+          }
         ]
       },
       {
@@ -4125,6 +6318,25 @@
             "label": "Radius",
             "value": "5m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "+7m Radius +5m Cast range",
+            "stats": []
+          },
+          {
+            "description": "+1.1s Stun Duration +160 Damage",
+            "stats": []
+          }
         ]
       },
       {
@@ -4152,6 +6364,25 @@
           {
             "label": "Jump Radius",
             "value": "10m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-18s"
+              }
+            ]
+          },
+          {
+            "description": "+3m Move Speed +8 Damage and increased scaling",
+            "stats": []
+          },
+          {
+            "description": "+10s Duration Applies -15% Spirit Resist",
+            "stats": []
           }
         ]
       },
@@ -4184,6 +6415,20 @@
           {
             "label": "Strike Radius",
             "value": "7m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+55% Bullet Resist while channeling Storm Cloud",
+            "stats": []
+          },
+          {
+            "description": "+7s Channel Time +10m Final Radius +5m Initial Radius",
+            "stats": []
+          },
+          {
+            "description": "+65.0 DPS +4m Flight Speed",
+            "stats": []
           }
         ]
       }
@@ -4238,6 +6483,25 @@
             "label": "Movement Slow",
             "value": "28%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Bleed Duration",
+                "value": "+2s"
+              }
+            ]
+          },
+          {
+            "description": "+2 Charges",
+            "stats": []
+          },
+          {
+            "description": "+12.0 Bleed DPS with increased Spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -4265,6 +6529,25 @@
           {
             "label": "Debuff Duration",
             "value": "14s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-6s"
+              }
+            ]
+          },
+          {
+            "description": "+50 Impact Damage +2m Dash Range",
+            "stats": []
+          },
+          {
+            "description": "-4% Spirit Resist -2s Cooldown per Hero hit.",
+            "stats": []
           }
         ]
       },
@@ -4294,6 +6577,35 @@
             "label": "Incoming Damage Deferred",
             "value": "+15%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-15s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Deferred Damage Cleared",
+                "value": "+40%"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Incoming Damage Deferred",
+                "value": "+15%"
+              }
+            ]
+          }
         ]
       },
       {
@@ -4321,6 +6633,20 @@
           {
             "label": "Full Rage Damage Bonus",
             "value": "+8%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+6 m Range +2 m/s in Full Rage.",
+            "stats": []
+          },
+          {
+            "description": "+16% Full Rage Bonus Damage -25s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+8% Enemy Health Threshold",
+            "stats": []
           }
         ]
       }
@@ -4379,6 +6705,30 @@
             "label": "Weapon Damage vs. NPCs",
             "value": "+100%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Weapon Damage",
+                "value": "+15%"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-10s"
+              }
+            ]
+          },
+          {
+            "description": "If you hit all shots, deal +7% current health as damage",
+            "stats": []
+          }
         ]
       },
       {
@@ -4402,6 +6752,25 @@
           {
             "label": "Mark Duration",
             "value": "3s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-6s"
+              }
+            ]
+          },
+          {
+            "description": "On Hero Hit: Restore 2 Stamina",
+            "stats": []
+          },
+          {
+            "description": "+80 Bonus Damage and kicked enemies deal -35% Damage for 5s",
+            "stats": []
           }
         ]
       },
@@ -4430,6 +6799,30 @@
           {
             "label": "Gravity Scale",
             "value": "100%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Move Speed",
+                "value": "+20%"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-8s"
+              }
+            ]
+          },
+          {
+            "description": "+0.75s Debuff Duration. Bola ricochets to 2 additional targets",
+            "stats": []
           }
         ]
       },
@@ -4462,6 +6855,20 @@
           {
             "label": "Missing Health as Healing",
             "value": "30%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+15% Bullet & Spirit Resistance",
+            "stats": []
+          },
+          {
+            "description": "+4 m/s Move Speed and 200 Bonus Health",
+            "stats": []
+          },
+          {
+            "description": "On Hero Kill: Refresh abilities and duration",
+            "stats": []
           }
         ]
       }
@@ -4516,6 +6923,25 @@
             "label": "Time for Max Damage",
             "value": "2s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Bolts apply -25% Fire Rate for 5s.",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-13s"
+              }
+            ]
+          },
+          {
+            "description": "+126.0 Max Damage. +50.0% Assistant Damage.",
+            "stats": []
+          }
         ]
       },
       {
@@ -4543,6 +6969,25 @@
           {
             "label": "Max Swaps",
             "value": "2"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-10s"
+              }
+            ]
+          },
+          {
+            "description": "+7s Duration & 5m Range",
+            "stats": []
+          },
+          {
+            "description": "+60% Fire Rate and +12.599999 Assistant Damage",
+            "stats": []
           }
         ]
       },
@@ -4576,6 +7021,30 @@
             "label": "Radius",
             "value": "6m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-10s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Hex Duration",
+                "value": "+1s"
+              }
+            ]
+          },
+          {
+            "description": "+7% Damage Amp and +2m Radius",
+            "stats": []
+          }
         ]
       },
       {
@@ -4599,6 +7068,20 @@
           {
             "label": "Copied Cooldown",
             "value": "60%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Upgrade the Copy.",
+            "stats": []
+          },
+          {
+            "description": "Upgrade the Copy AGAIN!",
+            "stats": []
+          },
+          {
+            "description": "Upgrade the Copy ONCE AGAIN!",
+            "stats": []
           }
         ]
       }
@@ -4661,6 +7144,20 @@
             "label": "Move Cooldown",
             "value": "3s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+5m Move Distance +25% Fading Slow",
+            "stats": []
+          },
+          {
+            "description": "+1 Max Pieces Can Recast within 8s",
+            "stats": []
+          },
+          {
+            "description": "+1 Square Range Impacts reduce Spirit Resist by -5%, stacking 5 times",
+            "stats": []
+          }
         ]
       },
       {
@@ -4697,6 +7194,25 @@
             "label": "Buff Duration",
             "value": "7s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-8s"
+              }
+            ]
+          },
+          {
+            "description": "+80 Barrier +1 Stamina",
+            "stats": []
+          },
+          {
+            "description": "Can target two allies within radius. On Self: Remove all debuffs after a move",
+            "stats": []
+          }
         ]
       },
       {
@@ -4716,6 +7232,20 @@
           {
             "label": "Wall Reflects",
             "value": "1"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "On Hit: Reduce 25% Fire Rate for 5s",
+            "stats": []
+          },
+          {
+            "description": "On Hit: 5% Current Health as Damage",
+            "stats": []
+          },
+          {
+            "description": "+1 Wall Reflects -10s Cooldown +0.5s Immobilize Duration",
+            "stats": []
           }
         ]
       },
@@ -4764,6 +7294,25 @@
           {
             "label": "Slow Duration",
             "value": "1.5s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-40s"
+              }
+            ]
+          },
+          {
+            "description": "+15% Slow +150 Checkmate Threshold",
+            "stats": []
+          },
+          {
+            "description": "+2 Moves +1 Square Range",
+            "stats": []
           }
         ]
       }
@@ -4822,6 +7371,20 @@
             "label": "Bell Lifetime",
             "value": "3s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+1 Charge",
+            "stats": []
+          },
+          {
+            "description": "+30 Impact Damage +40 Explosion Damage",
+            "stats": []
+          },
+          {
+            "description": "+4.5m Radius +26s Bell Lifetime Improved Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -4846,6 +7409,25 @@
             "label": "Doorway Distance",
             "value": "65m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+20s"
+              }
+            ]
+          },
+          {
+            "description": "Grants a Barrier first time traveling through doors",
+            "stats": []
+          },
+          {
+            "description": "+30m Cast Range. +40m Doorway Distance and scales with Spirit Power.",
+            "stats": []
+          }
         ]
       },
       {
@@ -4869,6 +7451,25 @@
           {
             "label": "Cart Damage",
             "value": "60"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cart Damage",
+                "value": "+80"
+              }
+            ]
+          },
+          {
+            "description": "+25m Cast Range +90 Damage on wall impact",
+            "stats": []
+          },
+          {
+            "description": "-18s Cooldown and 1.25s stun on wall impact",
+            "stats": []
           }
         ]
       },
@@ -4897,6 +7498,20 @@
           {
             "label": "Damage",
             "value": "125"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "1 Stamina Drain and -20 Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+150 Damage +1.5s Stun on Failure to Check Out",
+            "stats": []
+          },
+          {
+            "description": "Unstoppable while the Baroness is occupied. 15s Cooldown on Failure to Check Out.",
+            "stats": []
           }
         ]
       }
@@ -4947,6 +7562,25 @@
             "label": "Burn Radius",
             "value": "4.5m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-5s"
+              }
+            ]
+          },
+          {
+            "description": "+1.5m Radius & +1.0s Burn Duration",
+            "stats": []
+          },
+          {
+            "description": "-20% Incoming Healing and allow Charges",
+            "stats": []
+          }
         ]
       },
       {
@@ -4974,6 +7608,25 @@
           {
             "label": "Wall Stun Range",
             "value": "7m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+25"
+              }
+            ]
+          },
+          {
+            "description": "-10s Ability Cooldown and +0.4s Stun Duration",
+            "stats": []
+          },
+          {
+            "description": "On Wall Stun: Your next heavy melee is blessed",
+            "stats": []
           }
         ]
       },
@@ -5007,6 +7660,30 @@
             "label": "Lifetime",
             "value": "30s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-11s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Immobilize Duration",
+                "value": "+1.0s"
+              }
+            ]
+          },
+          {
+            "description": "+1 Charge Deal +30% damage against revealed targets",
+            "stats": []
+          }
         ]
       },
       {
@@ -5034,6 +7711,20 @@
           {
             "label": "Execute Threshold",
             "value": "8%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "While Active: Gain 1.2 m/s Move Speed",
+            "stats": []
+          },
+          {
+            "description": "-15s Ability Cooldown and +65 Bonus Damage",
+            "stats": []
+          },
+          {
+            "description": "All Stakes are Blessed",
+            "stats": []
           }
         ]
       }
@@ -5072,6 +7763,25 @@
             "label": "Damage",
             "value": "100"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "On Hit: Apply 32% Slow for 2ss",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+50"
+              }
+            ]
+          },
+          {
+            "description": "On Hero Hit: Heal for 15% of your missing health and increased Spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -5104,6 +7814,25 @@
             "label": "Move Speed",
             "value": "+3m"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Move Speed",
+                "value": "+3m"
+              }
+            ]
+          },
+          {
+            "description": "+70 Total HP Regen and -8s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+1 Charge +50% Debuff Resistance Increases spirit scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -5132,6 +7861,20 @@
             "label": "Self Damage",
             "value": "70%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Enemies receive 20% Move and Dash Slow",
+            "stats": []
+          },
+          {
+            "description": "+6 Min DPS and +34.0 Max DPS",
+            "stats": []
+          },
+          {
+            "description": "+1m Radius Enemies take +16% Damage",
+            "stats": []
+          }
         ]
       },
       {
@@ -5159,6 +7902,25 @@
           {
             "label": "Slow Duration",
             "value": "3s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "While On Cooldown: Gain +15% Fire Rate and 6.0 Spirit Damage per Bullet",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Rebirth Health",
+                "value": "+50%"
+              }
+            ]
+          },
+          {
+            "description": "+175 Damage +1.5 Stun -95.0s Cooldown",
+            "stats": []
           }
         ]
       }
@@ -5209,6 +7971,30 @@
             "label": "Move Speed",
             "value": "-40%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+45"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-22s"
+              }
+            ]
+          },
+          {
+            "description": "+0.75s Tether Duration and +2m Capture Radius",
+            "stats": []
+          }
         ]
       },
       {
@@ -5232,6 +8018,25 @@
           {
             "label": "Item Range",
             "value": "+50%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+50% base Ammo while flying",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Duration",
+                "value": "+10s"
+              }
+            ]
+          },
+          {
+            "description": "Hero Kills Refresh Duration. +10.0 Spirit Damage with increased Spirit scaling",
+            "stats": []
           }
         ]
       },
@@ -5264,6 +8069,20 @@
           {
             "label": "Spirit Resist",
             "value": "-6%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Reduces Incoming Healing by -35%",
+            "stats": []
+          },
+          {
+            "description": "+0.5% Bleed Damage -16.0s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+2s Duration -8% Bullet Resist -8% Spirit Resist",
+            "stats": []
           }
         ]
       },
@@ -5308,6 +8127,35 @@
           {
             "label": "Headshot Damage",
             "value": "+20%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-15s"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Bonus Damage",
+                "value": "+80"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Weapon Damage Per Kill",
+                "value": "+4%"
+              }
+            ]
           }
         ]
       }
@@ -5370,6 +8218,20 @@
             "label": "Drawing Duration",
             "value": "20s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "-4s Cooldown +15m Max Drawing Distance",
+            "stats": []
+          },
+          {
+            "description": "On Empower: Gain +10% Fire Rate for 10s, stacking 5 times",
+            "stats": []
+          },
+          {
+            "description": "+45% Bullet Damage +1s Cooldown Reduction Per Hit Increased Spirit Damage Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -5406,6 +8268,20 @@
             "label": "Slow Duration",
             "value": "2s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "On Slide: +150% Stamina Regeneration",
+            "stats": []
+          },
+          {
+            "description": "-6s Cooldown +8m Flick Range +4s Trail Duration",
+            "stats": []
+          },
+          {
+            "description": "On Slide: Gain Damage Amp over time, up to 20% for 6s",
+            "stats": []
+          }
         ]
       },
       {
@@ -5429,6 +8305,20 @@
           {
             "label": "Damage",
             "value": "60"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "While Drawing: Gain 15 Health Regen, refreshed for 4s on pickup",
+            "stats": []
+          },
+          {
+            "description": "While Drawing: Subjects deal -35% Damage",
+            "stats": []
+          },
+          {
+            "description": "+20% Move Speed -11s Cooldown +0.45s Stun Duration",
+            "stats": []
           }
         ]
       },
@@ -5457,6 +8347,25 @@
           {
             "label": "Move Speed",
             "value": "-30%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "On Buff: +25% Spirit Lifesteal +15 Spirit Power",
+            "stats": []
+          },
+          {
+            "description": "+1.25s Silence Duration +4s Ability Duration",
+            "stats": []
           }
         ]
       }
@@ -5499,6 +8408,25 @@
             "label": "Puddle Duration",
             "value": "10s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+45.0 Damage and +1.5m Radius",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-14s"
+              }
+            ]
+          },
+          {
+            "description": "+1 Bounce and improved Spirit Scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -5526,6 +8454,20 @@
           {
             "label": "Buff Duration",
             "value": "8s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Increases Move Speed and Stamina Recovery",
+            "stats": []
+          },
+          {
+            "description": "+25 Health Regen and +1s Duration",
+            "stats": []
+          },
+          {
+            "description": "Removes all non-ult Debuffs and -20.0s Cooldown",
+            "stats": []
           }
         ]
       },
@@ -5558,6 +8500,20 @@
           {
             "label": "Slow Duration",
             "value": "3s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+1 Charge and +20 Damage",
+            "stats": []
+          },
+          {
+            "description": "+1.5m Radius and +60% Lifesteal",
+            "stats": []
+          },
+          {
+            "description": "-14.0s Cooldown and now deals Heavy Melee Damage",
+            "stats": []
           }
         ]
       },
@@ -5594,6 +8550,25 @@
           {
             "label": "Bullet Resist",
             "value": "+35%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-25s"
+              }
+            ]
+          },
+          {
+            "description": "+70 Damage and +20% Resists",
+            "stats": []
+          },
+          {
+            "description": "+7s Duration, +0.3s Stun Duration, and +0.2 Spirit Scaling",
+            "stats": []
           }
         ]
       }
@@ -5656,6 +8631,25 @@
             "label": "Max Stacks",
             "value": "3"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+1"
+              }
+            ]
+          },
+          {
+            "description": "On Hit: -8% Bullet Resist and -6% Bullet Resist per Stack",
+            "stats": []
+          },
+          {
+            "description": "+2 Max Stacks -2s Charge Delay On Hit: Refund 55% Charge Cooldown",
+            "stats": []
+          }
         ]
       },
       {
@@ -5688,6 +8682,25 @@
             "label": "Venom Buildup Duration",
             "value": "3s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Max Venom Damage",
+                "value": "+31.5"
+              }
+            ]
+          },
+          {
+            "description": "-40% Incoming Healing and -12s Cooldown",
+            "stats": []
+          },
+          {
+            "description": "Bullets also build up Lethal Venom",
+            "stats": []
+          }
         ]
       },
       {
@@ -5699,6 +8712,30 @@
           {
             "label": "Slide Distance",
             "value": "+15%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Slide Distance",
+                "value": "+20%"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Stamina",
+                "value": "+2"
+              }
+            ]
+          },
+          {
+            "description": "On Slide: Gain 180 barrier for 4s",
+            "stats": []
           }
         ]
       },
@@ -5727,6 +8764,30 @@
           {
             "label": "Slow Duration",
             "value": "1.5s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Petrify Damage",
+                "value": "+49.5"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "+1.0s Petrify Duration. Petrifies all enemies in the area.",
+            "stats": []
           }
         ]
       }
@@ -5777,6 +8838,20 @@
             "label": "Weapon Debuff Duration",
             "value": "7s"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "Hit enemies lose 1 Stamina",
+            "stats": []
+          },
+          {
+            "description": "+35 Damage and -25% Weapon Damage",
+            "stats": []
+          },
+          {
+            "description": "-7s Cooldown and +2m Radius Applies -30% Fire Rate",
+            "stats": []
+          }
         ]
       },
       {
@@ -5800,6 +8875,20 @@
           {
             "label": "Move Speed bonus",
             "value": "+20%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "+20% Move Speed and +50 Barrier",
+            "stats": []
+          },
+          {
+            "description": "-24s Cooldown and +2s Duration",
+            "stats": []
+          },
+          {
+            "description": "+30% Debuff Resistance and improved Barrier scaling",
+            "stats": []
           }
         ]
       },
@@ -5832,6 +8921,20 @@
           {
             "label": "Escape Range",
             "value": "20m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "Warden deals +20% more Bullet Damage to trapped Heroes for 5s",
+            "stats": []
+          },
+          {
+            "description": "+0.75s Duration",
+            "stats": []
+          },
+          {
+            "description": "-14s Cooldown Silences enemies until they escape or are immobilized",
+            "stats": []
           }
         ]
       },
@@ -5872,6 +8975,25 @@
           {
             "label": "Spirit Resist",
             "value": "+50%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Radius",
+                "value": "+4m"
+              }
+            ]
+          },
+          {
+            "description": "+40.0 DPS -40.0s Cooldown +20% Hero Lifesteal",
+            "stats": []
+          },
+          {
+            "description": "+4s Duration Unstoppable and +30% Resists while channeling",
+            "stats": []
           }
         ]
       }
@@ -5934,6 +9056,25 @@
             "label": "Heal",
             "value": "45"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Charges",
+                "value": "+2"
+              }
+            ]
+          },
+          {
+            "description": "+40 Damage and increased Spirit Scaling",
+            "stats": []
+          },
+          {
+            "description": "All suits are improved and higher chance for Jokers +8% Card Summon Rate",
+            "stats": []
+          }
         ]
       },
       {
@@ -5949,6 +9090,30 @@
           {
             "label": "Cast Range",
             "value": "25m"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cast Range",
+                "value": "+15m"
+              }
+            ]
+          },
+          {
+            "description": "300 Barrier for 5s. Barrier scales with Spirit Power.",
+            "stats": []
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-32s"
+              }
+            ]
           }
         ]
       },
@@ -5973,6 +9138,25 @@
           {
             "label": "Spirit Damage Per Bullet",
             "value": "2"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-20s"
+              }
+            ]
+          },
+          {
+            "description": "+10% Fire Rate and +3s Duration",
+            "stats": []
+          },
+          {
+            "description": "Unlimited Ammo and Increased Scaling on Spirit Damage Per Bullet",
+            "stats": []
           }
         ]
       },
@@ -6005,6 +9189,30 @@
           {
             "label": "Move Speed",
             "value": "-32%"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Damage",
+                "value": "+100"
+              }
+            ]
+          },
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-45s"
+              }
+            ]
+          },
+          {
+            "description": "+1.5s Debuff Duration and +6m Throw and Cast Range",
+            "stats": []
           }
         ]
       }
@@ -6047,6 +9255,20 @@
             "label": "Bullet Resist",
             "value": "+60%"
           }
+        ],
+        "upgrades": [
+          {
+            "description": "+32% Movement Slow for 3s",
+            "stats": []
+          },
+          {
+            "description": "-4s Ability Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+8m Cast Range +150.0 Damage and Increases Spirit Power scaling",
+            "stats": []
+          }
         ]
       },
       {
@@ -6070,6 +9292,25 @@
           {
             "label": "Slow Duration",
             "value": "2.5s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Cooldown",
+                "value": "-18s"
+              }
+            ]
+          },
+          {
+            "description": "Gain +35 Spirit Power for 6s",
+            "stats": []
+          },
+          {
+            "description": "Alt-Cast to Grapple allies +8m Cast Range Gains 1 extra charge",
+            "stats": []
           }
         ]
       },
@@ -6098,6 +9339,20 @@
           {
             "label": "Debuff Duration",
             "value": "4s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "On Hit: +30% Melee Damage for 4s",
+            "stats": []
+          },
+          {
+            "description": "On Hero Hit: +6% Max Health Heal",
+            "stats": []
+          },
+          {
+            "description": "-10s Cooldown and increases scaling",
+            "stats": []
           }
         ]
       },
@@ -6134,6 +9389,25 @@
           {
             "label": "Duration On Kill",
             "value": "+2.0s"
+          }
+        ],
+        "upgrades": [
+          {
+            "description": "",
+            "stats": [
+              {
+                "label": "Weapon Damage",
+                "value": "+7"
+              }
+            ]
+          },
+          {
+            "description": "+4m Move Speed and -30 Cooldown",
+            "stats": []
+          },
+          {
+            "description": "+3.0s Duration +30% Bullet Resist +30% Spirit Resist",
+            "stats": []
           }
         ]
       }

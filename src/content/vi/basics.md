@@ -1,6 +1,6 @@
 ---
 title: "Cách chơi cơ bản"
-summary: "Mục tiêu, chế độ chơi, các đường, Souls và cửa hàng."
+summary: "Mục tiêu trận đấu, chế độ chơi, các đường, Souls và cửa hàng."
 order: 1
 checked: 2026-12-22
 sources:
@@ -22,7 +22,7 @@ sources:
 
 ## Mục tiêu
 
-Deadlock là game MOBA bắn súng góc nhìn thứ ba của Valve. Trận tiêu chuẩn có hai đội 6 người, đánh trên 3 đường. Đội phá được **Patron** của địch thì thắng.
+Deadlock là game MOBA bắn súng góc nhìn thứ ba của Valve. Trận Standard (Thường) có hai đội 6 người, đánh trên 3 đường. Đội phá được **Patron** của địch thì thắng.
 
 Thứ tự công trình phòng thủ trên mỗi đường: **Guardian**, rồi **Walker**, rồi **Base Guardians**. Vào trong nhà chính phải phá cả hai **Shrine** thì mới đánh được Patron.
 
@@ -30,9 +30,9 @@ Thứ tự công trình phòng thủ trên mỗi đường: **Guardian**, rồi 
 
 | Chế độ | Thể thức |
 |---|---|
-| Standard | 6v6, 3 đường |
-| Ranked | Bản đấu xếp hạng của trận tiêu chuẩn |
-| Street Brawl | 4v4, một đường, 5 hiệp ngắn ai thắng 3 trước. Không farm Souls: mỗi hiệp chọn trang bị |
+| Standard (Thường) | 6v6, 3 đường |
+| Ranked (Xếp hạng) | Trận Standard 6v6 có tính bậc xếp hạng |
+| Street Brawl | 4v4, một đường, tối đa 5 hiệp ngắn; đội thắng 3 hiệp trước sẽ thắng trận. Không farm Souls: chọn trang bị mỗi hiệp |
 
 ## Đường
 
@@ -48,12 +48,12 @@ Bản đồ nhỏ (minimap) luôn hiển thị căn cứ của bạn ở phía d
 
 Souls (linh hồn) vừa là tiền mua trang bị, vừa giúp tướng lên cấp. Đầu trận bạn có 600 Souls.
 
-- Khi lính (Trooper) địch bị hạ, Souls được chia làm hai phần bằng nhau: một nửa rơi **dưới đất** (đi lại gần để nhặt), một nửa **bay lên** thành quả cầu (orb).
-- **Bắn quả cầu Souls (orb)** để nhận phần Souls đó. Nếu đối thủ bắn trúng trước, họ sẽ cướp phần Souls này — thao tác gọi là **deny**.
-- **Kết liễu lính bằng đòn cận chiến (melee)** để nhận trọn Souls ngay, không cần tranh quả cầu.
+- Khi lính (Trooper) địch bị hạ, Souls được chia làm hai phần bằng nhau: một nửa rơi **dưới đất** (đi đến gần để nhặt), một nửa **bay lên** thành quả cầu (orb).
+- **Bắn hoặc đánh cận chiến vào quả cầu Souls (orb)** để bảo toàn phần Souls đó (secure). Nếu không bị cướp, quả cầu của đội bạn có thể tự xác nhận cho người đủ điều kiện nhận thưởng. Địch có thể phá quả cầu trước để cướp phần Souls này (deny).
+- **Kết liễu lính bằng đòn cận chiến (melee)** để tự động bảo toàn phần Souls tương ứng quả cầu bay (50% giá trị cơ bản); chưa xác minh phần dưới đất được nhận ngay hay vẫn phải nhặt. Không nhất thiết phải tự last hit mới được chia Souls trong phạm vi nhận thưởng. Xem thêm bài Last hit và deny.
 - Souls từ quái rừng, thùng gỗ và Sinner's Sacrifice lúc đầu là **Haunted Souls** (Souls chưa được bảo toàn). Nếu bị hạ gục, bạn có thể đánh rơi số Souls này. Chúng dần được bảo toàn theo thời gian.
 
-Kỹ năng và điểm nâng cấp kỹ năng được mở khóa theo tổng Souls đã kiếm. Chiêu cuối (ultimate) mở được khi có khoảng 3.800 Souls.
+Kỹ năng và điểm nâng cấp kỹ năng được mở khóa theo tổng Souls đã kiếm. Chiêu cuối (ultimate) mở khi kiếm thêm khoảng 3.200 Souls (khoảng 3.800 tổng Souls tính cả 600 khởi điểm, không phải số Souls đang có trong ví).
 
 ## Cửa hàng
 

@@ -16,7 +16,7 @@ sources:
     url: https://deadlock.wiki/Unstable_Rift
 ---
 
-Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve chỉnh các mốc này khá thường xuyên.
+Thời gian tính theo đồng hồ trong game, chế độ Standard (Thường). Valve chỉnh các mốc này khá thường xuyên.
 
 | Thời điểm | Sự kiện |
 |---|---|
@@ -28,9 +28,9 @@ Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve
 | 6:00 | Mở Zipline Boost |
 | 8:00 | Bãi quái khó, Sinner's Sacrifice |
 | 10:00 | Soul Urn đầu tiên (York). Buff chỉ số vĩnh viễn mạnh hơn |
-| 11:00 (±1 phút) | Unstable Rift đầu tiên |
+| 11:00 (±1 phút) | Dấu hiệu xuất hiện Unstable Rift đầu tiên |
 | 12:00 | Guardian mất hiệu ứng giảm sát thương |
-| 18:00 | Walker mất hiệu ứng giảm sát thương |
+| 18:00 | Walker chịu thêm sát thương so với giai đoạn được bảo vệ trước đó |
 | 20:00 | Lính ra 25 giây một đợt |
 | 30:00 | Buff vĩnh viễn lên bậc cao nhất |
 | 35:00 | Lính ra 20 giây một đợt, lính thêm 50% máu |
@@ -46,8 +46,8 @@ Thời gian tính theo đồng hồ trong game, chế độ tiêu chuẩn. Valve
 | Thùng gỗ / Buff Container | 2:45 / 3:00 |
 | Healing Snack | 2:00 |
 | Bridge buff | Mỗi 5:00 |
-| Soul Urn | Mỗi 5 phút, luân phiên hai đường bên. Lùi lại nếu bình đang được vác |
-| Unstable Rift | Khoảng 7 phút (±1) sau khi kết thúc |
+| Soul Urn | Mỗi 5 phút, luân phiên hai đường bên. Trì hoãn nếu Urn trước vẫn đang được vận chuyển |
+| Unstable Rift | Khoảng 7 phút (±1 phút) sau đợt trước; cần thử lại mốc bắt đầu tính chu kỳ |
 | Mid-Boss | 7:00 sau lần chết đầu, 6:00 sau lần hai, các lần sau 5:00 |
 
-Trang Strategy trên wiki ghi mốc Rift hơi khác (lần đầu từ 10:00 đến 12:00, sau đó mỗi 8 phút).
+[Trang Unstable Rift trên wiki](https://deadlock.wiki/Unstable_Rift) ghi dấu hiệu xuất hiện đầu tiên vào phút 11 ±1 và chu kỳ sau đó khoảng 7 ±1 phút, phù hợp thông tin patch 30/06/2026. Trang Strategy ghi chu kỳ khác (8 phút). Ưu tiên thông số chính thức; chưa đo thực tế thời điểm bắt đầu tính chu kỳ.

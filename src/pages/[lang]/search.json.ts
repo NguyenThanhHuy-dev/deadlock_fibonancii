@@ -2,6 +2,7 @@ import { getCollection, render } from 'astro:content';
 import type { APIRoute } from 'astro';
 import heroes from '../../data/heroes.json';
 import items from '../../data/items.json';
+import events from '../../data/event-items.json';
 import { base, navFor } from '../../components/nav';
 import { getPosts } from '../../components/posts';
 import { langs, ui, type Lang } from '../../i18n';
@@ -22,7 +23,7 @@ export const GET: APIRoute = async ({ params }) => {
   })));
   return Response.json([
     ...heroes.map((h) => ({ n: h.name, t: t.hero, u: `${base}/${lang}/heroes/${h.slug}/`, k: h.abilities.map((a) => a.name).join(' ') })),
-    ...items.map((i) => ({ n: i.name, t: t.item, u: `${base}/${lang}/items/#${i.slug}`, k: i.slot })),
+    ...[...items, ...events].map((i) => ({ n: i.name, t: t.item, u: `${base}/${lang}/items/#${i.slug}`, k: i.slot })),
     ...pages,
     ...posts,
   ]);

@@ -15,9 +15,12 @@ All text fields are plain text: no HTML, no SVG.
 [{ "slug": "infernus", "id": 1, "name": "Infernus", "image": "https://...webp", "icon": "https://...small webp", "complexity": 1,
    "gunTag": "Rapid Fire", "tags": ["Arsonist"], "summary": "role/playstyle text or empty",
    "abilities": [{ "name": "Catalyst", "image": "https://...", "ultimate": false,
-                   "description": "text", "stats": [{ "label": "Cooldown", "value": "30s" }] }] }]
+                   "description": "text", "stats": [{ "label": "Cooldown", "value": "30s" }],
+                   "upgrades": [{ "description": "text", "stats": [] }] }] }]
 ```
-`abilities` holds the 4 signature abilities in in-game order; the fourth is the ultimate.
+`abilities` holds the 4 signature abilities in in-game order; the fourth is the ultimate. `upgrades` is always 3 tiers: the source text, or (when it has none) an empty `description` and the bonuses in `stats`. Items with no display name yet (name = class name) are left out.
+
+`src/data/event-items.json`: temporary event gifts (image under `/seasonal/`), same shape as items plus `event: true`, slug `event-...`, name and description from the game localization file (SteamDB GameTracking-Deadlock), else derived from the class name. May be `[]`. Not used by stats, builds or counters.
 
 `src/data/items.json` (shopable items only, sorted by cost then name)
 ```json
@@ -46,11 +49,13 @@ All text fields are plain text: no HTML, no SVG.
 { "infernus": {
     "items": [{ "slug": "extra-health", "matches": 500, "winRate": 0.55, "phase": "early" }],
     "counters": [{ "slug": "seven", "matches": 300, "winRate": 0.45 }],
-    "synergies": [{ "slug": "paige", "matches": 300, "winRate": 0.56 }] } }
+    "synergies": [{ "slug": "paige", "matches": 300, "winRate": 0.56 }],
+    "order": { "matches": 900, "steps": [1, 1, 2] } } }
 ```
 `items`: most bought items, up to 6 per phase (`early` cost <= 800, `mid` 1600-3200, `late` 6400).
 `counters`: up to 5 enemy heroes this hero wins least against; `winRate` is this hero's.
 `synergies`: up to 5 allies with the best win rate together.
+`order` (may be missing): the most used 16-step upgrade order; each step is an ability slot 1-4, the first pick of a slot unlocks it, later picks are tiers 1-3.
 
 `src/data/patches.json` (newest first, up to 10)
 ```json

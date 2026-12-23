@@ -62,7 +62,7 @@ Soul Urn là mục tiêu độc lập với Unstable Rift. Một tướng mang U
 
 - Đến đúng điểm giao là hoàn thành ngay. Giá trị cơ bản được tính tại thời điểm Urn xuất hiện: 250 + 70 Souls mỗi phút trận đấu (950 ở phút 10), chưa gồm thưởng cho đội đang thua. Bản 26/11 điều chỉnh thưởng Souls lật kèo nói chung và có cơ chế chuyển một phần thưởng cho hai đồng đội nghèo nhất trong một số trường hợp.
 - Sau 45 giây kể từ lúc nhặt, giá trị Urn bắt đầu giảm dần trong 45 giây tiếp theo; về 0 thì Urn hết hạn.
-- Souls bung ra thành quả cầu và có thể bị địch deny. Theo wiki, nếu không bị deny, Souls thuộc về người giao; nếu đồng đội xác nhận một quả cầu, giá trị quả đó chia 50/50 cho đồng đội và người giao. Chưa xác minh lại số quả cầu (10) trong bản hiện tại.
+- Souls bung ra thành quả cầu và có thể bị địch cướp (deny). Theo wiki, nếu không bị deny, Souls thuộc về người giao; nếu đồng đội bảo toàn một quả cầu, giá trị quả đó chia 50/50 cho đồng đội và người giao. Chưa xác minh lại số quả cầu (10) trong bản hiện tại.
 - Người giao nhận **4 lượt buff chỉ số vĩnh viễn ngẫu nhiên**, không phải bốn loại cố định. Các chỉ số có thể nhận: tốc độ bắn, sức chứa đạn tối đa, giảm hồi chiêu, sát thương vũ khí, máu tối đa, sức mạnh Spirit, kháng đạn, kháng Spirit, tốc độ di chuyển và tầm kỹ năng. Danh sách loại buff được wiki ghi nhận; chưa xác minh trực tiếp phân bố và mức cộng cụ thể.
 - Nếu không ai nhặt trong 3 phút, Urn bắt đầu tự đi chậm về điểm giao và vẫn có thể được nhặt trên đường.
 
@@ -75,7 +75,7 @@ Việc mang Urn không tự động làm lộ vị trí người mang trên mini
 - Ưu tiên khi đã đẩy đường, địch ở xa hoặc đang hồi sinh, và có đường giao an toàn trong khoảng 45 giây.
 - Có thể bỏ Urn để đổi lấy Walker hoặc mục tiêu có giá trị chiến thuật cao hơn.
 - Có mặt trước khoảng 30 giây nếu đội dự định tranh. Chọn tướng cơ động làm người mang; cử đồng đội hộ tống, bảo vệ khỏi cận chiến/choáng và dọn lính trên lộ trình.
-- Nếu chặn địch: nghe tiếng Urn, kiểm soát lối đi hoặc điểm giao; dùng cận chiến hay choáng để làm rơi. Nếu họ giao thành công, cân nhắc deny quả cầu khi an toàn.
+- Nếu chặn địch: nghe tiếng Urn, kiểm soát lối đi hoặc điểm giao; dùng cận chiến hay choáng để làm rơi. Nếu họ giao thành công, cân nhắc cướp quả cầu (deny) khi an toàn.
 
 ## Cơ sở kiểm chứng
 

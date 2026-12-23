@@ -4,7 +4,8 @@ import DataSource from '../../../layouts/DataSource.astro';
 import Filter from '../../../layouts/Filter.astro';
 import ItemSheet from '../../../components/ItemSheet.astro';
 import { translate } from '../../../translations';
-import items from '../../../data/items.json';
+import shop from '../../../data/items.json';
+import events from '../../../data/event-items.json';
 import { langs, ui, type Lang } from '../../../i18n';
 import { heroUi } from '../../../i18n/heroes';
 
@@ -15,11 +16,15 @@ const t = ui[lang];
 const h = heroUi[lang];
 const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
 const order = Object.keys(slots);
-const costs = [...new Set(items.map((i) => i.cost))].sort((a, b) => a - b);
+const items = [...shop, ...events];
+const bySlot = (a: { slot: string }, b: { slot: string }) => order.indexOf(a.slot) - order.indexOf(b.slot);
+const costs = [...new Set(shop.map((i) => i.cost))].sort((a, b) => a - b);
 const groups = costs.map((cost) => {
-  const list = items.filter((i) => i.cost === cost).sort((a, b) => order.indexOf(a.slot) - order.indexOf(b.slot));
-  return { cost, list, label: cost === 9999 ? h.brawl : `${t.tier} ${list[0].tier} · ${cost} souls` };
+  const list = shop.filter((i) => i.cost === cost).sort(bySlot);
+  return { cost: String(cost), list, note: '', label: cost === 9999 ? h.brawl : `${t.tier} ${list[0].tier} · ${cost} souls` };
 });
+// Free event gifts get their own group (and price filter value) after the shop.
+if (events.length) groups.push({ cost: 'event', list: [...events].sort((a, b) => a.tier - b.tier || bySlot(a, b)), note: h.eventNote, label: h.eventItems });
 const tabs = [['', t.all, items.length] as const,
   ...order.map((s) => [s, slots[s], items.filter((i) => i.slot === s).length] as const)];
 ---
@@ -33,6 +38,7 @@ const tabs = [['', t.all, items.length] as const,
         <select name="cost" aria-label={t.price}>
           <option value="">{h.anyPrice}</option>
           {costs.map((c) => <option value={c}>{c === 9999 ? h.brawl : `${c} souls`}</option>)}
+          {events.length > 0 && <option value="event">{h.eventItems}</option>}
         </select>
       </div>
       <div class="tabs" role="radiogroup" aria-label={t.slot}>
@@ -49,9 +55,10 @@ const tabs = [['', t.all, items.length] as const,
   {groups.map((g) => (
     <section data-group>
       <h2>{g.label}</h2>
+      {g.note && <p class="sources">{g.note}</p>}
       <ul>
         {g.list.map((i) => (
-          <li class={i.slot} data-slot={i.slot} data-cost={i.cost}
+          <li class={i.slot} data-slot={i.slot} data-cost={g.cost}
             data-q={[i.name, i.description, translate(lang, i.description), ...i.stats.map((s) => `${s.label} ${translate(lang, s.label)} ${s.value}`)].join(' ').toLowerCase()}>
             <a id={i.slug} href={`#${i.slug}`} data-tile aria-haspopup="dialog">
               <img src={i.image} alt="" width="48" height="48" loading="lazy" />

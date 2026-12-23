@@ -22,12 +22,12 @@ Trước hết, xem thống kê sát thương khi bị hạ gục và trang bị
 
 | Trang bị | Giá | Tác dụng |
 | --- | --- | --- |
-| Weapon Shielding | 1600 | nhận lá chắn khi chịu nhiều sát thương vũ khí, +18% kháng đạn |
-| Return Fire | 1600 | kích hoạt: trả lại một phần sát thương cho kẻ tấn công |
-| Bullet Resilience | 3200 | thêm kháng đạn khi máu dưới 50% |
-| Metal Skin | 3200 | kích hoạt: miễn nhiễm đạn 5 giây, nhưng đi chậm hơn |
-| Disarming Hex | 3200 | kích hoạt: tước vũ khí một kẻ địch trong 4.25 giây |
-| Plated Armor | 6400 | có tỉ lệ làm chệch đạn hoặc chặn hiệu ứng khi đạn trúng |
+| Weapon Shielding | 1.600 | nhận lá chắn khi chịu nhiều sát thương vũ khí, +18% kháng đạn |
+| Return Fire | 1.600 | kích hoạt: trả lại một phần sát thương cho kẻ tấn công |
+| Bullet Resilience | 3.200 | thêm kháng đạn khi máu dưới 50% |
+| Metal Skin | 3.200 | kích hoạt: miễn nhiễm đạn trong 5 giây, nhưng di chuyển chậm hơn (không đồng nghĩa miễn nhiễm mọi sát thương vũ khí) |
+| Disarming Hex | 3.200 | kích hoạt: tước vũ khí một kẻ địch trong 4.25 giây |
+| Plated Armor | 6.400 | có tỉ lệ làm chệch đạn hoặc chặn hiệu ứng khi đạn trúng |
 
 Bắt đầu bằng Weapon Shielding. Nếu chỉ một chủ lực bắn súng gây rắc rối thì lên Metal Skin hoặc Disarming Hex.
 
@@ -35,30 +35,30 @@ Bắt đầu bằng Weapon Shielding. Nếu chỉ một chủ lực bắn súng 
 
 | Trang bị | Giá | Tác dụng |
 | --- | --- | --- |
-| Spirit Shielding | 1600 | nhận lá chắn khi chịu nhiều sát thương Spirit, +15% kháng Spirit |
-| Spirit Resilience | 3200 | thêm kháng Spirit khi máu dưới 50% |
-| Spellbreaker | 6400 | giảm mạnh lần nhận sát thương Spirit lớn tiếp theo |
-| Ethereal Shift | 6400 | kích hoạt: miễn nhiễm sát thương và hiệu ứng bất lợi trong 4 giây |
+| Spirit Shielding | 1.600 | nhận lá chắn khi chịu nhiều sát thương Spirit, +15% kháng Spirit |
+| Spirit Resilience | 3.200 | thêm kháng Spirit khi máu dưới 50% |
+| Spellbreaker | 6.400 | giảm mạnh lần nhận sát thương Spirit lớn tiếp theo |
+| Ethereal Shift | 6.400 | kích hoạt: miễn nhiễm sát thương và hiệu ứng bất lợi trong 4 giây |
 
 ## Khống chế
 
 | Trang bị | Giá | Tác dụng |
 | --- | --- | --- |
-| Debuff Reducer | 1600 | +25% kháng hiệu ứng |
-| Reactive Barrier | 1600 | nhận lá chắn khi bị choáng, xích, trói chân, ngủ hoặc câm lặng |
-| Dispel Magic | 3200 | kích hoạt: giải trừ hiệu ứng bất lợi không đến từ chiêu cuối; không dùng được khi bị choáng hoặc ngủ |
-| Unstoppable | 6400 | kích hoạt: miễn nhiễm choáng, câm lặng, ngủ, trói chân và tước vũ khí; cần dùng trước khi bị choáng |
-| Indomitable | 6400 | tự động giải trừ lần choáng, xích, trói chân, ngủ, câm lặng hoặc hoảng sợ tiếp theo |
+| Debuff Reducer | 1.600 | +25% kháng hiệu ứng |
+| Reactive Barrier | 1.600 | nhận lá chắn khi bị choáng, xích, trói chân, ngủ hoặc câm lặng |
+| Dispel Magic | 3.200 | kích hoạt: giải trừ hiệu ứng bất lợi không đến từ chiêu cuối; không dùng được khi bị choáng hoặc ngủ |
+| Unstoppable | 6.400 | kích hoạt: miễn nhiễm choáng, câm lặng, ngủ, trói chân và tước vũ khí; cần dùng trước khi bị choáng |
+| Indomitable | 6.400 | tự động giải trừ lần choáng, xích, trói chân, ngủ, câm lặng hoặc hoảng sợ tiếp theo |
 
 ## Tướng cơ động
 
-- **Slowing Bullets** (1600): đạn làm chậm và rút ngắn quãng đường lướt.
-- **Slowing Hex** (1600): làm chậm, vô hiệu hóa trang bị kích hoạt và kỹ năng di chuyển. Không ngăn sử dụng thể lực.
-- **Knockdown** (3200): làm choáng sau 2 giây, lâu hơn nếu mục tiêu đang trên không.
+- **Slowing Bullets** (1.600): đạn làm chậm và rút ngắn quãng đường lướt.
+- **Slowing Hex** (1.600): làm chậm, vô hiệu hóa trang bị kích hoạt và kỹ năng di chuyển. Không ngăn sử dụng thể lực.
+- **Knockdown** (3.200): làm choáng sau 2 giây, lâu hơn nếu mục tiêu đang trên không.
 
 ## Tướng có kỹ năng duy trì
 
-Chỉ hiệu ứng **ngắt kỹ năng (Interrupt)** mới dừng được kỹ năng đang duy trì (channeling). **Choáng có thể ngắt kỹ năng:** Knockdown dùng được, nhưng cần kích hoạt sớm vì có độ trễ 2 giây. **Cursed Relic** (6400) đồng thời ngắt kỹ năng, câm lặng và tước vũ khí. Câm lặng, ngủ và trói chân **không** ngắt kỹ năng đang duy trì; vì vậy Silence Wave không có tác dụng ngắt.
+Để dừng kỹ năng đang duy trì (channeling), cần hiệu ứng thực sự có khả năng **ngắt kỹ năng (Interrupt)**. **Choáng có thể ngắt kỹ năng:** Knockdown dùng được, nhưng cần kích hoạt sớm vì có độ trễ 2 giây. **Cursed Relic** (6.400) đồng thời ngắt kỹ năng, câm lặng và tước vũ khí. Theo mô tả trạng thái hiện hành, câm lặng, ngủ và trói chân **không** tự ngắt kỹ năng đang duy trì; vì vậy chỉ câm lặng bằng Silence Wave không đủ để ngắt. Phân biệt kỹ năng đang duy trì với kỹ năng đang tụ lực hoặc chuẩn bị thi triển.
 
 ## Mức độ chắc chắn
 

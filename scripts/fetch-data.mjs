@@ -71,6 +71,22 @@ const stats = (properties, keys) => [...new Set(keys)].map((k) => stat(propertie
 // Tooltip property lists hold either names or { important_property: name } objects.
 const names = (list) => (list ?? []).map((e) => (typeof e === 'string' ? e : e.important_property)).filter(Boolean);
 
+// Source text where there is one, else the raw bonuses as stat rows (all of those are plain additions).
+function upgrade(a, u, i) {
+  const description = clean(a.description?.[`t${i + 1}_desc`]);
+  if (description) return { description, stats: [] };
+  return {
+    description: '',
+    stats: (u.property_upgrades ?? []).map(({ name, bonus }) => {
+      const p = a.properties?.[name];
+      if (!p?.label || !Number.parseFloat(bonus)) return null;
+      const unit = clean(p.postfix);
+      const value = String(bonus);
+      return { label: clean(p.label), value: (value.startsWith('-') ? '' : '+') + (unit && value.endsWith(unit) ? value : value + unit) };
+    }).filter(Boolean),
+  };
+}
+
 function ability(a, ultimate) {
   const sections = a.tooltip_details?.info_sections ?? [];
   const keys = ['AbilityCooldown', 'AbilityCharges', 'AbilityCooldownBetweenCharge', 'AbilityCastRange', 'AbilityDuration'];
@@ -91,6 +107,7 @@ function ability(a, ultimate) {
       .flatMap((s) => [s.loc_string, ...(s.properties_block ?? []).map((b) => b.loc_string)])
       .map(clean).filter((t) => t && !t.startsWith('#') && !t.endsWith(':')).join(' '),
     stats: stats(properties, keys),
+    upgrades: (a.upgrades ?? []).map((u, i) => upgrade(a, u, i)),
   };
 }
 
@@ -125,14 +142,40 @@ const heroes = rawHeroes
   }))
   .sort((a, b) => a.name.localeCompare(b.name, 'en'));
 
-const shop = rawItems.filter((i) => i.type === 'upgrade' && i.shopable && !i.disabled);
+const shopable = rawItems.filter((i) => i.type === 'upgrade' && i.shopable && !i.disabled);
+// Temporary event gifts: not bought with souls, so they are kept apart from the shop (and its stats and builds).
+const seasonal = (i) => String(i.shop_image_webp ?? i.image_webp ?? i.image).includes('/seasonal/');
+// The API has no name or text for them yet; the game's own localization file (mirrored by SteamDB) does.
+const EVENT_TEXT = 'https://raw.githubusercontent.com/SteamDatabase/GameTracking-Deadlock/master/game/citadel/resource/localization/citadel_christmas_items/citadel_christmas_items_english.txt';
+// Inline attribute icons in that file are replaced by their names.
+const ATTRIBUTES = { Spirit: 'Spirit Power', BonusWeaponDamage: 'Weapon Damage', CombatBarrier: 'Barrier', Regen: 'Health Regen' };
+function tokens(text) {
+  return new Map([...text.matchAll(/^\s*"([^"]+)"\s+"((?:[^"\\]|\\.)*)"/gm)]
+    .map(([, key, value]) => [key.toLowerCase(), value.replace(/\\n/g, ' ').replace(/\\(.)/g, '$1')]));
+}
+function fill(text, properties) {
+  return clean(String(text ?? '')
+    .replace(/\{g:citadel_inline_attribute:'(\w+)'\}/g, (m, k) => ATTRIBUTES[k] ?? k.replace(/([a-z])([A-Z])/g, '$1 $2'))
+    // {s:x} is a property value; ability_status is a live in-match counter.
+    .replace(/\{s:(\w+)\}(s\b)?/g, (m, k, s = '') => (k === 'ability_status' ? '' : `${properties?.[k]?.value ?? '?'}${properties?.[k]?.postfix ?? s}`)));
+}
+assert.equal(fill('{s:W}s', { W: { value: '3' } }), '3s');
+assert.equal(tokens('  "A_desc"\t"x \\"y\\"<br>"').get('a_desc'), 'x "y"<br>');
+assert.equal(fill("+{g:citadel_inline_attribute:'FireRate'} {s:N}s{s:ability_status}", { N: { value: '2', postfix: 's' } }), '+Fire Rate 2s');
+const eventText = await fetch(EVENT_TEXT, { signal: AbortSignal.timeout(60_000) })
+  .then((res) => (res.ok ? res.text() : Promise.reject(new Error(`HTTP ${res.status}`))))
+  .then(tokens)
+  .catch((e) => (console.log(`::warning title=Event text::${e.message}, names are derived from class names`), new Map()));
+const eventName = (i) => clean(eventText.get(i.class_name)) || (i.name === i.class_name
+  ? i.class_name.replace(/^upgrade_/, '').split('_').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ')
+  : i.name);
+const shop = shopable.filter((i) => !seasonal(i) && i.name !== i.class_name);
 const shopSlugs = new Map(shop.map((i) => [i.class_name, slugify(i.name)]));
-const items = shop
-  .map((i) => {
+const toItem = (i) => {
     const attrs = (i.tooltip_sections ?? []).flatMap((s) => s.section_attributes ?? []);
     const keys = attrs.flatMap((a) => [...names(a.elevated_properties), ...names(a.important_properties), ...names(a.properties)]);
     return {
-      slug: shopSlugs.get(i.class_name),
+      slug: shopSlugs.get(i.class_name) ?? '',
       id: i.id,
       name: clean(i.name),
       slot: i.item_slot_type,
@@ -144,8 +187,17 @@ const items = shop
       stats: stats(i.properties, keys),
       components: (i.component_items ?? []).map((c) => shopSlugs.get(c)).filter(Boolean),
     };
+};
+const byCost = (a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'en');
+const items = shop.map(toItem).sort(byCost);
+const events = shopable.filter(seasonal)
+  .map((i) => {
+    const item = toItem({ ...i, name: eventName(i) });
+    const description = fill(eventText.get(`${i.class_name}_desc`), i.properties) || item.description;
+    // The slug comes from the class name so links survive a rename.
+    return { ...item, description, slug: `event-${slugify(i.class_name.replace(/^upgrade_/, ''))}`, event: true };
   })
-  .sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'en'));
+  .sort(byCost);
 
 // Refuse to replace good data with a broken response.
 assert.ok(heroes.length >= 30, `only ${heroes.length} heroes`);
@@ -156,6 +208,8 @@ for (const list of [heroes, items]) {
 }
 assert.ok([...heroes, ...items].every((x) => Number.isInteger(x.id)), 'missing id');
 assert.ok(items.every((i) => ['weapon', 'vitality', 'spirit'].includes(i.slot) && Number.isFinite(i.cost) && Number.isFinite(i.tier)), 'bad item slot, cost or tier');
+
+assert.ok(heroes.every((h) => h.abilities.every((a) => a.upgrades.length === 3 && a.upgrades.every((u) => u.description || u.stats.length))), 'ability upgrades missing');
 
 // A moved image host or renamed property would otherwise blank the site silently.
 assert.ok(heroes.every((h) => h.image && h.icon && h.abilities.every((a) => a.image)), 'hero or ability without image');
@@ -174,7 +228,7 @@ const meta = {
   patch: { title: clean(latest.title), date: day(latest.pub_date), link: link.href },
 };
 await mkdir(OUT, { recursive: true });
-const files = Object.entries({ meta, heroes, items });
+const files = Object.entries({ meta, heroes, items, 'event-items': events });
 for (const [name, data] of files) await writeFile(new URL(`${name}.json.tmp`, OUT), JSON.stringify(data, null, 2) + '\n');
 for (const [name] of files) await rename(new URL(`${name}.json.tmp`, OUT), new URL(`${name}.json`, OUT));
-console.log(`${heroes.length} heroes, ${items.length} items`);
+console.log(`${heroes.length} heroes, ${items.length} items, ${events.length} event items`);

@@ -26,7 +26,11 @@ const h = heroUi[lang];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 type Row = { slug: string; matches: number; winRate: number; phase?: string };
-const stats = (heroMeta as Record<string, { items?: Row[]; counters?: Row[]; synergies?: Row[] }>)[hero.slug];
+const stats = (heroMeta as Record<string, { items?: Row[]; counters?: Row[]; synergies?: Row[]; order?: { matches: number; steps: number[] } }>)[hero.slug];
+// The first pick of a slot unlocks it, later picks are tiers 1-3.
+const order = stats?.order?.steps.map((slot, i, all) => ({ ability: hero.abilities[slot - 1], tier: all.slice(0, i).filter((s) => s === slot).length }));
+// Ability points each tier costs.
+const COST = [1, 2, 5];
 // Rows whose slug has no page are dropped.
 const known = (rows: Row[] = [], all: { slug: string; name: string; image: string; icon?: string }[], href: (slug: string) => string) => {
   const by = new Map(all.map((x) => [x.slug, x]));
@@ -65,6 +69,17 @@ const matchups = [
 
     <div>
       <h2 id="abilities">{t.abilities}</h2>
+      {order && (
+        <section>
+          <h3>{h.order}</h3>
+          <p class="sources">{h.orderNote} {count(lang, stats!.order!.matches)}, <time datetime={tiers.from}>{tiers.from}</time> {m.to} <time datetime={tiers.to}>{tiers.to}</time>.</p>
+          <ol class="order">
+            {order.map((o) => (
+              <li><img src={o.ability.image} alt={o.ability.name} title={o.ability.name} width="32" height="32" loading="lazy" /><span>{o.tier ? `T${o.tier}` : h.unlock}</span></li>
+            ))}
+          </ol>
+        </section>
+      )}
       <nav class="jump" aria-label={h.jumpAbilities}>
         {hero.abilities.map((a, n) => (
           <a href={`#ability-${n + 1}`} aria-label={a.name} title={a.name}>
@@ -79,6 +94,15 @@ const matchups = [
             {a.ultimate && <p><strong>{t.ultimate}</strong></p>}
             {a.description ? <GameText lang={lang} text={a.description} /> : <p class="text">{h.noDescription}</p>}
             <dl class="stats">{a.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
+            <h4>{h.upgrades}</h4>
+            {a.upgrades.map((u, i) => (
+              <div class="upgrade">
+                <strong>T{i + 1} <span class="t-meta">{COST[i]} {h.point}</span></strong>
+                {u.description
+                  ? <GameText lang={lang} text={u.description} />
+                  : <dl class="stats">{u.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>}
+              </div>
+            ))}
           </section>
         ))}
       </div>
@@ -144,6 +168,11 @@ const matchups = [
   .abilities { display: grid; gap: var(--space-3); }
   @media (min-width: 48rem) { .abilities { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); } }
   .abilities .card { margin: 0; scroll-margin-top: 4rem; }
+  h4 { margin-bottom: 0; }
+  .upgrade { padding-block: var(--space-2); border-top: 1px solid var(--border); }
+  .order { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-4); padding: 0; list-style: none; }
+  .order li { display: grid; justify-items: center; gap: var(--space-1); min-width: 44px; padding: var(--space-1); font-size: var(--fs-meta); line-height: 1.4; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-control); }
+  .order img { object-fit: contain; }
   .columns { display: grid; gap: 0 var(--space-6); align-items: start; }
   @media (min-width: 48rem) {
     .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -1,0 +1,2229 @@
+[
+  {
+    "slug": "event-charity-kettle",
+    "id": 1868703531,
+    "name": "Charity Kettle",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/charity_kettle.webp",
+    "description": "Some of the souls you earn from troopers and haunts instead go into the kettle. The kettle matches your donation. When your charity hits the max amount it is donated to your lowest net worth teammate, and you gain permanent Max Health. You can select from the three lowest net worth teammates.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+125"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+3"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-christmas-cracker",
+    "id": 382309054,
+    "name": "Christmas Cracker",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_cracker.webp",
+    "description": "When you and an ally both deal Bullet Damage to the same enemy hero within a short time, the cracker pops dealing Spirit Damage and granting you and your ally Fire Rate and Infinite Ammo.",
+    "stats": [
+      {
+        "label": "Spirit Damage",
+        "value": "+125"
+      },
+      {
+        "label": "Fire Rate",
+        "value": "+25%"
+      },
+      {
+        "label": "Buff Duration",
+        "value": "4s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "12s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-gingerbread-man",
+    "id": 2238059955,
+    "name": "Gingerbread Man",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/gingerbread_man.webp",
+    "description": "Run, run, as fast as you can! Whenever an enemy hero damages you, you gain Move Speed and Stamina Recovery for a short time.",
+    "stats": [
+      {
+        "label": "Debuff Resist",
+        "value": "+6%"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+3m"
+      },
+      {
+        "label": "Stamina Recovery",
+        "value": "+50%"
+      },
+      {
+        "label": "Move Speed Duration",
+        "value": "3s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-hand-warmers",
+    "id": 3600916897,
+    "name": "Hand Warmers",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/hand_warmers.webp",
+    "description": "Toasty fingers never fumble. You are immune to Fire Rate slows. Your Fire Rate increases as you continuously shoot.",
+    "stats": [],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-icicle-rounds",
+    "id": 547493558,
+    "name": "Icicle Rounds",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/icicle_rounds.webp",
+    "description": "Your next bullet is an Icicle that pierces every enemy in its path, dealing bonus Spirit Damage and Slowing each one it skewers.",
+    "stats": [
+      {
+        "label": "Bullet Velocity",
+        "value": "+50%"
+      },
+      {
+        "label": "Weapon Damage",
+        "value": "+12%"
+      },
+      {
+        "label": "Spirit Damage",
+        "value": "+75"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-25%"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "2s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "5s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-jack-in-the-box",
+    "id": 3071536463,
+    "name": "Jack-in-the-Box",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/jack_in_the_box.webp",
+    "description": "Toss out a trapped gift that arms after a short delay. When an enemy hero comes close it winds up and springs, dealing Spirit Damage, knocking them into the air and Revealing them. While revealed they have reduced Spirit Resist.",
+    "stats": [
+      {
+        "label": "Spirit Power",
+        "value": "+10"
+      },
+      {
+        "label": "Damage",
+        "value": "120"
+      },
+      {
+        "label": "Reveal Duration",
+        "value": "10s"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "-15%"
+      },
+      {
+        "label": "Arm Time",
+        "value": "3s"
+      },
+      {
+        "label": "Duration",
+        "value": "80s"
+      },
+      {
+        "label": "Cast Range",
+        "value": "15m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "15s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-lump-of-coal",
+    "id": 1761002877,
+    "name": "Lump of Coal",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/lump_of_coal.webp",
+    "description": "Throw a lump of coal that marks the first enemy hero it hits as naughty. The naughty hero loses Bullet Resist, takes Weapon Damage plus a portion of your gun's burst DPS, and one random ability and item gains Ability Cooldown.",
+    "stats": [
+      {
+        "label": "Max Ammo",
+        "value": "+20%"
+      },
+      {
+        "label": "Weapon Damage",
+        "value": "+10%"
+      },
+      {
+        "label": "Damage",
+        "value": "50"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "-10%"
+      },
+      {
+        "label": "Debuff Duration",
+        "value": "10s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "18s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-no-peeking",
+    "id": 2102154635,
+    "name": "No Peeking",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/no_peeking.webp",
+    "description": "When this item comes off cooldown, a random Hiding Spot is highlighted on your minimap. Go to that location and crouch to hide a present holding 2 of every permanent buff. If no enemy breaks it open during its lifetime, the present is automatically claimed for you. Presents cannot be hidden inside the tunnels. Hover this item in your inventory to see the Hiding Spot again.",
+    "stats": [
+      {
+        "label": "Sprint Speed",
+        "value": "+2m"
+      },
+      {
+        "label": "Out of Combat Regen",
+        "value": "+4"
+      },
+      {
+        "label": "Cooldown",
+        "value": "100s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-peppermint",
+    "id": 3165371247,
+    "name": "Peppermint",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/peppermint.webp",
+    "description": "Damaging an enemy hero with an ability steals a Stamina use from them and replenishes for you. Best paired with hot cocoa.",
+    "stats": [
+      {
+        "label": "Stamina",
+        "value": "+1"
+      },
+      {
+        "label": "Cooldown",
+        "value": "8s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-snow-boots",
+    "id": 2278225876,
+    "name": "Snow Boots",
+    "slot": "vitality",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_boots.webp",
+    "description": "These cozy boots also help resist enemy knockbacks, knock-ups, and pulls.",
+    "stats": [
+      {
+        "label": "Debuff Resist",
+        "value": "+15%"
+      },
+      {
+        "label": "Slow Resist",
+        "value": "+60%"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+3"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-snow-day",
+    "id": 2506409938,
+    "name": "Snow Day",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_day.webp",
+    "description": "Every structure is frozen solid: it cannot act and its resistances are modified. Patrons are not affected.",
+    "stats": [
+      {
+        "label": "Ability Duration",
+        "value": "+9%"
+      },
+      {
+        "label": "Freeze Duration",
+        "value": "7s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "120s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-stocking-stuffer",
+    "id": 1941450526,
+    "name": "Stocking Stuffer",
+    "slot": "weapon",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/stocking_stuffer.webp",
+    "description": "Kills stuff extra rounds into your next reload. Hero kills and assists stuff even more ammo. Stuffed rounds are fired first, deal bonus Weapon Damage and are lost when you reload.",
+    "stats": [
+      {
+        "label": "Max Ammo",
+        "value": "+40%"
+      },
+      {
+        "label": "Bonus Health",
+        "value": "+100"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-sugar-cookie",
+    "id": 1883017096,
+    "name": "Sugar Cookie",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/sugar_cookie.webp",
+    "description": "Eat the cookie for a Sugar Rush, gaining Health Regen, Spirit Power and Stamina Recovery. When the rush wears off you Sugar Crash and lose some of your Spirit Power for a short time.",
+    "stats": [
+      {
+        "label": "Health Regen",
+        "value": "+30"
+      },
+      {
+        "label": "Spirit Power",
+        "value": "+30"
+      },
+      {
+        "label": "Stamina Recovery",
+        "value": "+250%"
+      },
+      {
+        "label": "Duration",
+        "value": "8s"
+      },
+      {
+        "label": "Spirit Power",
+        "value": "-30"
+      },
+      {
+        "label": "Crash Duration",
+        "value": "7s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "22s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-white-elephant-gift",
+    "id": 4022609210,
+    "name": "White Elephant",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/white_elephant.webp",
+    "description": "Your active item has been temporarily stolen by the enemy's White Elephant. Your item will be returned to you at the end of the White Elephant duration. Active: Gain a sliver of Spirit Power.",
+    "stats": [
+      {
+        "label": "Spirit Power",
+        "value": "+2"
+      },
+      {
+        "label": "Duration",
+        "value": "12s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "20s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-wind-up-toy",
+    "id": 2581589262,
+    "name": "Wind-Up Toy",
+    "slot": "spirit",
+    "tier": 1,
+    "cost": 800,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/wind_up_toy.webp",
+    "description": "The toy's spring winds itself tighter the longer you go without casting an ability. Once it is Wound Up, the next ability you cast has bonus Spirit Power, Ability Range and Ability Duration.",
+    "stats": [
+      {
+        "label": "Sprint Speed",
+        "value": "+2m"
+      },
+      {
+        "label": "Bonus Health",
+        "value": "+75"
+      },
+      {
+        "label": "Spirit Power",
+        "value": "+20"
+      },
+      {
+        "label": "Ability Range",
+        "value": "+25%"
+      },
+      {
+        "label": "Ability Duration",
+        "value": "+10%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-advent-calendar",
+    "id": 3339604099,
+    "name": "Advent Calendar",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/advent_calendar.webp",
+    "description": "Imbue an ability. Each time it damages an enemy hero it opens a door on the calendar, granting that ability permanent Spirit Power. Once all 24 doors are open the ability gains permanent Cooldown Reduction. Opens one door per cooldown and up to 2 per ability cast.",
+    "stats": [
+      {
+        "label": "Spirit Resist",
+        "value": "+6%"
+      },
+      {
+        "label": "Ability Duration",
+        "value": "+6%"
+      },
+      {
+        "label": "Cooldown",
+        "value": "4s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-boxing-day",
+    "id": 3218191344,
+    "name": "Boxing Day",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/boxing_day.webp",
+    "description": "Landing a Heavy Melee on an enemy hero knocks a present out of them and launches them away from you. Breaking open the present drops a pickup that gives the souls stolen from the enemy and a permanent Melee Damage buff. If your Heavy Melee is parried, the present is knocked out of you instead.",
+    "stats": [
+      {
+        "label": "Melee Resist",
+        "value": "+30%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-christmas-morning",
+    "id": 2350313356,
+    "name": "Christmas Morning",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_morning.webp",
+    "description": "Crates and statues you break are more likely to have something inside. When one does, it Heals you and you gain Move Speed for a short time.",
+    "stats": [
+      {
+        "label": "Sprint Speed",
+        "value": "+4m"
+      },
+      {
+        "label": "Heal Amount",
+        "value": "40"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+3m"
+      },
+      {
+        "label": "Move Speed Duration",
+        "value": "4s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-dash-away-all",
+    "id": 2414127321,
+    "name": "Dash Away All",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/dash_away_all.webp",
+    "description": "Call on your team to dash away! For a short time, you and nearby allied heroes dash faster and spend no Stamina on all jumps and dashes.",
+    "stats": [
+      {
+        "label": "Spirit Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Radius",
+        "value": "15m"
+      },
+      {
+        "label": "Duration",
+        "value": "5s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "35s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-gift-exchange",
+    "id": 2970038317,
+    "name": "Gift Exchange",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/gift_exchange.webp",
+    "description": "Swap places with an allied hero. You each receive a gift of Barrier and a brief burst of Move Speed.",
+    "stats": [
+      {
+        "label": "Barrier",
+        "value": "400"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+3m"
+      },
+      {
+        "label": "Barrier Duration",
+        "value": "10s"
+      },
+      {
+        "label": "Move Speed Duration",
+        "value": "3s"
+      },
+      {
+        "label": "Cast Range",
+        "value": "25m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "30s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-gift-of-the-magi",
+    "id": 3091091464,
+    "name": "Gift of the Magi",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/gift_of_the_magi.webp",
+    "description": "Light Melee an allied hero to give them a gift: a share of your Fire Rate, Weapon Damage and Max Ammo moves from you to them for a while. When the gift runs out, they give you a permanent bonus for every enemy hero they killed while they had it. An enemy hero who dies within 3s of the gifted ally damaging them counts as a kill. You can have one gift out at a time.",
+    "stats": [
+      {
+        "label": "Fire Rate",
+        "value": "+10%"
+      },
+      {
+        "label": "Weapon Damage",
+        "value": "+10%"
+      },
+      {
+        "label": "Max Ammo",
+        "value": "+10%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-icicle-drop",
+    "id": 528063619,
+    "name": "Icicle Drop",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/icicle_drop.webp",
+    "description": "After a short delay, an icicle falls on the target area, dealing Spirit Damage and Slowing enemies. Enemies in the center are also Immobilized. It leaves behind a sheet of ice that enemy heroes slip on.",
+    "stats": [
+      {
+        "label": "Spirit Power",
+        "value": "+10"
+      },
+      {
+        "label": "Bonus Health",
+        "value": "+100"
+      },
+      {
+        "label": "Damage",
+        "value": "175"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-40%"
+      },
+      {
+        "label": "Radius",
+        "value": "6m"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "3s"
+      },
+      {
+        "label": "Cast Range",
+        "value": "40m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "13s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-return-to-sender",
+    "id": 3850116880,
+    "name": "Return To Sender",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/return_to_sender.webp",
+    "description": "Enemy bullets are reflected back at the shooter while you are using a Heavy Melee or parrying. Your parry can be extended by holding the button, up to a limit.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+175"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+4"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-santas-workshop",
+    "id": 4236831017,
+    "name": "Santa's Workshop",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/santas_workshop.webp",
+    "description": "Using an active item puts the elves to work, granting you bonus Spirit Power for a short time. The bonus grows with the tier of the item used.",
+    "stats": [
+      {
+        "label": "Item Cooldown Reduction",
+        "value": "+25%"
+      },
+      {
+        "label": "Duration",
+        "value": "10s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-six-geese-a-laying",
+    "id": 1708849286,
+    "name": "Six Geese A-Laying",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/six_geese_a_laying.webp",
+    "description": "You carry a Golden Goose Egg for every hero on your team. Each egg fills with souls over time. Hatch them all at once to give every teammate the souls in their egg and a permanent buff for every 80 souls it held. While you carry the eggs, your footsteps make a very loud goose sound every few seconds.",
+    "stats": [
+      {
+        "label": "Damage Penalty",
+        "value": "-12%"
+      },
+      {
+        "label": "Sprint Speed",
+        "value": "+1m"
+      },
+      {
+        "label": "Out of Combat Regen",
+        "value": "+1"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-six-geese-a-laying-hatched",
+    "id": 3644184391,
+    "name": "Six Geese A-Laying (Hatched)",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/six_geese_a_laying.webp",
+    "description": "These eggs have already been hatched. Nothing is left inside.",
+    "stats": [
+      {
+        "label": "Sprint Speed",
+        "value": "+1m"
+      },
+      {
+        "label": "Out of Combat Regen",
+        "value": "+1"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-sleigh-bell",
+    "id": 2579383466,
+    "name": "Sleigh Bell",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/sleigh_bell.webp",
+    "description": "Landing several headshots on an enemy hero in quick succession rings a sleigh bell over them. When the ringing stops they are Belled: revealed through walls to your team, and the bell deals Spirit Damage for every meter they move.",
+    "stats": [
+      {
+        "label": "Bullet Velocity",
+        "value": "+50%"
+      },
+      {
+        "label": "Weapon Fall-off Range",
+        "value": "+5%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Mark Duration",
+        "value": "8s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "8s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-snow-shovel",
+    "id": 2868007498,
+    "name": "Snow Shovel",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_shovel.webp",
+    "description": "Your Heavy Melee also throws a shovel of snow in a cone in front of you. Enemies hit by the snow take a portion of your Heavy Melee damage and are Slowed for a short time. Enemies struck by the Heavy Melee itself take no damage from the snow, but are still Slowed. The snow counts as a Heavy Melee hit. It can be parried, but a parried snow hit does not stun you.",
+    "stats": [
+      {
+        "label": "Melee Damage",
+        "value": "+10%"
+      },
+      {
+        "label": "Melee Resist",
+        "value": "+25%"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-30%"
+      },
+      {
+        "label": "Dash Distance",
+        "value": "-20%"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "2.5s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-snowblind",
+    "id": 1621939436,
+    "name": "Snowblind",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snowblind.webp",
+    "description": "Your headshots on enemy heroes deal bonus Spirit Damage and pack their eyes with snow, whiting out their screen and slowing their movement and dashes. Melee attacks wipe away some of the snow. A hero cannot be Snowblinded again for a short time.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+100"
+      },
+      {
+        "label": "Spirit Damage",
+        "value": "+100"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-30%"
+      },
+      {
+        "label": "Dash Distance",
+        "value": "-30%"
+      },
+      {
+        "label": "Immunity Duration",
+        "value": "14s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-spiked-eggnog",
+    "id": 4278293532,
+    "name": "Spiked Eggnog",
+    "slot": "vitality",
+    "tier": 2,
+    "cost": 1600,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/spiked_eggnog.webp",
+    "description": "Chug eggnog to gain Bullet Resist, Spirit Resist, Health Regen and Move Speed, but your weapon accuracy suffers and you will stumble at a random moment before it wears off.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+150"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+35%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "+35%"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+35"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+2m"
+      },
+      {
+        "label": "Duration",
+        "value": "10s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "20s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-wish-you-were-here",
+    "id": 401807582,
+    "name": "Wish You Were Here",
+    "slot": "spirit",
+    "tier": 2,
+    "cost": 1600,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/wish_you_were_here.webp",
+    "description": "If an enemy is far away, you deal amplified Spirit Damage to them. Your amped damage also Frosts them, briefly slowing their movement and Fire Rate.",
+    "stats": [
+      {
+        "label": "Out of Combat Regen",
+        "value": "+5"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+1m"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-35%"
+      },
+      {
+        "label": "Fire Rate",
+        "value": "-35%"
+      },
+      {
+        "label": "Min Range",
+        "value": "18m"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "3s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "4s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-yule-log",
+    "id": 3083953864,
+    "name": "Yule Log",
+    "slot": "weapon",
+    "tier": 2,
+    "cost": 1600,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/yule_log.webp",
+    "description": "Toss a Yule Log onto the ground in front of you. You and allied heroes near it are Warmed, gaining Fire Rate, Bullet Lifesteal and Slow Resistance while it burns.",
+    "stats": [
+      {
+        "label": "Weapon Damage",
+        "value": "+15%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+6%"
+      },
+      {
+        "label": "Fire Rate",
+        "value": "+25%"
+      },
+      {
+        "label": "Bullet Lifesteal",
+        "value": "+40%"
+      },
+      {
+        "label": "Slow Resist",
+        "value": "+40%"
+      },
+      {
+        "label": "Radius",
+        "value": "20m"
+      },
+      {
+        "label": "Duration",
+        "value": "18s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "30s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-christmas-miracle",
+    "id": 3254119279,
+    "name": "Christmas Miracle",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_miracle.webp",
+    "description": "When you would die, you instead witness a miracle that briefly prevents death, restores a portion of your max health, and resets one random ability that is on cooldown.",
+    "stats": [
+      {
+        "label": "Death Immunity Duration",
+        "value": "2s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "90s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-christmas-snare",
+    "id": 1897522810,
+    "name": "Christmas Snare",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_snare.webp",
+    "description": "Throw a tangle of Christmas lights in the direction you are aiming. The first enemy hero hit takes Spirit Damage, is tangled and cannot move far from where they were hit. If another enemy hero is nearby, both take the damage, and the two are tangled together and cannot move far from each other. Tangled heroes have increased gravity and their movement-based items and abilities are Silenced.",
+    "stats": [
+      {
+        "label": "Ability Range",
+        "value": "+10%"
+      },
+      {
+        "label": "Damage",
+        "value": "150"
+      },
+      {
+        "label": "Duration",
+        "value": "3.5s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "30s"
+      },
+      {
+        "label": "Gravity Scale",
+        "value": "+50%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-home-for-christmas",
+    "id": 463867210,
+    "name": "Home for Christmas",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/home_for_christmas.webp",
+    "description": "There's no place like home for the holidays. Channel to teleport back to your base. You cannot move while channeling. Damage from enemy heroes restarts the channel. Canceling the channel refunds the cooldown.",
+    "stats": [
+      {
+        "label": "Zipline Speed",
+        "value": "+30%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+8%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "+8%"
+      },
+      {
+        "label": "Debuff Resist",
+        "value": "+8%"
+      },
+      {
+        "label": "Channel Duration",
+        "value": "4s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "50s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-jolly-old-elf",
+    "id": 743563447,
+    "name": "Jolly Old Elf",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/jolly_old_elf.webp",
+    "description": "Every few seconds, the most injured ally hero nearby receives a Heal for a portion of your max health.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+300"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+7"
+      },
+      {
+        "label": "Radius",
+        "value": "25m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "6s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-naughty-list",
+    "id": 323884032,
+    "name": "Naughty List",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/naughty_list.webp",
+    "description": "Enemy heroes who kill you, or kill an ally near you, go on your Naughty List. You deal Weapon Damage to naughty heroes, gain Bullet Lifesteal against them and can see them through walls while they are nearby. When a hero on the list dies, you collect bonus Souls. The list timer is paused while you are dead.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+150"
+      },
+      {
+        "label": "Radius",
+        "value": "40m"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-new-years-countdown",
+    "id": 1248317188,
+    "name": "New Year's Countdown",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/new_years_countdown.webp",
+    "description": "Your headshots on an enemy hero start a countdown above their head. Shots you or your allies land anywhere on that hero count it down. Each count deals a portion of their max health as Spirit Damage and applies a brief Slow. When it reaches zero, fireworks go off, applying a Stun to the target and dealing a portion of their max health as Spirit Damage to all enemies nearby. The countdown is lost if the target isn't shot for awhile.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+175"
+      },
+      {
+        "label": "Weapon Damage",
+        "value": "+18%"
+      },
+      {
+        "label": "Bullet Velocity",
+        "value": "+50%"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-50%"
+      },
+      {
+        "label": "Stun Duration",
+        "value": "1.5s"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "1s"
+      },
+      {
+        "label": "Max Frequency",
+        "value": "1s"
+      },
+      {
+        "label": "Explosion Radius",
+        "value": "12m"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-north-wind",
+    "id": 984486224,
+    "name": "North Wind",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/north_wind.webp",
+    "description": "Blow a steady stream of freezing wind in a cone in front of you. Everyone, friend or foe, is Slower while moving into the wind and Faster while moving along with it. Enemy bullets caught in the wind have a chance to be blown away.",
+    "stats": [
+      {
+        "label": "Ability Duration",
+        "value": "+10%"
+      },
+      {
+        "label": "Bonus Health",
+        "value": "+175"
+      },
+      {
+        "label": "Duration",
+        "value": "12s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "25s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-not-a-snowman",
+    "id": 71008798,
+    "name": "Not A Snowman",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/not_a_snowman.webp",
+    "description": "Build three snowmen and hide inside one at random. Snowmen can only be broken by Melee. Any action pops you out. Gain Spirit Power and Spirit Resist for each second spent inside, and keep them for a short time after you come out.",
+    "stats": [
+      {
+        "label": "Debuff Resist",
+        "value": "+15%"
+      },
+      {
+        "label": "Ability Cooldown Reduction",
+        "value": "+6%"
+      },
+      {
+        "label": "Duration",
+        "value": "15s"
+      },
+      {
+        "label": "Buff Duration",
+        "value": "10s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "50s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-nutcracker",
+    "id": 4163013390,
+    "name": "Nutcracker",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/nutcracker.webp",
+    "description": "Imbue an ability. It scales with your Weapon Damage instead of Spirit Power. Each 1% Weapon Damage counts as 1 Spirit Power. Each enemy hit by the ability is also hit by a shot from your weapon, once per cast. That shot always triggers your bullet procs fully filling buildups.",
+    "stats": [],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-rolling-snowball",
+    "id": 2731697713,
+    "name": "Rolling Snowball",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/rolling_snowball.webp",
+    "description": "Roll a snowball along the ground in the direction you are aiming. It grows as it rolls and grows faster if it hits targets. Each enemy it rolls over is Slowed, takes Spirit Damage, and is knocked away.",
+    "stats": [
+      {
+        "label": "Spirit Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Max Damage",
+        "value": "300"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-40%"
+      },
+      {
+        "label": "Dash Distance",
+        "value": "-30%"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "4s"
+      },
+      {
+        "label": "Cast Range",
+        "value": "100m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "13s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-santas-sleigh",
+    "id": 732324797,
+    "name": "Santa's Sleigh",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/santas_sleigh.webp",
+    "description": "A team of reindeer pulling a sleigh sets off from behind you and runs along the ground in the direction you are aiming. You and any allied heroes touched by the reindeer or the sleigh are picked up and carried along until the sleigh stops, and gain a Barrier. Riders can dash to hop off early.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+150"
+      },
+      {
+        "label": "Cast Range",
+        "value": "140m"
+      },
+      {
+        "label": "Barrier",
+        "value": "500"
+      },
+      {
+        "label": "Barrier Duration",
+        "value": "15s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "75s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-scrooges-ledger",
+    "id": 4279740251,
+    "name": "Scrooge's Ledger",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/scrooges_ledger.webp",
+    "description": "Your bullets very slowly build up a Debt on enemy heroes. When it fills, their name goes on your Ledger and their Bullet Resist is reduced and you take a share of every Soul they earn. A name stays on your Ledger even if you or the enemy dies.",
+    "stats": [
+      {
+        "label": "Max Ammo",
+        "value": "+50%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+11%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "-10%"
+      },
+      {
+        "label": "Buildup Per Shot",
+        "value": "3%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-secret-santa",
+    "id": 471745408,
+    "name": "Secret Santa",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/secret_santa.webp",
+    "description": "The enemy hero with the highest net worth becomes your Secret Santa. Choose a Tier 3 item for them to buy. They are never told who it is for. Until they buy it, you deal Weapon Damage to them and they cannot buy any other item. When their gift arrives it replaces this item and they are given a random Tier 3 item in return at no cost to you. Until then you cannot buy that item or its upgrades yourself. An enemy can only be the Secret Santa of one player at a time.",
+    "stats": [],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-snow-angel",
+    "id": 2397995982,
+    "name": "Snow Angel",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_angel.webp",
+    "description": "When you die, you leave a snow angel where you fell. Allied heroes near it gain Health Regen.",
+    "stats": [
+      {
+        "label": "Respawn Time",
+        "value": "-15%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "+18%"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+100"
+      },
+      {
+        "label": "Radius",
+        "value": "30m"
+      },
+      {
+        "label": "Duration",
+        "value": "16s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-static-sweater",
+    "id": 350509971,
+    "name": "Static Sweater",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/static_sweater.webp",
+    "description": "Taking heavy Bullet Damage from enemy heroes in a short time frame zaps the shooter, dealing Spirit Damage and disarming them.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+175"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+14"
+      },
+      {
+        "label": "Spirit Damage",
+        "value": "200"
+      },
+      {
+        "label": "Disarm Duration",
+        "value": "2.5s"
+      },
+      {
+        "label": "Damage Threshold",
+        "value": "350"
+      },
+      {
+        "label": "Time Frame",
+        "value": "2.5s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "12s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-stroke-of-midnight",
+    "id": 143512191,
+    "name": "Stroke of Midnight",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/stroke_of_midnight.webp",
+    "description": "The clock chimes at a set interval on the match clock. On every chime, each ability and item cooldown you have is reset and you Heal for a portion of your max health. You hear the clock ticking shortly before each chime.",
+    "stats": [
+      {
+        "label": "Ability Range",
+        "value": "+6%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-two-turtle-doves",
+    "id": 1395618134,
+    "name": "Two Turtle Doves",
+    "slot": "weapon",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/two_turtle_doves.webp",
+    "description": "Replaces your zoom and alt-fire. Your alt-fire shoots your gun at a slower rate for more damage and releases two doves that seek out enemies near your crosshair, prioritizing enemies other than the one you shot. They peck the first enemy they reach, dealing a portion of your Weapon Damage and Slowing them. Each use costs additional ammo.",
+    "stats": [
+      {
+        "label": "Weapon Fall-off Range",
+        "value": "+5%"
+      },
+      {
+        "label": "Max Ammo",
+        "value": "+25%"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-25%"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "2s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-warm-mittens",
+    "id": 1162400897,
+    "name": "Warm Mittens",
+    "slot": "vitality",
+    "tier": 3,
+    "cost": 3200,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/warm_mittens.webp",
+    "description": "Meleeing an allied hero warms them up, granting them a Barrier and bonus Fire Rate. A Heavy Melee grants more of both and shoves them forward. Warming an ally also thaws them, removing Immobilize and Slow effects.",
+    "stats": [
+      {
+        "label": "Heavy Melee Distance",
+        "value": "+40%"
+      },
+      {
+        "label": "Melee Damage",
+        "value": "+10%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+20%"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+10"
+      },
+      {
+        "label": "Barrier",
+        "value": "400"
+      },
+      {
+        "label": "Fire Rate",
+        "value": "+20%"
+      },
+      {
+        "label": "Buff Duration",
+        "value": "12s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-white-elephant",
+    "id": 155791679,
+    "name": "White Elephant",
+    "slot": "spirit",
+    "tier": 3,
+    "cost": 3200,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/white_elephant.webp",
+    "description": "Swap gifts with an enemy hero. You take their most expensive active item, ready to use, and hold it in place of this one. They are left holding a White Elephant of their own, good for a sliver of Spirit Power. Both items are handed back when the swap ends, or as soon as you die. Christmas items cannot be taken.",
+    "stats": [
+      {
+        "label": "Cast Range",
+        "value": "20m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "80s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-candy-cane-hook",
+    "id": 2096857420,
+    "name": "Candy Cane Hook",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/candy_cane_hook.webp",
+    "description": "Throw a hooked candy cane in the direction you are aiming. If it latches onto terrain or an enemy hero, you are pulled to it, dealing Heavy Melee Damage to every enemy you pass through. An enemy hero it latches onto is Immobilized until the pull ends. Press Jump during the pull to let go of the cane and keep your speed.",
+    "stats": [
+      {
+        "label": "Weapon Damage",
+        "value": "+15%"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+8%"
+      },
+      {
+        "label": "Cast Range",
+        "value": "45m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "20s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-christmas-truce",
+    "id": 4134140617,
+    "name": "Christmas Truce",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_truce.webp",
+    "description": "Ring in a truce. For a short time, every hero in the match, friend and foe, cannot deal or take damage and is Unstoppable. Until the truce ends, everyone's gun fires harmless snowballs instead of bullets.",
+    "stats": [
+      {
+        "label": "Bullet Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Debuff Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Duration",
+        "value": "5s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "150s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-deep-freeze-rounds",
+    "id": 3387869212,
+    "name": "Deep Freeze Rounds",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/deep_freeze_rounds.webp",
+    "description": "Your bullets build up Frost on enemy heroes. When it fills they are Frozen, then Slowed as they thaw. Enemies under a cold effect build up Frost faster.",
+    "stats": [
+      {
+        "label": "Weapon Damage",
+        "value": "+25%"
+      },
+      {
+        "label": "Fire Rate",
+        "value": "+15%"
+      },
+      {
+        "label": "Debuff Resist",
+        "value": "+7%"
+      },
+      {
+        "label": "Freeze Duration",
+        "value": "1s"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-30%"
+      },
+      {
+        "label": "Slow Duration",
+        "value": "3s"
+      },
+      {
+        "label": "Immunity Duration",
+        "value": "14s"
+      },
+      {
+        "label": "Buildup Per Shot",
+        "value": "1.82%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-eight-maids-a-milking",
+    "id": 1084122747,
+    "name": "Eight Maids a-Milking",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/eight_maids_a_milking.webp",
+    "description": "Healing that would take you above full Health becomes a Barrier instead, up to a portion of your Max Health. The barrier's duration restarts each time you overheal. Passive health regen does not count.",
+    "stats": [
+      {
+        "label": "Bullet Lifesteal",
+        "value": "+30%"
+      },
+      {
+        "label": "Spirit Lifesteal",
+        "value": "+30%"
+      },
+      {
+        "label": "Barrier Duration",
+        "value": "180s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-ghost-of-christmas-past",
+    "id": 4100490041,
+    "name": "Ghost of Christmas Past",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ghost_of_christmas_past.webp",
+    "description": "Return to where you were a few seconds ago and restore the health and stamina you had then. Debuffs you gained since that moment are removed.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+200"
+      },
+      {
+        "label": "Cooldown",
+        "value": "60s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-ghost-of-christmas-present",
+    "id": 2547577593,
+    "name": "Ghost of Christmas Present",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ghost_of_christmas_present.webp",
+    "description": "Imbue a non-ultimate ability. When you cast it, a ghost of you appears beside you. Shortly after, the ghost casts it again at a different target, or at a spot beside where you are aiming at that moment. The ghost's cast has 40% bigger range and radius and does not use the ability's cooldown or charges.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+200"
+      },
+      {
+        "label": "Cooldown",
+        "value": "22s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-ghost-of-christmas-yet-to-come",
+    "id": 3842681306,
+    "name": "Ghost of Christmas Yet To Come",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ghost_of_christmas_yet_to_come.webp",
+    "description": "Show an enemy hero a vision of their own death. Three of the four quarters of the map are marked. If they are standing in a marked quarter when the time runs out, they die. Until then they have reduced Bullet Resist and cannot heal while in a marked quarter. The marked quarters pulse on the minimap every 2s: red for them, green for you.",
+    "stats": [
+      {
+        "label": "Sprint Speed",
+        "value": "+4m"
+      },
+      {
+        "label": "Bonus Health",
+        "value": "+200"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "-20%"
+      },
+      {
+        "label": "Cast Range",
+        "value": "35m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "120s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-krampusnacht",
+    "id": 4054195768,
+    "name": "Krampusnacht",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/krampusnacht.webp",
+    "description": "Rattle the chains. Nearby enemies are Feared, running away from you, and have reduced Bullet Resist and Spirit Resist for a while after. While their resistances are reduced, you steal a portion of the Healing they receive.",
+    "stats": [
+      {
+        "label": "Debuff Resist",
+        "value": "+8%"
+      },
+      {
+        "label": "Fear Duration",
+        "value": "1.4s"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "-20%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "-20%"
+      },
+      {
+        "label": "Radius",
+        "value": "11m"
+      },
+      {
+        "label": "Resist Reduction Duration",
+        "value": "7s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "45s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-letter-to-santa",
+    "id": 2873104323,
+    "name": "Letter to Santa",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/letter_to_santa.webp",
+    "description": "Write a wish to Santa for any Legendary item. Some time after your letter is sent, it is replaced by the item you wished for.",
+    "stats": [],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-long-winters-nap",
+    "id": 380694629,
+    "name": "Long Winter's Nap",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/long_winters_nap.webp",
+    "description": "Fall asleep, taking reduced damage while you rest. When you wake up, Heal a portion of your max health and replenish your Stamina fully. If an enemy hero is nearby when you wake, all of your other cooldowns are reduced. Press the item again while asleep to snooze: you sleep longer and heal more when you wake up. You can snooze once per nap.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+450"
+      },
+      {
+        "label": "Damage Reduction",
+        "value": "65%"
+      },
+      {
+        "label": "Duration",
+        "value": "3s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "60s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-mistletoe",
+    "id": 1234648014,
+    "name": "Mistletoe",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/mistletoe.webp",
+    "description": "Bind yourself to an allied hero. While the two of you stay close, each of you is healed whenever the other gains health. While bound, each of you moves faster toward the other.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+250"
+      },
+      {
+        "label": "Health Regen",
+        "value": "+8"
+      },
+      {
+        "label": "Duration",
+        "value": "13s"
+      },
+      {
+        "label": "Cast Range",
+        "value": "20m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "85s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-popgun",
+    "id": 1941842657,
+    "name": "Popgun",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/popgun.webp",
+    "description": "Fire a cork blast in a cone. Enemies hit by the blast take Weapon Damage and are knocked back. Fire it at your feet to launch yourself into the air. Fire it while airborne to kick yourself back.",
+    "stats": [
+      {
+        "label": "Bullet Resist",
+        "value": "+14%"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+1m"
+      },
+      {
+        "label": "Gravity Scale",
+        "value": "-25%"
+      },
+      {
+        "label": "Cooldown",
+        "value": "4s"
+      },
+      {
+        "label": "Air Control",
+        "value": "+100%"
+      },
+      {
+        "label": "Air Acceleration",
+        "value": "+100%"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-santas-suit",
+    "id": 2606535388,
+    "name": "Santa's Suit",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/santas_suit.webp",
+    "description": "Become Chimney-proof: you are immune to Spirit Damage and resist enemy knockbacks, knock-ups, and pulls, but the heavy suit increases your gravity.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+375"
+      },
+      {
+        "label": "Gravity Scale",
+        "value": "+80%"
+      },
+      {
+        "label": "Cooldown",
+        "value": "25s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-second-helpings",
+    "id": 829663967,
+    "name": "Second Helpings",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "active": false,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/second_helpings.webp",
+    "description": "Killing an enemy hero, or damaging one moments before they die, seats you At the Table for a short time. Do it again while you are At the Table and you get a second helping: your ultimate's cooldown is cut, you gain permanent Spirit Power and you are healed for a portion of your max health. You then leave the table and Second Helpings goes on cooldown.",
+    "stats": [
+      {
+        "label": "Outgoing Healing",
+        "value": "+25%"
+      },
+      {
+        "label": "Cooldown",
+        "value": "45s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-shake-the-globe",
+    "id": 2090559952,
+    "name": "Shake The Globe",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/shake_the_globe.webp",
+    "description": "Shake the snow globe. Every hero on the map, friend and foe and you included, is tossed into the air and comes down somewhere nearby. Enemies take Spirit Damage when they land and have their Move Speed and dashes Slowed.",
+    "stats": [
+      {
+        "label": "Ability Range",
+        "value": "+20%"
+      },
+      {
+        "label": "Debuff Resist",
+        "value": "+20%"
+      },
+      {
+        "label": "Damage",
+        "value": "200"
+      },
+      {
+        "label": "Move Speed",
+        "value": "-40%"
+      },
+      {
+        "label": "Dash Distance",
+        "value": "-40%"
+      },
+      {
+        "label": "Duration",
+        "value": "3s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "95s"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+40%"
+      },
+      {
+        "label": "Buff Duration",
+        "value": "5s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-star-of-wonder",
+    "id": 3923763717,
+    "name": "Star of Wonder",
+    "slot": "spirit",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/star_of_wonder.webp",
+    "description": "Call down a pillar of starlight on an enemy hero. It follows them, dealing Spirit Damage to enemies inside it and Revealing them. If they die, the star moves on to the nearest enemy hero.",
+    "stats": [
+      {
+        "label": "Spirit Power",
+        "value": "+15"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "+12%"
+      },
+      {
+        "label": "Damage Per Second",
+        "value": "100"
+      },
+      {
+        "label": "Radius",
+        "value": "6m"
+      },
+      {
+        "label": "Duration",
+        "value": "10s"
+      },
+      {
+        "label": "Cast Range",
+        "value": "30m"
+      },
+      {
+        "label": "Cooldown",
+        "value": "22s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-to-all-a-good-night",
+    "id": 40510815,
+    "name": "To All A Good Night",
+    "slot": "weapon",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/to_all_a_good_night.webp",
+    "description": "Fill yourself and every nearby hero, friend or foe, with Holiday Cheer: they gain Fire Rate and Move Speed, and each of their abilities has part of its Ability Cooldown refunded.",
+    "stats": [
+      {
+        "label": "Bullet Resist",
+        "value": "+10%"
+      },
+      {
+        "label": "Fire Rate",
+        "value": "+60%"
+      },
+      {
+        "label": "Move Speed",
+        "value": "+5m"
+      },
+      {
+        "label": "Radius",
+        "value": "30m"
+      },
+      {
+        "label": "Duration",
+        "value": "7s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "75s"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "+50%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "+50%"
+      },
+      {
+        "label": "Sleep Duration",
+        "value": "3s"
+      }
+    ],
+    "components": [],
+    "event": true
+  },
+  {
+    "slug": "event-ugly-sweater",
+    "id": 4064595550,
+    "name": "Ugly Sweater",
+    "slot": "vitality",
+    "tier": 4,
+    "cost": 6400,
+    "active": true,
+    "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ugly_sweater.webp",
+    "description": "Flaunt the worst sweater in the Cursed Apple. Enemy heroes in range cannot look away from you and are forced to shoot. While it lasts you can only walk slowly and gain Bullet Resist and Spirit Resist.",
+    "stats": [
+      {
+        "label": "Bonus Health",
+        "value": "+500"
+      },
+      {
+        "label": "Bullet Resist",
+        "value": "65%"
+      },
+      {
+        "label": "Spirit Resist",
+        "value": "65%"
+      },
+      {
+        "label": "Radius",
+        "value": "15m"
+      },
+      {
+        "label": "Move Speed",
+        "value": "2mm/s"
+      },
+      {
+        "label": "Duration",
+        "value": "2.4s"
+      },
+      {
+        "label": "Cooldown",
+        "value": "70s"
+      }
+    ],
+    "components": [],
+    "event": true
+  }
+]

@@ -24,17 +24,17 @@ sources:
 
 | Trang bị | Giá | Nhánh trang bị | Lượng hồi máu nhận được | Cách kích hoạt |
 | --- | --- | --- | --- | --- |
-| Healbane | 1600 | Vitality | -35% trong 8 giây | gây sát thương Spirit |
-| Toxic Bullets | 3200 | Weapon | -40% | đạn tích hiệu ứng chảy máu (4 giây) |
-| Decay | 3200 | Spirit | -55% trong 12 giây | kích hoạt, tầm thi triển 20 m, hồi chiêu 30 giây |
-| Crippling Headshot | 6400 | Weapon | -40% trong 12 giây | bắn trúng đầu |
-| Inhibitor | 6400 | Vitality | -40% trong 5 giây | đạn tích dần, kèm giảm 30% sát thương của địch |
-| Spirit Burn | 6400 | Spirit | -70% trong 7 giây | gây 500 sát thương Spirit trong 5 giây; hồi chiêu riêng từng mục tiêu: 20 giây |
+| Healbane | 1.600 | Vitality | -35% trong 8 giây | gây sát thương Spirit |
+| Toxic Bullets | 3.200 | Weapon | -40% | đạn tích hiệu ứng chảy máu (4 giây) |
+| Decay | 3.200 | Spirit | -55% trong 12 giây | kích hoạt, tầm thi triển 20 m, hồi chiêu 30 giây |
+| Crippling Headshot | 6.400 | Weapon | -40% trong 12 giây | bắn trúng đầu |
+| Inhibitor | 6.400 | Vitality | -40% trong 5 giây | đạn tích dần, kèm giảm 30% sát thương của địch |
+| Spirit Burn | 6.400 | Spirit | -70% trong 7 giây | gây 500 sát thương Spirit trong 5 giây; hồi chiêu riêng từng mục tiêu: 20 giây |
 
 ## Ai nên mua cái nào (gợi ý)
 
 - **Tướng thiên về kỹ năng, đầu trận:** Healbane. Rẻ nhất, và bạn được hồi máu (170, tăng theo Boon) nếu tướng địch chết khi đang dính hiệu ứng.
-- **Tướng thiên về bắn súng:** Toxic Bullets. Còn rút máu theo phần trăm máu tối đa.
+- **Tướng thiên về bắn súng:** Toxic Bullets. Gây thêm hiệu ứng chảy máu theo phần trăm máu tối đa của mục tiêu.
 - **Một mục tiêu địch hồi máu mạnh:** Decay. Dùng khi mục tiêu bắt đầu hồi máu.
 - **Ngắm bắn chính xác, cuối trận:** Crippling Headshot, giảm cả kháng đạn và kháng Spirit của mục tiêu.
 - **Địch có chủ lực gây sát thương đang vượt trội và hồi máu mạnh:** Inhibitor.
@@ -46,11 +46,11 @@ Mua khi khả năng hồi máu quyết định kết quả giao tranh: đối th
 
 ## Cộng dồn
 
-- Các nguồn khác nhau nhân với nhau: hai hiệu ứng -40% thì địch còn 0.6 x 0.6 = 36% lượng hồi máu.
+- Theo wiki, các nguồn khác nhau kết hợp theo phép nhân: hai hiệu ứng giảm 40% lượng hồi máu thì mục tiêu còn nhận 0,6 × 0,6 = 36% lượng hồi máu ban đầu (tức giảm tổng cộng 64%).
 - Cùng một trang bị thì bản thứ hai không cộng thêm khi bản đầu còn tác dụng. Riêng Healbane là ngoại lệ: Healbane của nhiều người cộng dồn, hiệu quả giảm dần.
 - Vì vậy trong đội, mua các trang bị giảm hồi máu khác nhau thường lợi hơn mua trùng.
 
-Địch có thể đáp lại bằng Leech (6400), trang bị giảm tác dụng của hiệu ứng giảm hồi máu lên họ.
+Địch có thể khắc chế lại bằng Leech (6.400), trang bị giảm tác dụng của hiệu ứng giảm hồi máu lên họ.
 
 ## Mức độ chắc chắn
 

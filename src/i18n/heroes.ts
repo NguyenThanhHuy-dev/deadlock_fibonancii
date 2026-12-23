@@ -6,10 +6,12 @@ export const heroUi = {
     heroSearch: 'Hero, ability', itemSearch: 'Find items', anyLevel: 'Any level', anyPrice: 'Any price', clear: 'Clear filters', remove: 'Remove filter',
     emptyTitle: 'No results', emptyHint: 'Change or remove the filters above.', jumpAbilities: 'Jump to ability',
     jumpSections: 'On this page', noDescription: 'The source has no description.', brawl: 'Street Brawl only',
+    upgrades: 'Upgrades', point: 'AP', order: 'Suggested upgrade order', unlock: 'Unlock', eventItems: 'Event items', free: 'Free', eventNote: 'Temporary gifts from The Broker during the holiday event. They cost no souls and use their own slots. Names and descriptions come from the game files.', orderNote: 'Most used full order in standard and ranked. Matches:',
   },
   vi: {
     heroSearch: 'Tướng, kỹ năng', itemSearch: 'Tìm trang bị', anyLevel: 'Mọi độ khó', anyPrice: 'Mọi mức giá', clear: 'Xóa bộ lọc', remove: 'Bỏ bộ lọc',
     emptyTitle: 'Không có kết quả', emptyHint: 'Đổi hoặc bỏ bớt điều kiện lọc ở trên.', jumpAbilities: 'Đến phần kỹ năng',
-    jumpSections: 'Nội dung trang', noDescription: 'Chưa có mô tả từ nguồn.', brawl: 'Chỉ có ở Street Brawl',
+    jumpSections: 'Mục lục', noDescription: 'Chưa có mô tả từ nguồn.', brawl: 'Chỉ có ở Street Brawl',
+    upgrades: 'Nâng cấp', point: 'Điểm kỹ năng (AP)', order: 'Thứ tự nâng kỹ năng đề xuất', unlock: 'Mở khóa', eventItems: 'Trang bị sự kiện', free: 'Miễn phí', eventNote: 'Quà tạm thời từ The Broker trong sự kiện lễ. Không tốn Souls và nằm ở ô riêng. Tên và mô tả lấy từ file game.', orderNote: 'Thứ tự nâng đầy đủ được dùng nhiều nhất trong trận thường và xếp hạng. Số trận:',
   },
 } satisfies Record<Lang, Record<string, string>>;

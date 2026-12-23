@@ -41,6 +41,12 @@ const list = (l) => readdirSync(`src/content/${l}`).sort();
 assert.deepStrictEqual(list('vi'), list('en'), 'en and vi pages differ');
 
 // A key icon stripped from game text leaves a hole such as "press or Ability 3" or ". to target".
+// Every ability has three tiers, and an upgrade order (when present) unlocks and maxes all four.
+const read = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}.json`, import.meta.url)));
+assert.ok(read('heroes').every((h) => h.abilities.every((a) => a.upgrades.length === 3)), 'ability without 3 upgrades');
+for (const { order } of Object.values(read('hero-meta')))
+  if (order) assert.deepStrictEqual([...order.steps].sort(), [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4]);
+
 for (const f of ['heroes', 'items'])
   assert.doesNotMatch(readFileSync(`src/data/${f}.json`, 'utf8'), /[.>] (to|for) |\b[Pp]ress (or|to) |\bor to |charging, to |\.: |Move:|Draw:|\(\s*\)|a b i l i t y/, `${f}: a key hint is missing`);
 

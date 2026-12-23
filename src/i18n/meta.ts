@@ -20,8 +20,8 @@ export const metaUi = {
     lift: 'Lift', points: 'points',
   },
   vi: {
-    tiers: 'Xếp hạng tướng', patches: 'Bản cập nhật', mode: 'Chế độ', rank: 'Bậc xếp hạng',
-    standard: 'Tiêu chuẩn', ranked: 'Xếp hạng', street_brawl: 'Street Brawl',
+    tiers: 'Bảng xếp hạng tướng', patches: 'Bản cập nhật', mode: 'Chế độ', rank: 'Bậc xếp hạng',
+    standard: 'Thường', ranked: 'Xếp hạng', street_brawl: 'Street Brawl',
     all: 'Mọi bậc xếp hạng', low: 'Rank thấp', mid: 'Rank trung bình', high: 'Rank cao',
     source: 'Nguồn dữ liệu:', window: 'Trận đấu từ', to: 'đến', minMatches: 'Số trận tối thiểu mỗi tướng:',
     thresholds: 'Xếp bậc theo tỉ lệ thắng:', below: 'dưới',
@@ -34,7 +34,7 @@ export const metaUi = {
     metaNote: 'Gộp chế độ Thường và Xếp hạng. Tỉ lệ thắng là của tướng này.',
     against: 'Nên mua gì khi đối đầu {hero}', againstShort: 'Trang bị đối phó',
     againstCaveat: 'Đây là tương quan thống kê từ các trận thật, không phải bằng chứng trang bị khắc chế tướng này. Hãy đọc tác dụng của trang bị và xem có hợp với trận của bạn không.',
-    againstNote: 'Gộp chế độ Thường và Xếp hạng, tính mọi tướng mua. Mức chênh: tỉ lệ thắng của trang bị giữ được tốt hơn bao nhiêu khi đối đầu tướng này, so với các trang bị cùng giá.',
+    againstNote: 'Gộp trận Thường và Xếp hạng, tính mọi tướng mua trang bị. Mức chênh (Lift) cho biết tỉ lệ thắng của trang bị khi gặp tướng này tốt hơn bao nhiêu so với các trang bị cùng giá.',
     lift: 'Mức chênh', points: 'điểm %',
   },
 } satisfies Record<Lang, Record<string, string>>;

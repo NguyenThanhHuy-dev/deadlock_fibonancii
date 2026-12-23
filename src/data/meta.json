@@ -1,13 +1,13 @@
 {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "source": "https://api.deadlock-api.com",
   "game": {
-    "version": 6916,
-    "date": "2026-12-20"
+    "version": 6942,
+    "date": "2026-12-22"
   },
   "patch": {
-    "title": "Street Brawl Hotfix - 12-19-2026",
-    "date": "2026-12-20",
-    "link": "https://store.steampowered.com/news/app/1422450/view/448834719639929802"
+    "title": "The Broker Arrives for the Holidays...",
+    "date": "2026-12-22",
+    "link": "https://store.steampowered.com/news/app/1422450/view/675140507765047883"
   }
 }

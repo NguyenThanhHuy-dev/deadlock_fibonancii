@@ -13,13 +13,13 @@ export const buildsUi = {
     early: 'Early game', mid: 'Mid game', late: 'Late game', unnamed: 'Other items', none: 'No build data for this hero yet.',
   },
   vi: {
-    title: 'Build từ cộng đồng', source: 'Nguồn: danh sách build trong game, thông qua',
-    caveat: 'Lượt yêu thích cho biết người chơi đã lưu gì, không chứng minh build đó mạnh. Số yêu thích là tổng từ trước đến nay.',
+    title: 'Build cộng đồng', source: 'Nguồn: danh sách build trong game, thông qua',
+    caveat: 'Lượt yêu thích phản ánh build người chơi đã lưu, không chứng minh build mạnh. Số lượt được tính từ trước đến nay.',
     gap: 'Nguồn thường không có số yêu thích cho build mới cập nhật, nên có thể thiếu các build mới hơn.',
     age: 'Các build bên dưới được cập nhật lần cuối từ {from} đến {to}.',
-    picked: 'Các build được yêu thích nhất, cập nhật trong {days} ngày qua; ưu tiên bản tiếng Anh.',
-    common: 'Trang bị chủ chốt trong đa số build (tối đa 12 món, không tính nhóm tùy chọn)', by: 'của', favorites: 'Yêu thích', weekly: 'Tuần này', updated: 'Cập nhật', id: 'Mã build',
-    stale: 'Cũ hơn bản cập nhật mới nhất', otherLang: 'Không phải tiếng Anh', optional: 'tùy chọn', sell: 'bán sau',
+    picked: 'Các build có nhiều lượt yêu thích nhất, được cập nhật trong {days} ngày qua; ưu tiên build tiếng Anh.',
+    common: 'Trang bị chủ chốt xuất hiện trong phần lớn build này (tối đa 12 trang bị, không tính nhóm tùy chọn)', by: 'của', favorites: 'Yêu thích', weekly: 'Tuần này', updated: 'Cập nhật', id: 'Mã build',
+    stale: 'Cũ hơn bản cập nhật mới nhất', otherLang: 'Build không bằng tiếng Anh', optional: 'tùy chọn', sell: 'bán sau',
     early: 'Đầu trận', mid: 'Giữa trận', late: 'Cuối trận', unnamed: 'Trang bị khác', none: 'Chưa có dữ liệu build cho tướng này.',
   },
 } satisfies Record<Lang, Record<string, string>>;

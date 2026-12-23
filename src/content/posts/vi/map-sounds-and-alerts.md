@@ -43,10 +43,10 @@ Mỗi điều đều ghi mức bằng chứng: **chính thức** (patch notes c�
 ## Soul Urn: cảnh báo và hiển thị trên bản đồ: đúng một phần
 
 - Người ở gần nghe được Urn nói, và tiếng này đã được làm to hơn, xa hơn. **Chính thức** (2026-06-30, 2026-07-09). **Dữ liệu game:** cấu hình giọng của Urn vươn tới 3500 đơn vị (khoảng 89 m).
-- Urn nói mỗi 6 giây. **Chỉ có wiki.**
+- Urn phát lời thoại mỗi 6 giây. **Chính thức** (09/07/2026).
 - Chỉ cầm Urn thì không còn bị lộ. **Chính thức** (2026-06-30).
-- Khu vực quanh điểm giao làm lộ tướng, kể cả người cầm Urn. **Chính thức** (2026-05-22) và **dữ liệu game** (bán kính 20 m).
-- Soul Urn không được nhặt sẽ tự di chuyển sau 3 phút và theo dõi được trên bản đồ nhỏ. **Chỉ có wiki** (2026-12-06).
+- Bản 22/05/2026 từng có cơ chế làm lộ tướng ở điểm giao. Sau bản 30/06/2026, cơ chế làm lộ tướng trong vùng tranh chấp được mô tả riêng cho Unstable Rift; chưa xác minh liệu điểm giao Urn hiện tại vẫn còn hiệu ứng làm lộ tướng hay không.
+- Soul Urn không được nhặt sẽ tự di chuyển về điểm giao sau 3 phút. **Chính thức** (30/06/2026). Wiki (06/12/2026) cũng ghi có thể theo dõi trên bản đồ nhỏ; chưa thử trực tiếp khả năng hiển thị.
 - Thông tin mỗi đội nhìn thấy trên bản đồ nhỏ lúc Urn xuất hiện và được nhặt: **chưa kiểm chứng**.
 
 ## Biểu tượng tiếng bước chân: chưa kiểm chứng
