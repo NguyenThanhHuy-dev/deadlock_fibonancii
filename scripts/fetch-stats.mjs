@@ -59,7 +59,8 @@ async function get(path, params = {}) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(url, { signal: AbortSignal.timeout(120_000) });
     if (res.ok) return res.json();
-    if (res.status !== 429 || attempt === 4) throw new Error(`${path}${url.search}: HTTP ${res.status}`);
+    // 5xx: a cold query timing out at the gateway; a later try usually hits the cached answer.
+    if ((res.status !== 429 && res.status < 500) || attempt === 4) throw new Error(`${path}${url.search}: HTTP ${res.status}`);
     const wait = Number(res.headers.get('retry-after')) || 60;
     await sleep(Math.min(wait, 300) * 1000);
   }

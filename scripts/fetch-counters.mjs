@@ -47,7 +47,8 @@ async function get(params) {
     await sleep(1500);
     const res = await fetch(url, { signal: AbortSignal.timeout(120_000) });
     if (res.ok) return res.json();
-    if (res.status !== 429 || attempt === 4) throw new Error(`item-stats: HTTP ${res.status}`);
+    // 5xx: a cold query timing out at the gateway; a later try usually hits the cached answer.
+    if ((res.status !== 429 && res.status < 500) || attempt === 4) throw new Error(`item-stats: HTTP ${res.status}`);
     await sleep(Math.min(Number(res.headers.get('retry-after')) || 60, 300) * 1000);
   }
 }
