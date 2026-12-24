@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import GuideToc from '../../../components/GuideToc.astro';
 import { base } from '../../../components/nav';
-import { day, getPosts, repo } from '../../../components/posts';
+import { day, getPosts } from '../../../components/posts';
 import heroes from '../../../data/heroes.json';
 import items from '../../../data/items.json';
 import { langs, ui, type Lang } from '../../../i18n';
@@ -71,7 +71,6 @@ const path = `posts/${slug}/`;
           <ul>{data.sources.map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
         </section>
       )}
-      <p><a class="btn" href={`${repo}/edit/main/${post.filePath}`}>{p.edit}</a></p>
     </article>
   </div>
 </Base>
