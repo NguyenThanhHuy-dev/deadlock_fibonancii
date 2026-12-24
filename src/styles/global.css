@@ -202,6 +202,7 @@ th { background: var(--surface); }
 .stats dd { margin: 0; text-align: right; font-weight: 700; }
 .sources { font-size: var(--fs-meta); line-height: 1.5; color: var(--muted); }
 .sources h2 { color: var(--text); }
+.sources li a { display: inline-block; padding-block: 12px; vertical-align: top; } /* 44px touch target */
 .data-source summary:not(.top-link) { width: fit-content; font-size: var(--fs-meta); color: var(--muted); text-decoration: underline dotted; text-underline-offset: 4px; }
 .data-source p { margin: 0 0 var(--space-3); max-width: 70ch; }
 /* Each slot is a colour family, as in the game's shop: label, tile and shelf. */

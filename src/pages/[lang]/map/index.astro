@@ -95,7 +95,7 @@ const wiki = [
 
   <p class="sources">{t.intro} {t.midbossNote}</p>
   <h2>{t.sources}</h2>
-  <ul>
+  <ul class="sources">
     {wiki.map(([name, page]) => <li><a href={`https://deadlock.wiki/${page}`}>Deadlock Wiki: {name}</a></li>)}
     <li><a href={map.source}>deadlock-api.com: map</a></li>
   </ul>
