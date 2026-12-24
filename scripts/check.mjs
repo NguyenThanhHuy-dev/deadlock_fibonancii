@@ -59,6 +59,16 @@ for (const f of readdirSync('dist', { recursive: true }).filter((f) => f.endsWit
   }
 }
 
+const locs = [...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/[^/]+\/([^<]+)<\/loc>/g)].map((m) => m[1]);
+assert.ok(locs.length > 100, 'sitemap too small');
+for (const p of locs) {
+  const html = readFileSync(`dist/${p}index.html`, 'utf8');
+  assert.ok(html.includes(`<link rel="canonical" href="https://deadlockguide.pages.dev/${p}">`), `${p}: canonical`);
+  assert.match(html, /<meta name="description" content="[^"]+">/, `${p}: description`);
+  for (const [, alt] of html.matchAll(/<link rel="alternate" hreflang="\w+" href="https:\/\/[^/]+\/([^"]+)">/g))
+    assert.ok(locs.includes(alt), `${p}: hreflang to a missing page ${alt}`);
+}
+
 for (const lang of ['en', 'vi'])
   for (const { u } of JSON.parse(readFileSync(`dist/${lang}/search.json`, 'utf8')))
     assert.ok(existsSync(`dist/${u.slice(base.length).split('#')[0]}index.html`), `search: broken link ${u}`);

@@ -39,7 +39,7 @@ const toc = [
 ];
 const path = `posts/${slug}/`;
 ---
-<Base lang={lang} title={data.title} path={path} altPath={translated ? path : 'posts/'}>
+<Base lang={lang} title={data.title} description={data.summary} path={path} altPath={translated ? path : 'posts/'}>
   <div class:list={['layout', { 'has-toc': toc.length }]}>
     <header>
       <span class="badge">{p[data.topic]}</span>

@@ -20,8 +20,8 @@ import meta from '../data/meta.json';
 import { langs, ui, type Lang } from '../i18n';
 
 // altPath: where the language toggle goes when the other language has no page at `path`.
-interface Props { lang: Lang; title: string; path: string; altPath?: string }
-const { lang, title, path, altPath = path } = Astro.props;
+interface Props { lang: Lang; title: string; path: string; altPath?: string; description?: string }
+const { lang, title, path, altPath = path, description = ui[lang].tagline } = Astro.props;
 const t = ui[lang];
 const nav = navFor(lang);
 const section = path.split('/')[0];
@@ -30,6 +30,11 @@ const sectionPage = group?.pages.find((p) => p.key === section);
 const detail = path.split('/').filter(Boolean).length > 1;
 const current = (key: string) => (key === section ? (detail ? 'true' : 'page') : undefined);
 const home = `${base}/${lang}/`;
+const url = (l: Lang) => new URL(`${base}/${l}/${path}`, Astro.site).href;
+// Pages with the same path in both languages are translations of each other.
+// The 404 page shares the home path but must not claim to be it.
+const indexed = !Astro.url.pathname.includes('404');
+const alternates = indexed && altPath === path ? langs : [];
 ---
 <!doctype html>
 <html lang={lang}>
@@ -40,6 +45,9 @@ const home = `${base}/${lang}/`;
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
+    <meta name="description" content={description} />
+    {indexed && <link rel="canonical" href={url(lang)} />}
+    {alternates.map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
