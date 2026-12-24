@@ -16,6 +16,8 @@ const groups = ['area', 'structure', 'shop', 'camp', 'event'] as const;
 const all = entries.flatMap((e) => points[e.key]);
 // Distance to the closest other marker: a pin's hit area grows with zoom up to 44px without covering its neighbour.
 const near = ([x, y]: number[]) => Math.min(...all.filter(([a, b]) => a !== x || b !== y).map(([a, b]) => Math.hypot(a - x, b - y)));
+// Lane order in the API is not tied to a street, so match by the game's own lane color.
+const laneColors: Record<string, string> = { york: '#F1CC30', broadway: '#29b1cc', greenwich: '#59b247' };
 const checked = '2026-12-22';
 const wiki = [
   ['Cursed Apple (map)', 'Cursed_Apple'], ['Walker', 'Walker'], ['Mid-Boss', 'Midboss'], ['Soul Urn', 'Soul_Urn'],
@@ -40,6 +42,9 @@ const wiki = [
       <div class="viewport" id="viewport">
         <div class="map">
           <img src={map.image} alt={t.imageAlt} width="1024" height="1024" />
+          <svg class="lanes" viewBox="0 0 1000 1000" aria-hidden="true">
+            {map.lanes.map((l) => (<><path class="casing" d={l.d} /><path d={l.d} stroke={l.color} /></>))}
+          </svg>
           {entries.map((e, i) => points[e.key].map(([x, y], n) => (
             <button type="button" class={`pin ${e.group}`} style={`--x:${x};--y:${y};--near:${near([x, y]).toFixed(4)}`} data-key={e.key} data-from={e.from}
               aria-label={`${i + 1}. ${e.name}`} aria-controls="info" aria-pressed="false" title={e.name}
@@ -65,7 +70,9 @@ const wiki = [
       </div>
       <div class="legend">
         <h2 class="t-h3">{t.legend}</h2>
-        <ul>{groups.map((g) => <li><i class={g} aria-hidden="true"></i>{t[g]}</li>)}</ul>
+        <ul>{groups.map((g) => <li><i class={g} aria-hidden="true"></i>{t[g]}</li>)}
+          {entries.filter((e) => e.key in laneColors).map((e) => <li><i class="line" style={`background:${laneColors[e.key]}`} aria-hidden="true"></i><span lang="en">{e.name}</span></li>)}
+        </ul>
       </div>
     </aside>
   </div>
@@ -214,7 +221,9 @@ const wiki = [
   .viewport { aspect-ratio: 1; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-panel); background: #8b8578; }
   .map { position: relative; width: calc(var(--zoom, 1) * 100%); container-type: inline-size; }
   .map img { display: block; width: 100%; height: auto; }
-  .map.flip img { transform: rotate(180deg); }
+  .map.flip img, .map.flip .lanes { transform: rotate(180deg); }
+  .lanes { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-width: 7; stroke-linecap: round; pointer-events: none; }
+  .lanes .casing { stroke: var(--accent-ink); stroke-width: 12; }
   .pin { left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); }
   .flip .pin { left: calc((1 - var(--x)) * 100%); top: calc((1 - var(--y)) * 100%); }
   .faction { margin: var(--space-1) 0; text-align: center; font-size: var(--fs-ui); font-weight: 700; color: var(--accent); }
@@ -237,6 +246,7 @@ const wiki = [
   .legend li { display: flex; align-items: center; gap: var(--space-2); }
   .legend i { width: 16px; height: 16px; background: var(--pin); border-radius: 50%; }
   .legend i.area { border-radius: 3px; }
+  .legend i.line { height: 6px; border-radius: 3px; }
   .num { display: inline-block; min-width: 1.75em; padding: 0 var(--space-1); text-align: center; color: var(--accent-ink); background: var(--pin); border-radius: var(--radius-control); font-variant-numeric: tabular-nums; }
   .info { --pin: var(--accent); }
   .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: var(--space-3); padding: 0; list-style: none; }

@@ -67,6 +67,21 @@ const points = {
   sunkenPlaza: [[round(pit[0] + 0.035), pit[1]]],
 };
 
+// Lane ziplines as SVG paths in a 1000x1000 minimap box: cubic Beziers, P2 = outgoing and P1 = incoming handle offsets.
+const lanes = map.zipline_paths.map((z) => {
+  const at = (i, handle) => {
+    const [x, y] = [0, 1].map((a) => z.origin[a] + z.P0_points[i][a] + (handle?.[i][a] ?? 0));
+    return [x + map.radius, map.radius - y].map((n) => Math.round((n / (2 * map.radius)) * 10000) / 10).join(' ');
+  };
+  const curves = z.P0_points.slice(1).map((_, i) => `C${at(i, z.P2_points)} ${at(i + 1, z.P1_points)} ${at(i + 1)}`);
+  return { color: z.color, d: `M${at(0)}${curves.join('')}` };
+});
+assert.equal(lanes.length, 3, 'lane count');
+for (const l of lanes) {
+  assert.match(l.color, /^#[0-9a-f]{6}$/i, 'bad lane color');
+  assert.match(l.d, /^M[-\d. ]+(C[-\d. ]+)+$/, 'bad lane path');
+}
+
 // Refuse to replace good data with a broken response.
 const image = imageUrl(map.images?.minimap);
 assert.ok(image, 'bad map image URL');
@@ -77,7 +92,7 @@ for (const [key, list] of Object.entries(points)) {
 for (const [key, min] of Object.entries({ sideShop: 6, secretShop: 2, teleporter: 4, easyCamp: 2, mediumCamp: 10, hardCamp: 5, sinner: 5, bridgeBuff: 2, soulUrn: 2, rift: 2 }))
   assert.ok(points[key].length >= min, `only ${points[key].length} ${key}`);
 
-const data = { fetched: new Date().toISOString().slice(0, 10), source: `${SOURCE}/v1/assets/map`, image, points };
+const data = { fetched: new Date().toISOString().slice(0, 10), source: `${SOURCE}/v1/assets/map`, image, points, lanes };
 await writeFile(new URL('map.json.tmp', OUT), JSON.stringify(data) + '\n');
 await rename(new URL('map.json.tmp', OUT), OUT);
 console.log(`${Object.keys(points).length} entries, ${Object.values(points).flat().length} pins`);
