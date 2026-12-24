@@ -40,7 +40,8 @@ const toc = [
 const path = `posts/${slug}/`;
 ---
 <Base lang={lang} title={data.title} description={data.summary} path={path} altPath={translated ? path : 'posts/'}
-  article={{ datePublished: day(data.date), dateModified: day(data.updated ?? data.date), author: { '@type': 'Person', name: data.author } }}>
+  article={{ datePublished: `${day(data.date)}T00:00:00+07:00`, dateModified: `${day(data.updated ?? data.date)}T00:00:00+07:00`,
+    author: data.author === 'Deadlock Guide' ? { '@type': 'Organization', name: data.author, url: Astro.site!.href } : { '@type': 'Person', name: data.author } }}>
   <div class:list={['layout', { 'has-toc': toc.length }]}>
     <header>
       <span class="badge">{p[data.topic]}</span>

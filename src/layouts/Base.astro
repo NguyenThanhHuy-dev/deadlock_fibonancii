@@ -12,6 +12,14 @@ import '@fontsource/be-vietnam-pro/latin-700.css';
 import '@fontsource/be-vietnam-pro/latin-ext-700.css';
 import '@fontsource/be-vietnam-pro/vietnamese-700.css';
 import '../styles/global.css';
+import latin400 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-400-normal.woff2?url';
+import latin500 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-500-normal.woff2?url';
+import latin600 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-600-normal.woff2?url';
+import latin700 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-700-normal.woff2?url';
+import vietnamese400 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-400-normal.woff2?url';
+import vietnamese500 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-500-normal.woff2?url';
+import vietnamese600 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-600-normal.woff2?url';
+import vietnamese700 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-700-normal.woff2?url';
 import Icon from '../components/Icon.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import SearchBox from '../components/SearchBox.astro';
@@ -29,6 +37,8 @@ const seo = Astro.props.seo ?? seoText[lang][path];
 const description = seo?.description ?? Astro.props.description ?? t.tagline;
 const pageTitle = seo?.title ?? `${title} · ${t.siteName}`;
 const nav = navFor(lang);
+// Fonts start loading with the HTML, so the swap does not re-wrap text after the first paint.
+const fonts = [latin400, latin500, latin600, latin700, ...(lang === 'vi' ? [vietnamese400, vietnamese500, vietnamese600, vietnamese700] : [])];
 const section = path.split('/')[0];
 const group = nav.find((g) => g.pages.some((p) => p.key === section));
 const sectionPage = group?.pages.find((p) => p.key === section);
@@ -59,6 +69,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#14120f" />
+    {fonts.map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <title>{pageTitle}</title>

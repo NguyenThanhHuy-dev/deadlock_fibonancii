@@ -1,3 +1,7 @@
+/* Be Vietnam Pro is about 10% wider than Arial or Roboto. A widened local face wraps text the
+   same way, so lines do not move when the web font arrives. */
+@font-face { font-family: "Be Vietnam Fallback"; font-weight: 100 500; size-adjust: 111.5%; src: local("Arial"), local("Liberation Sans"), local("Roboto"), local("Helvetica"); }
+@font-face { font-family: "Be Vietnam Fallback"; font-weight: 600 900; size-adjust: 108%; src: local("Arial Bold"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Helvetica Bold"); }
 /* Tokens from the design handoff. See docs/UI.md before adding rules. */
 :root {
   color-scheme: dark;
@@ -17,7 +21,7 @@
   --panel: var(--surface);
   --line: var(--border);
 
-  --font: "Be Vietnam Pro", system-ui, "Segoe UI", "Noto Sans", Arial, sans-serif;
+  --font: "Be Vietnam Pro", "Be Vietnam Fallback", system-ui, "Segoe UI", "Noto Sans", Arial, sans-serif;
   --fs-h1: 1.75rem;
   --fs-h2: 1.375rem;
   --fs-h3: 1.125rem;

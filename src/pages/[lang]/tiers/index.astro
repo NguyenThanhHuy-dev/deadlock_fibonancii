@@ -37,6 +37,8 @@ const pct = (v: number) => percent(lang, v);
     <fieldset><legend>{t.mode}</legend>{modes.map((m) => <button type="button" class="btn" data-mode={m}>{t[m]}</button>)}</fieldset>
     <fieldset><legend>{t.rank}</legend>{ranks.map((r) => <button type="button" class="btn" data-rank={r}>{t[r]}</button>)}</fieldset>
   </form>
+  <!-- Shown before first paint: unhiding it from the module script below pushed the list down. -->
+  <script is:inline>document.getElementById('bracket').hidden = false;</script>
   <p role="status" class="sr-only" id="shown"></p>
   <p id="nodata" hidden={brackets.length > 0}>{t.noData}</p>
   {brackets.map((b) => {
@@ -113,7 +115,6 @@ const pct = (v: number) => percent(lang, v);
     url.hash = '';
     history.replaceState(null, '', url);
   });
-  form.hidden = false;
   apply();
 </script>
 
