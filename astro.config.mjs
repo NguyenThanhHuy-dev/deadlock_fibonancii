@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import { writeFile } from 'node:fs/promises';
 import safeMarkdown from './scripts/safe-markdown.mjs';
+import { localImages, localImagesPlugin } from './scripts/local-images.mjs';
 
 const site = 'https://deadlockguide.pages.dev';
 const sitemap = {
@@ -16,6 +17,7 @@ const sitemap = {
 
 export default defineConfig({
   site,
-  integrations: [sitemap],
+  integrations: [sitemap, localImages],
+  vite: { plugins: [localImagesPlugin] },
   markdown: { remarkPlugins: [safeMarkdown] },
 });

@@ -55,7 +55,8 @@ const config = { lang, root: `${base}/${lang}/`, t, heroes: byId(heroes), items:
     return node;
   }
   const image = (url: unknown, size: number, alt = '') => {
-    const src = httpsUrl(url);
+    // Hero and item images are served by this site (scripts/local-images.mjs).
+    const src = typeof url === 'string' && url.startsWith('/_astro/') ? url : httpsUrl(url);
     return src ? el('img', { src, alt, title: alt, width: String(size), height: String(size), loading: 'lazy', referrerpolicy: 'no-referrer' }) : el('span', {}, alt);
   };
   const link = (query: string, ...children: (Node | string)[]) => el('a', { href: query, 'data-go': '' }, ...children);
