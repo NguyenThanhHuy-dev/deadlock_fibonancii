@@ -62,7 +62,7 @@
           "matches": 697983,
           "winRate": 0.53,
           "pickRate": 0.28,
-          "tier": "A"
+          "tier": "S"
         },
         {
           "slug": "dynamo",
@@ -692,7 +692,7 @@
           "matches": 107935,
           "winRate": 0.53,
           "pickRate": 0.41,
-          "tier": "A"
+          "tier": "S"
         },
         {
           "slug": "lady-geist",
@@ -1385,7 +1385,7 @@
           "matches": 41008,
           "winRate": 0.51,
           "pickRate": 0.533,
-          "tier": "B"
+          "tier": "A"
         },
         {
           "slug": "lady-geist",

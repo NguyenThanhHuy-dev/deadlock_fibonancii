@@ -1,10 +1,14 @@
 ---
 import meta from '../data/meta.json';
-import { ui, type Lang } from '../i18n';
+import { date, ui, type Lang } from '../i18n';
 
-const t = ui[Astro.props.lang as Lang];
+const lang = Astro.props.lang as Lang;
+const t = ui[lang];
 ---
-<p class="sources data-source">
-  <strong>{t.gameVersion} {meta.game.version}</strong> (<time datetime={meta.game.date}>{meta.game.date}</time>). {t.latestPatch} <a href={meta.patch.link} lang="en">{meta.patch.title}</a> (<time datetime={meta.patch.date}>{meta.patch.date}</time>).<br />
-  {t.dataSource} <a href={meta.source}>api.deadlock-api.com</a>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.
-</p>
+<details class="data-source">
+  <summary>{t.gameVersion} {meta.game.version}, {t.data} {date(lang, meta.fetched)}</summary>
+  <p class="sources">
+    <strong>{t.gameVersion} {meta.game.version}</strong> (<time datetime={meta.game.date}>{date(lang, meta.game.date)}</time>). {t.latestPatch} <a href={meta.patch.link} lang="en">{meta.patch.title}</a> (<time datetime={meta.patch.date}>{date(lang, meta.patch.date)}</time>).
+    {t.dataSource} <a href={meta.source}>api.deadlock-api.com</a>. {t.fetched} <time datetime={meta.fetched}>{date(lang, meta.fetched)}</time>.
+  </p>
+</details>

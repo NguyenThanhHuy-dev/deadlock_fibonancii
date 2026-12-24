@@ -1,0 +1,13 @@
+---
+import { base } from './nav';
+import type { Lang } from '../i18n';
+
+// `hue` is measured from the portrait at build time (scripts/local-images.mjs); dev falls back to blue.
+interface Props { lang: Lang; hero: { slug: string; name: string; image: string; hue?: number }; note?: string; eager?: boolean; class?: string }
+const { lang, hero, note, eager = false, class: extra } = Astro.props;
+---
+<a class:list={['poster', extra]} href={`${base}/${lang}/heroes/${hero.slug}/`} style={hero.hue === undefined ? undefined : `--hue:${hero.hue}`}>
+  <img src={hero.image} alt="" width="280" height="380" loading={eager ? 'eager' : 'lazy'} />
+  <strong lang="en">{hero.name}</strong>
+  {note && <span class="note">{note}</span>}
+</a>

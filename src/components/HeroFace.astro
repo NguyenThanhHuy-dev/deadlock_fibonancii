@@ -1,0 +1,12 @@
+---
+import { base } from './nav';
+import type { Lang } from '../i18n';
+
+interface Props { lang: Lang; hero: { slug: string; name: string; icon: string }; value: string; title?: string }
+const { lang, hero, value, title } = Astro.props;
+---
+<a class="face" href={`${base}/${lang}/heroes/${hero.slug}/`} title={title}>
+  <img src={hero.icon} alt="" width="128" height="128" loading="lazy" />
+  <span lang="en">{hero.name}</span>
+  <strong>{value}</strong>
+</a>

@@ -9,10 +9,4 @@ const shown = translate(lang, text);
 <p class="text" lang={shown === text ? 'en' : 'vi'}>{shown}</p>
 {lang === 'vi' && (shown === text
   ? <p class="t-meta">Chưa có bản dịch cho nội dung mới này.</p>
-  : <details><summary class="t-meta">Câu gốc (English)</summary><p class="t-meta" lang="en">{text}</p></details>)}
-
-<style>
-  summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; }
-  summary::before { content: '▸'; margin-right: var(--space-2); }
-  details[open] summary::before { content: '▾'; }
-</style>
+  : <details class="original"><summary class="t-meta">Câu gốc (English)</summary><p class="t-meta" lang="en">{text}</p></details>)}

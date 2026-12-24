@@ -19,3 +19,15 @@ export function navFor(lang: Lang) {
     })),
   }));
 }
+
+/** Top bar order: what players look up mid-match comes first. The first four are also the phone's bottom bar. */
+export function topNav(lang: Lang) {
+  const t = ui[lang];
+  const all = new Map<string, ReturnType<typeof navFor>[number]['pages'][number]>(navFor(lang).flatMap((g) => g.pages).map((p) => [p.key, p]));
+  const link = (key: string, label = all.get(key)!.label) => ({ ...all.get(key)!, label, pages: undefined });
+  return [
+    link('heroes'), link('items'), link('tiers'), link('map'), link('timings'),
+    { key: 'guides', label: t.guides, href: '', icon: 'book', pages: ['basics', 'macro', 'posts'].map((k) => all.get(k)!) },
+    link('patches'), link('tracker', t.players),
+  ];
+}

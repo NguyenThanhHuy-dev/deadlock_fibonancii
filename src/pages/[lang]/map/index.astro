@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import map from '../../../data/map.json';
 import meta from '../../../data/meta.json';
-import { langs, ui, type Lang } from '../../../i18n';
+import { date, langs, ui, type Lang } from '../../../i18n';
 import { entries, mapUi, times } from '../../../i18n/map';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
@@ -12,7 +12,9 @@ const lang = Astro.params.lang as Lang;
 const t = mapUi[lang];
 const points: Record<string, number[][]> = map.points;
 const clock = (m: number) => `${m}:00`;
-const groups = ['area', 'structure', 'shop', 'camp', 'event'] as const;
+const layers = ['structure', 'shop', 'event', 'camp', 'area'] as const;
+const shown = ['structure', 'shop', 'event']; // camps and districts would crowd the first view
+const off = new Set(entries.filter((e) => !shown.includes(e.group)).map((e) => e.key));
 const all = entries.flatMap((e) => points[e.key]);
 // Distance to the closest other marker: a pin's hit area grows with zoom up to 44px without covering its neighbour.
 const near = ([x, y]: number[]) => Math.min(...all.filter(([a, b]) => a !== x || b !== y).map(([a, b]) => Math.hypot(a - x, b - y)));
@@ -27,14 +29,12 @@ const wiki = [
 <Base lang={lang} title={t.title} path="map/">
   <h1>{t.title}</h1>
   {meta.patch.date > checked && <p role="note"><strong>{ui[lang].outdated}</strong></p>}
-  <DataSource lang={lang} />
-  <p>{t.intro}</p>
-
-  <div class="times" role="group" aria-label={t.timeFilter}>
-    <span>{t.timeFilter}</span>
-    {times.map((m) => <button type="button" class="btn" data-time={m} aria-pressed={String(m === times.at(-1))}>{clock(m)}</button>)}
+  <div class="times">
+    <div class="seg" role="group" aria-label={t.timeFilter}>
+      {times.map((m) => <button type="button" data-time={m} aria-pressed={String(m === times.at(-1))}>{clock(m)}</button>)}
+    </div>
   </div>
-  <p role="status" class="t-meta">{t.timeNote} <span id="now">{clock(times.at(-1)!)}</span></p>
+  <p role="status" class="sr-only">{t.timeNote} <span id="now">{clock(times.at(-1)!)}</span></p>
 
   <div class="layout">
     <div class="main">
@@ -45,44 +45,45 @@ const wiki = [
           <svg class="lanes" viewBox="0 0 1000 1000" aria-hidden="true">
             {map.lanes.map((l) => (<><path class="casing" d={l.d} /><path d={l.d} stroke={l.color} /></>))}
           </svg>
-          {entries.map((e, i) => points[e.key].map(([x, y], n) => (
-            <button type="button" class={`pin ${e.group}`} style={`--x:${x};--y:${y};--near:${near([x, y]).toFixed(4)}`} data-key={e.key} data-from={e.from}
-              aria-label={`${i + 1}. ${e.name}`} aria-controls="info" aria-pressed="false" title={e.name}
-              tabindex={n ? -1 : undefined} aria-hidden={n ? 'true' : undefined}><span>{i + 1}</span></button>
+          {entries.map((e) => points[e.key].map(([x, y], n) => (
+            <button type="button" class={`pin ${e.group}`} style={`--x:${x};--y:${y};--near:${near([x, y]).toFixed(4)}`} data-key={e.key} data-group={e.group} data-from={e.from} hidden={off.has(e.key)}
+              aria-label={e.name} aria-controls="info" aria-pressed="false" title={e.name}
+              tabindex={n ? -1 : undefined} aria-hidden={n ? 'true' : undefined}><span aria-hidden="true">{e.mark}</span></button>
           )))}
         </div>
       </div>
       <p class="faction" id="bottom" lang="en">▼ The Hidden King</p>
-      <button type="button" class="btn flip-button" id="flip" aria-pressed="false">⇅ {t.flip}</button>
-      <div class="zoom" role="group" aria-label={t.zoom}>
-        <button type="button" class="btn" id="out" aria-label={t.zoomOut}>−</button>
-        <output id="level" class="t-ui">100%</output>
-        <button type="button" class="btn" id="in" aria-label={t.zoomIn}>+</button>
-        <a class="btn" href="#list">{t.toList}</a>
+      <div class="controls">
+        <button type="button" class="btn" id="flip" aria-pressed="false">⇅ {t.flip}</button>
+        <div class="zoom" role="group" aria-label={t.zoom}>
+          <button type="button" class="btn" id="out" aria-label={t.zoomOut}>−</button>
+          <output id="level" class="t-ui">100%</output>
+          <button type="button" class="btn" id="in" aria-label={t.zoomIn}>+</button>
+        </div>
       </div>
     </div>
 
     <aside class="side">
+      <div class="layers" role="group" aria-label={t.legend}>
+        {layers.map((g) => <button type="button" class={g} data-layer={g} aria-pressed={String(shown.includes(g))}>{t[g]}</button>)}
+      </div>
       <p id="hint" class="hint">{t.pickHint}</p>
       <div id="info" class="info" aria-live="polite" hidden>
         <div></div>
         <button type="button" class="btn" id="close">{t.close}</button>
       </div>
-      <div class="legend">
-        <h2 class="t-h3">{t.legend}</h2>
-        <ul>{groups.map((g) => <li><i class={g} aria-hidden="true"></i>{t[g]}</li>)}
-          {entries.filter((e) => e.key in laneColors).map((e) => <li><i class="line" style={`background:${laneColors[e.key]}`} aria-hidden="true"></i><span lang="en">{e.name}</span></li>)}
-        </ul>
-      </div>
+      <ul class="lane-key">
+        {entries.filter((e) => e.key in laneColors).map((e) => <li><i style={`background:${laneColors[e.key]}`} aria-hidden="true"></i><span lang="en">{e.name}</span></li>)}
+      </ul>
     </aside>
   </div>
 
   <h2 id="list">{t.list}</h2>
   <ol class="list">
-    {entries.map((e, i) => (
+    {entries.map((e) => (
       <li id={e.key} class={e.group} data-from={e.from}>
         <div class="entry">
-          <h3><span class="num">{i + 1}</span> <span lang="en">{e.name}</span></h3>
+          <h3><span class="num" aria-hidden="true">{e.mark}</span> <span lang="en">{e.name}</span></h3>
           <p>{e[lang]}</p>
           {e.time && <p><strong>{e.time[lang]}</strong></p>}
           <p class="later" hidden>{t.notYet} {clock(e.from)}</p>
@@ -92,13 +93,14 @@ const wiki = [
     ))}
   </ol>
 
-  <p class="sources">{t.midbossNote}</p>
+  <p class="sources">{t.intro} {t.midbossNote}</p>
   <h2>{t.sources}</h2>
   <ul>
     {wiki.map(([name, page]) => <li><a href={`https://deadlock.wiki/${page}`}>Deadlock Wiki: {name}</a></li>)}
     <li><a href={map.source}>deadlock-api.com: map</a></li>
   </ul>
-  <p class="sources">{t.checked} <time datetime={checked}>{checked}</time>. {t.snapshot} <time datetime={map.fetched}>{map.fetched}</time>.</p>
+  <p class="sources">{t.checked} <time datetime={checked}>{date(lang, checked)}</time>. {t.snapshot} <time datetime={map.fetched}>{date(lang, map.fetched)}</time>.</p>
+  <DataSource lang={lang} />
 </Base>
 
 <script>
@@ -106,6 +108,8 @@ const wiki = [
   const info = document.getElementById('info')!;
   const viewport = document.getElementById('viewport')!;
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-time]')];
+  const layers = [...document.querySelectorAll<HTMLButtonElement>('[data-layer]')];
+  let now = 0;
   let opener: HTMLButtonElement | undefined;
   let selected: string | undefined;
 
@@ -138,22 +142,33 @@ const wiki = [
   document.getElementById('close')!.addEventListener('click', close);
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !info.hidden && !document.querySelector('dialog[open]')) close(); });
 
+  // A pin shows once its time has come and its layer is on.
+  function draw() {
+    const on = layers.filter((b) => b.getAttribute('aria-pressed') === 'true').map((b) => b.dataset.layer);
+    for (const pin of pins) pin.hidden = Number(pin.dataset.from) > now || !on.includes(pin.dataset.group);
+    show(pins.some((p) => !p.hidden && p.dataset.key === selected) ? selected : undefined);
+  }
+  const reveal = (group?: string) => layers.find((b) => b.dataset.layer === group)?.setAttribute('aria-pressed', 'true');
+  for (const button of layers) button.addEventListener('click', () => {
+    button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+    draw();
+  });
+
   function setTime(button: HTMLButtonElement) {
-    const now = Number(button.dataset.time);
+    now = Number(button.dataset.time);
     for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
-    for (const pin of pins) pin.hidden = Number(pin.dataset.from) > now;
     for (const li of document.querySelectorAll<HTMLElement>('.list li')) {
       const later = Number(li.dataset.from) > now;
       li.querySelector<HTMLElement>('.later')!.hidden = !later;
       li.querySelector<HTMLElement>('.locate')!.hidden = later;
     }
     document.getElementById('now')!.textContent = `${now}:00`;
-    show(pins.some((p) => !p.hidden && p.dataset.key === selected) ? selected : undefined);
+    draw();
   }
   for (const button of buttons) button.addEventListener('click', () => setTime(button));
 
   const levels = [1, 1.5, 2, 3, 4];
-  let level = matchMedia('(min-width: 48rem)').matches ? 0 : 2; // phones start at 200% so pins separate
+  let level = 0;
   function zoom(next: number) {
     const before = viewport.scrollWidth;
     const centre = [viewport.scrollLeft, viewport.scrollTop].map((v) => (v + viewport.clientWidth / 2) / before);
@@ -172,7 +187,9 @@ const wiki = [
   for (const button of document.querySelectorAll<HTMLButtonElement>('.locate')) button.addEventListener('click', () => {
     const pin = pins.find((p) => p.dataset.key === button.dataset.key)!;
     opener = pin;
-    show(button.dataset.key);
+    reveal(pin.dataset.group);
+    selected = button.dataset.key;
+    draw();
     viewport.scrollIntoView({ block: 'start' });
     pin.focus({ preventScroll: true });
     viewport.scrollLeft = pin.offsetLeft - viewport.clientWidth / 2;
@@ -200,25 +217,29 @@ const wiki = [
   const query = new URLSearchParams(location.search);
   turn(query.get('side') === 'mother');
   const wanted = query.get('p') ?? undefined;
-  selected = pins.some((p) => p.dataset.key === wanted) ? wanted : undefined;
+  const target = pins.find((p) => p.dataset.key === wanted);
+  selected = target?.dataset.key;
+  reveal(target?.dataset.group);
   setTime(buttons.find((b) => b.dataset.time === query.get('t')) ?? buttons.at(-1)!);
 </script>
 
 <style is:global>
-  .area { --pin: #ece6da; }
-  .structure { --pin: #e8b25c; }
-  .shop { --pin: #6fc36a; }
-  .camp { --pin: #f08a7a; }
-  .event { --pin: #b58cf0; }
+  .area { --pin: var(--text); }
+  .structure { --pin: var(--accent); }
+  .shop { --pin: var(--vitality); }
+  .camp { --pin: var(--danger); }
+  .event { --pin: var(--spirit); }
 </style>
 
 <style>
-  .times { position: sticky; top: var(--header-h); z-index: 10; display: flex; align-items: center; gap: var(--space-1); padding-block: var(--space-1); background: var(--bg); }
-  .times span { font-size: var(--fs-ui); line-height: 1.45; }
-  .times .btn { flex: 1; font-variant-numeric: tabular-nums; }
-  @media (max-width: 47.99rem) { .times span { display: none; } }
+  .times { position: sticky; top: var(--header-h); z-index: 10; padding-block: var(--space-1); background: var(--bg); font-variant-numeric: tabular-nums; }
   #list, .viewport { scroll-margin-top: 56px; } /* html scroll-padding already covers the header; this clears the time bar */
-  .viewport { aspect-ratio: 1; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-panel); background: #8b8578; }
+  .viewport { aspect-ratio: 1; overflow: auto; box-sizing: content-box; border: solid; border-width: 5px 0; border-color: var(--mother) transparent var(--accent); border-radius: var(--radius-panel); background: #4c5d7e; }
+  /* Each base's edge has its patron's colour. */
+  .main { --mother: #8fccf5; }
+  .main:has(.flip) .viewport { border-color: var(--accent) transparent var(--mother); }
+  #top, .main:has(.flip) #bottom { color: var(--mother); }
+  #bottom, .main:has(.flip) #top { color: var(--accent); }
   .map { position: relative; width: calc(var(--zoom, 1) * 100%); container-type: inline-size; }
   .map img { display: block; width: 100%; height: auto; }
   .map.flip img, .map.flip .lanes { transform: rotate(180deg); }
@@ -226,27 +247,34 @@ const wiki = [
   .lanes .casing { stroke: var(--accent-ink); stroke-width: 12; }
   .pin { left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); }
   .flip .pin { left: calc((1 - var(--x)) * 100%); top: calc((1 - var(--y)) * 100%); }
-  .faction { margin: var(--space-1) 0; text-align: center; font-size: var(--fs-ui); font-weight: 700; color: var(--accent); }
-  .flip-button { width: 100%; }
+  .faction { margin: var(--space-1) 0; text-align: center; font-size: var(--fs-ui); font-weight: 700; }
   .pin { --size: clamp(24px, calc(var(--near) * 100cqw), 44px); position: absolute; display: grid; place-items: center; width: var(--size); height: var(--size); transform: translate(-50%, -50%); padding: 0; background: none; border: 0; border-radius: 50%; cursor: pointer; }
   .pin span { display: grid; place-items: center; width: clamp(22px, 100%, 30px); aspect-ratio: 1; font: 700 var(--fs-meta)/1 var(--font); color: var(--accent-ink); background: var(--pin); border: 2px solid var(--accent-ink); border-radius: 50%; }
-  .pin.area span { border-radius: 4px; }
-  .pin:hover, .pin:focus-visible, .pin[aria-pressed='true'] { z-index: 1; }
+  .pin[hidden] { display: none; }
+  /* A shop stands right beside its Guardian: keep the Guardian's letter readable. */
+  .pin.structure { z-index: 1; }
+  @media (max-width: 47.99rem) { .pin span { width: clamp(18px, 80%, 30px); border-width: 1px; font-size: .75rem; } }
+  .pin.structure span { border-radius: 4px; }
+  .pin.shop span { border-radius: 50% 50% 4px 4px; }
+  .pin.area span { width: auto; min-width: 26px; height: 22px; padding-inline: 3px; aspect-ratio: auto; border-radius: 11px; }
+  .pin:hover, .pin:focus-visible, .pin[aria-pressed='true'] { z-index: 2; }
   .pin:hover span, .pin:focus-visible span, .pin[aria-pressed='true'] span { outline: 3px solid #fff; box-shadow: 0 0 0 6px var(--accent-ink); }
-  .zoom { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-2); }
-  .zoom output { min-width: 3.5rem; text-align: center; font-variant-numeric: tabular-nums; }
-  .zoom a { margin-left: auto; }
+  .controls, .zoom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }
+  .controls { margin-top: var(--space-2); }
+  .zoom output { min-width: 3rem; text-align: center; font-variant-numeric: tabular-nums; }
+  .layers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .layers button { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 var(--space-3); font: 400 var(--fs-ui)/1.45 var(--font); color: var(--muted); background: none; border: 1px solid var(--border); border-radius: var(--radius-control); cursor: pointer; }
+  .layers button::before { content: ''; width: 16px; height: 16px; border: 2px solid var(--pin); border-radius: 4px; }
+  .layers [aria-pressed='true'] { color: var(--text); background: var(--surface); border-color: var(--muted); }
+  .layers [aria-pressed='true']::before { background: var(--pin); }
   .btn:disabled { opacity: .5; cursor: default; }
   .side { display: grid; gap: var(--space-3); align-content: start; margin-top: var(--space-3); }
-  .hint, .info, .legend { margin: 0; padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); }
+  .hint, .info { margin: 0; padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-panel); }
   .info { border-color: var(--accent); scroll-margin-top: 56px; }
   .info h3 { margin-top: 0; }
-  .legend h2 { margin: 0 0 var(--space-2); }
-  .legend ul { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: 0; padding: 0; list-style: none; font-size: var(--fs-ui); line-height: 1.45; }
-  .legend li { display: flex; align-items: center; gap: var(--space-2); }
-  .legend i { width: 16px; height: 16px; background: var(--pin); border-radius: 50%; }
-  .legend i.area { border-radius: 3px; }
-  .legend i.line { height: 6px; border-radius: 3px; }
+  .lane-key { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin: 0; padding: 0; list-style: none; font-size: var(--fs-meta); }
+  .lane-key li { display: flex; align-items: center; gap: var(--space-2); }
+  .lane-key i { width: 16px; height: 6px; border-radius: 3px; }
   .num { display: inline-block; min-width: 1.75em; padding: 0 var(--space-1); text-align: center; color: var(--accent-ink); background: var(--pin); border-radius: var(--radius-control); font-variant-numeric: tabular-nums; }
   .info { --pin: var(--accent); }
   .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: var(--space-3); padding: 0; list-style: none; }
@@ -255,7 +283,7 @@ const wiki = [
   .list p, .info p { margin: var(--space-2) 0; }
   .later { color: var(--muted); }
   @media (min-width: 62rem) {
-    .layout { display: grid; grid-template-columns: minmax(0, min(47.5rem, 100dvh - var(--header-h) - 130px)) minmax(16rem, 1fr); gap: var(--space-6); align-items: start; }
+    .layout { display: grid; grid-template-columns: minmax(0, min(47.5rem, 100dvh - var(--header-h) - 200px)) minmax(16rem, 1fr); gap: var(--space-6); align-items: start; }
     .side { position: sticky; top: calc(var(--header-h) + 60px); max-height: calc(100dvh - var(--header-h) - 68px); overflow-y: auto; margin-top: 0; }
   }
 </style>

@@ -1,0 +1,42 @@
+---
+import GameText from '../../../components/GameText.astro';
+import { translate } from '../../../translations';
+import shop from '../../../data/items.json';
+import events from '../../../data/event-items.json';
+import { langs, ui, type Lang } from '../../../i18n';
+import { heroUi } from '../../../i18n/heroes';
+
+// Fragment for ItemSheet: half of the items page's weight, needed only once an item is opened.
+export const partial = true;
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const h = heroUi[lang];
+const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
+const items = [...shop, ...events.map((e) => ({ ...e, event: true }))];
+const names = new Map(items.map((i) => [i.slug, i.name]));
+// Reverse of `components`: what each item can be upgraded into.
+const upgrades = new Map<string, typeof items>();
+for (const i of items) for (const c of i.components) upgrades.set(c, [...(upgrades.get(c) ?? []), i]);
+---
+{items.map((i) => (
+  <div class={`detail ${i.slot}`} data-item={i.slug} hidden>
+    <div class="head">
+      <img src={i.image} alt="" width="56" height="56" loading="lazy" />
+      <h2 id={`title-${i.slug}`} lang="en">{i.name}</h2>
+    </div>
+    <p><span class="badge" lang="en">{slots[i.slot]}</span>{' '}{'event' in i ? `${h.free} · ${t.tier} ${i.tier}` : i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
+    {i.description ? <GameText lang={lang} text={i.description} /> : <p>{h.noDescription}</p>}
+    {'extra' in i && (i.extra as string[]).map((text) => <GameText lang={lang} text={text} />)}
+    <dl class="stats">{i.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
+    {i.components.length > 0 && (
+      <p>{t.components}:</p>
+      <ul>{i.components.map((c) => <li>{names.has(c) ? <a class="btn" href={`#${c}`} lang="en">{names.get(c)}</a> : <span lang="en">{c}</span>}</li>)}</ul>
+    )}
+    {upgrades.has(i.slug) && (
+      <p>{t.upgradesInto}:</p>
+      <ul>{upgrades.get(i.slug)!.map((u) => <li><a class="btn" href={`#${u.slug}`} lang="en">{u.name}</a></li>)}</ul>
+    )}
+  </div>
+))}

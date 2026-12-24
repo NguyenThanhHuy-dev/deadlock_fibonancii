@@ -1,0 +1,12 @@
+---
+import { base } from './nav';
+import type { Lang } from '../i18n';
+
+interface Props { lang: Lang; item: { slug: string; name: string; slot: string; image: string }; value?: string; title?: string }
+const { lang, item, value, title } = Astro.props;
+---
+<a class:list={['tile', item.slot]} href={`${base}/${lang}/items/#${item.slug}`} title={title}>
+  <img src={item.image} alt="" width="112" height="112" loading="lazy" />
+  <span lang="en">{item.name}</span>
+  {value && <strong>{value}</strong>}
+</a>

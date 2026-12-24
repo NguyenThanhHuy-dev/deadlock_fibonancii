@@ -111,7 +111,7 @@ for (const { mode, params, players, bands } of MODES) {
       .map((r) => {
         assert.ok(r.wins >= 0 && r.wins <= r.matches && r.matches <= matches, `bad hero stats in ${mode}/${rank}`);
         const winRate = round(r.wins / r.matches);
-        return { slug: heroes.get(r.hero_id), matches: r.matches, winRate, pickRate: round(r.matches / matches), tier: tierOf(r.wins / r.matches) };
+        return { slug: heroes.get(r.hero_id), matches: r.matches, winRate, pickRate: round(r.matches / matches), tier: tierOf(winRate) };
       })
       .sort((a, b) => b.winRate - a.winRate || a.slug.localeCompare(b.slug));
     if (list.length) brackets.push({ mode, rank, matches, heroes: list });

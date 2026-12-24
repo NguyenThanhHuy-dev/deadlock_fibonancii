@@ -1,5 +1,5 @@
 ---
-import type { Lang } from '../i18n';
+import { date, type Lang } from '../i18n';
 import { postUi } from '../i18n/posts';
 import { base } from './nav';
 import { day, type getPosts } from './posts';
@@ -15,7 +15,7 @@ const p = postUi[lang];
         <span class="badge">{p[data.topic]}</span>
         <strong class="t-h3">{data.title}</strong>
         <span>{data.summary}</span>
-        <span class="t-meta">{data.author} · <time datetime={day(data.date)}>{day(data.date)}</time></span>
+        <span class="t-meta">{data.author} · <time datetime={day(data.date)}>{date(lang, day(data.date))}</time></span>
       </a>
     </li>
   ))}

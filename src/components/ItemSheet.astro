@@ -1,44 +1,16 @@
 ---
-import GameText from './GameText.astro';
-import { translate } from '../translations';
-import shop from '../data/items.json';
-import events from '../data/event-items.json';
+import { base } from './nav';
 import { ui, type Lang } from '../i18n';
 import { heroUi } from '../i18n/heroes';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const t = ui[lang];
 const h = heroUi[lang];
-const slots: Record<string, string> = { weapon: 'Weapon', vitality: 'Vitality', spirit: 'Spirit' };
-const items = [...shop, ...events.map((e) => ({ ...e, event: true }))];
-const names = new Map(items.map((i) => [i.slug, i.name]));
-// Reverse of `components`: what each item can be upgraded into.
-const upgrades = new Map<string, typeof items>();
-for (const i of items) for (const c of i.components) upgrades.set(c, [...(upgrades.get(c) ?? []), i]);
 ---
-<dialog id="item-sheet" class="sheet">
-  <div class="close"><form method="dialog"><button class="btn">{t.close}</button></form></div>
-  {items.map((i) => (
-    <div class={`detail ${i.slot}`} data-item={i.slug} hidden>
-      <div class="head">
-        <img src={i.image} alt="" width="56" height="56" loading="lazy" />
-        <h2 id={`title-${i.slug}`} lang="en">{i.name}</h2>
-      </div>
-      <p><span class="badge" lang="en">{slots[i.slot]}</span> {'event' in i ? `${h.free} · ${t.tier} ${i.tier}` : i.cost === 9999 ? h.brawl : `${i.cost} souls · ${t.tier} ${i.tier}`} · {i.active ? t.active : t.passive}</p>
-      {i.description ? <GameText lang={lang} text={i.description} /> : <p>{h.noDescription}</p>}
-      {'extra' in i && (i.extra as string[]).map((text) => <GameText lang={lang} text={text} />)}
-      <dl class="stats">{i.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
-      {i.components.length > 0 && (
-        <p>{t.components}:</p>
-        <ul>{i.components.map((c) => <li>{names.has(c) ? <a class="btn" href={`#${c}`} lang="en">{names.get(c)}</a> : <span lang="en">{c}</span>}</li>)}</ul>
-      )}
-      {upgrades.has(i.slug) && (
-        <p>{t.upgradesInto}:</p>
-        <ul>{upgrades.get(i.slug)!.map((u) => <li><a class="btn" href={`#${u.slug}`} lang="en">{u.name}</a></li>)}</ul>
-      )}
-    </div>
-  ))}
+<dialog id="item-sheet" class="sheet" data-src={`${base}/${lang}/items/details/`}>
+  <div class="close"><form method="dialog"><button class="btn">{ui[lang].close}</button></form></div>
+  <p role="status" data-error={h.itemError}>{h.itemLoading}</p>
+  <div id="item-details"></div>
 </dialog>
 
 <style>
@@ -48,33 +20,56 @@ for (const i of items) for (const c of i.components) upgrades.set(c, [...(upgrad
     .sheet { width: 26rem; height: 100%; max-height: 100%; margin: 0 0 0 auto; border-radius: var(--radius-panel) 0 0 var(--radius-panel); }
   }
   .close { position: sticky; top: 0; display: flex; justify-content: flex-end; padding-top: var(--space-3); background: var(--elevated); }
-  .head { display: flex; align-items: center; gap: var(--space-3); }
-  .head img { flex: none; object-fit: contain; }
-  h2 { margin: 0; }
-  ul { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .sheet :global(.head) { display: flex; align-items: center; gap: var(--space-3); }
+  .sheet :global(.head img) { flex: none; object-fit: contain; }
+  .sheet :global(h2) { margin: 0; }
+  .sheet :global(ul) { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
 </style>
 
 <script>
   const dialog = document.getElementById('item-sheet') as HTMLDialogElement;
-  const panels = [...dialog.querySelectorAll<HTMLElement>('[data-item]')];
+  const status = dialog.querySelector<HTMLElement>('[role="status"]')!;
+  const details = document.getElementById('item-details')!;
+  const loadingText = status.textContent;
   let tile: HTMLElement | null = null;
 
   const setHash = (hash: string) => history.replaceState(history.state, '', location.pathname + location.search + hash);
 
-  function show(slug: string) {
-    const panel = panels.find((p) => p.dataset.item === slug);
-    if (!panel) return;
-    for (const p of panels) p.hidden = p !== panel;
-    dialog.setAttribute('aria-labelledby', `title-${slug}`);
-    tile = document.getElementById(slug)!;
-    dispatchEvent(new CustomEvent('filter:reveal', { detail: tile.closest('li')! }));
+  // One request for all items, kept for the visit; a failed one is dropped so the next click retries.
+  let loading: Promise<void> | undefined;
+  const load = () => loading ??= fetch(dialog.dataset.src!)
+    .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.text(); })
+    .then((html) => { details.innerHTML = html; })
+    .catch((e) => { loading = undefined; throw e; });
+
+  let wanted = '';
+  async function show(slug: string) {
+    const link = document.getElementById(slug);
+    if (!link?.matches('[data-tile]')) return;
+    tile = link;
+    wanted = slug;
+    dispatchEvent(new CustomEvent('filter:reveal', { detail: link.closest('li')! }));
     if (!dialog.open) {
-      tile.scrollIntoView({ block: 'center' });
-      tile.focus({ preventScroll: true }); // showModal() returns focus here on close
+      link.scrollIntoView({ block: 'center' });
+      link.focus({ preventScroll: true }); // showModal() returns focus here on close
       dialog.showModal();
     }
+    if (!details.firstElementChild) {
+      dialog.setAttribute('aria-label', link.querySelector('span')!.textContent!);
+      status.textContent = loadingText;
+      status.hidden = false;
+    }
+    try { await load(); } catch { status.textContent = status.dataset.error!; return; }
+    if (wanted !== slug) return; // another item was opened meanwhile
+    status.hidden = true;
+    for (const p of details.querySelectorAll<HTMLElement>('[data-item]')) p.hidden = p.dataset.item !== slug;
+    dialog.removeAttribute('aria-label');
+    dialog.setAttribute('aria-labelledby', `title-${slug}`);
     dialog.scrollTop = 0;
   }
+  // Pointing at a tile, or tabbing to it, starts the download before the click.
+  for (const type of ['pointerover', 'focusin'])
+    document.addEventListener(type, (e) => { if ((e.target as Element).closest?.('[data-tile]')) load().catch(() => {}); });
 
   document.addEventListener('click', (e) => {
     const link = (e.target as Element).closest<HTMLAnchorElement>('[data-tile], #item-sheet a');

@@ -4,15 +4,16 @@ import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import GameText from '../../../components/GameText.astro';
 import { translate } from '../../../translations';
+import HeroFace from '../../../components/HeroFace.astro';
+import ItemTile from '../../../components/ItemTile.astro';
 import HeroBuilds from '../../../components/HeroBuilds.astro';
 import HeroCounters from '../../../components/HeroCounters.astro';
-import { buildsUi } from '../../../i18n/builds';
 import heroes from '../../../data/heroes.json';
 import items from '../../../data/items.json';
 import meta from '../../../data/meta.json';
 import heroMeta from '../../../data/hero-meta.json';
 import tiers from '../../../data/tiers.json';
-import { langs, ui, type Lang } from '../../../i18n';
+import { date, langs, ui, type Lang } from '../../../i18n';
 import { metaUi, percent, count } from '../../../i18n/meta';
 import { heroUi } from '../../../i18n/heroes';
 
@@ -28,160 +29,199 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 type Row = { slug: string; matches: number; winRate: number; phase?: string };
 const stats = (heroMeta as Record<string, { items?: Row[]; counters?: Row[]; synergies?: Row[]; order?: { matches: number; steps: number[] } }>)[hero.slug];
-// The first pick of a slot unlocks it, later picks are tiers 1-3.
-const order = stats?.order?.steps.map((slot, i, all) => ({ ability: hero.abilities[slot - 1], tier: all.slice(0, i).filter((s) => s === slot).length }));
+// One row per ability; the first pick of a slot unlocks it, later picks are tiers 1-3.
+const steps = stats?.order?.steps ?? [];
+const order = hero.abilities.map((ability, n) => ({
+  ability,
+  cells: steps.map((slot, i) => (slot === n + 1 ? steps.slice(0, i).filter((s) => s === slot).length : -1)),
+}));
 // Ability points each tier costs.
 const COST = [1, 2, 5];
 // Rows whose slug has no page are dropped.
-const known = (rows: Row[] = [], all: { slug: string; name: string; image: string; icon?: string }[], href: (slug: string) => string) => {
+const known = <T extends { slug: string }>(rows: Row[] = [], all: T[]) => {
   const by = new Map(all.map((x) => [x.slug, x]));
-  return rows.filter((r) => by.has(r.slug)).map((r) => ({ ...r, name: by.get(r.slug)!.name, image: by.get(r.slug)!.icon ?? by.get(r.slug)!.image, href: href(r.slug) }));
+  return rows.flatMap((r) => (by.has(r.slug) ? [{ ...r, entry: by.get(r.slug)! }] : []));
 };
-const bought = known(stats?.items, items, (slug) => `${base}/${lang}/items/#${slug}`);
-const heroHref = (slug: string) => `${base}/${lang}/heroes/${slug}/`;
+const bought = known(stats?.items, items);
 const groups = ([['early', m.early], ['mid', m.mid_], ['late', m.late]] as const).map(([phase, label]) =>
   ({ label, rows: bought.filter((r) => r.phase === phase) }));
 const matchups = [
-  { label: m.counters, rows: known(stats?.counters, heroes, heroHref) },
-  { label: m.synergies, rows: known(stats?.synergies, heroes, heroHref) },
+  { id: 'counters', label: m.counters, note: h.countersNote, rows: known(stats?.counters, heroes) },
+  { id: 'synergies', label: m.synergies, note: h.synergiesNote, rows: known(stats?.synergies, heroes) },
 ];
+const standard = tiers.brackets.find((b) => b.mode === 'standard' && b.rank === 'all')?.heroes.find((x) => x.slug === hero.slug);
+const detail = (r: Row) => `${m.winRate}: ${percent(lang, r.winRate)}, ${m.matches}: ${count(lang, r.matches)}`;
+const hue = (hero as { hue?: number }).hue;
 ---
 <Base lang={lang} title={hero.name} path={`heroes/${hero.slug}/`} seo={heroSeo(lang, hero.name)}>
-  <article class="hero">
-    <div class="intro">
-      <img class="portrait" src={hero.image} alt="" width="280" height="380" />
-      <div>
+  <div class="banner" slot="band" style={hue === undefined ? undefined : `--hue:${hue}`}>
+    <div class="inner">
+      <img class="portrait" src={hero.image} alt="" width="280" height="380" fetchpriority="high" />
+      <div class="who">
+        <a class="back" href={`${base}/${lang}/heroes/`}>{t.heroes}</a>
         <h1 lang="en">{hero.name}</h1>
-        <ul class="chips">
-          <li>{t.complexity}: {hero.complexity}</li>
-          {[hero.gunTag, ...hero.tags].filter(Boolean).map((tag) => <li lang="en">{tag}</li>)}
-        </ul>
+        <p class="facts">
+          {standard && <a class="rank" href={`${base}/${lang}/tiers/`}>{m.tier} {standard.tier}</a>}
+          {standard && <span>{h.wins} {percent(lang, standard.winRate)} ({m.standard})</span>}
+          <span>{t.complexity}: {hero.complexity}</span>
+        </p>
+        <p class="tags" lang="en">{[hero.gunTag, ...hero.tags].filter(Boolean).join(', ')}</p>
       </div>
-      {hero.summary && <div class="summary"><GameText lang={lang} text={hero.summary} /></div>}
     </div>
-    <nav class="sections" aria-label={h.jumpSections}>
-      <a class="btn" href="#abilities">{t.abilities}</a>
-      <a class="btn" href="#builds">{buildsUi[lang].title}</a>
-      <a class="btn" href="#items">{m.popularItems}</a>
-      <a class="btn" href="#buy-against">{m.againstShort}</a>
-      <a class="btn" href="#counters">{m.counters}</a>
-      <a class="btn" href="#synergies">{m.synergies}</a>
+  </div>
+  <article class="hero">
+    <nav class="tabs" aria-label={h.jumpSections}>
+      <a href="#items">{h.tabItems}</a>
+      <a href="#abilities">{t.abilities}</a>
+      <a href="#buy-against">{h.tabCounters}</a>
+      <a href="#builds">{h.tabBuilds}</a>
     </nav>
 
-    <div>
-      <h2 id="abilities">{t.abilities}</h2>
-      {order && (
-        <section>
-          <h3>{h.order}</h3>
-          <p class="sources">{h.orderNote} {count(lang, stats!.order!.matches)}, <time datetime={tiers.from}>{tiers.from}</time> {m.to} <time datetime={tiers.to}>{tiers.to}</time>.</p>
-          <ol class="order">
-            {order.map((o) => (
-              <li><img src={o.ability.image} alt={o.ability.name} title={o.ability.name} width="32" height="32" loading="lazy" /><span>{o.tier ? `T${o.tier}` : h.unlock}</span></li>
-            ))}
-          </ol>
-        </section>
-      )}
-      <nav class="jump" aria-label={h.jumpAbilities}>
-        {hero.abilities.map((a, n) => (
-          <a href={`#ability-${n + 1}`} aria-label={a.name} title={a.name}>
-            <img src={a.image} alt="" width="32" height="32" /><span lang="en">{a.name}</span>
-          </a>
+    <section data-tab="items">
+      <h2 id="items">{m.popularItems}</h2>
+      <details class="data-source">
+        <summary>{m.window} {date(lang, tiers.from)} {m.to} {date(lang, tiers.to)}</summary>
+        <p class="sources">{m.source} <a href={meta.source}>api.deadlock-api.com</a>. {m.metaNote}</p>
+      </details>
+      <div class="phases">
+        {groups.map((g) => (
+          <section>
+            <h3>{g.label}</h3>
+            {g.rows.length === 0 ? <p>{m.noData}</p> : (
+              <ul class="tiles">{g.rows.map((r) => <li><ItemTile lang={lang} item={r.entry} value={percent(lang, r.winRate)} title={detail(r)} /></li>)}</ul>
+            )}
+          </section>
         ))}
-      </nav>
-      <div class="abilities">
-        {hero.abilities.map((a, n) => (
-          <section class="card" id={`ability-${n + 1}`}>
-            <h3><img src={a.image} alt="" width="48" height="48" loading="lazy" /> <span lang="en">{a.name}</span></h3>
-            {a.ultimate && <p><strong>{t.ultimate}</strong></p>}
-            {a.description ? <GameText lang={lang} text={a.description} /> : <p class="text">{h.noDescription}</p>}
-            <dl class="stats">{a.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
-            <h4>{h.upgrades}</h4>
-            {a.upgrades.map((u, i) => (
-              <div class="upgrade">
-                <strong>T{i + 1} <span class="t-meta">{COST[i]} {h.point}</span></strong>
-                {u.description
-                  ? <GameText lang={lang} text={u.description} />
-                  : <dl class="stats">{u.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>}
-              </div>
+      </div>
+    </section>
+
+    <section data-tab="abilities">
+      <h2 id="abilities">{t.abilities}</h2>
+      {hero.summary && <div class="summary"><GameText lang={lang} text={hero.summary} /></div>}
+      {steps.length > 0 && (
+        <h3>{h.order}</h3>
+        <p class="sources">{h.orderKey} {h.orderNote} {count(lang, stats!.order!.matches)}, <time datetime={tiers.from}>{date(lang, tiers.from)}</time> {m.to} <time datetime={tiers.to}>{date(lang, tiers.to)}</time>.</p>
+        <table class="order" aria-label={h.order}>
+          <tbody>
+            {order.map((o) => (
+              <tr>
+                <th scope="row"><img src={o.ability.image} alt="" width="28" height="28" loading="lazy" /><span lang="en">{o.ability.name}</span></th>
+                {o.cells.map((c) => <td class:list={{ on: c >= 0 }}>{c === 0 && <><span class="sr-only">{h.unlock}</span><span aria-hidden="true">●</span></>}{c > 0 && c}</td>)}
+              </tr>
             ))}
+          </tbody>
+        </table>
+      )}
+      {hero.abilities.map((a, n) => (
+        <details class="ability" id={`ability-${n + 1}`} open={n === 0}>
+          <summary><img src={a.image} alt="" width="36" height="36" loading="lazy" /><h3 lang="en">{a.name}</h3>{a.ultimate && <span class="t-meta">{t.ultimate}</span>}</summary>
+          {a.description ? <GameText lang={lang} text={a.description} /> : <p class="text">{h.noDescription}</p>}
+          <div class="numbers">
+            <dl class="stats">{a.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>
+            <div>
+              <h4 class="sr-only">{h.upgrades}</h4>
+              {a.upgrades.map((u, i) => (
+                <div class="upgrade">
+                  <strong>T{i + 1} <span class="t-meta">{COST[i]} {h.point}</span></strong>
+                  {u.description
+                    ? <GameText lang={lang} text={u.description} />
+                    : <dl class="stats">{u.stats.map((s) => <div><dt>{translate(lang, s.label)}</dt><dd>{s.value}</dd></div>)}</dl>}
+                </div>
+              ))}
+            </div>
+          </div>
+        </details>
+      ))}
+    </section>
+
+    <div data-tab="buy-against">
+      <HeroCounters lang={lang} slug={hero.slug} name={hero.name} />
+      <div class="two">
+        {matchups.map((g) => (
+          <section>
+            <h2 id={g.id}>{g.label}</h2>
+            <p class="t-meta">{g.note}</p>
+            {g.rows.length === 0 ? <p>{m.noData}</p> : (
+              <ul class="faces">{g.rows.map((r) => <li><HeroFace lang={lang} hero={r.entry} value={percent(lang, r.winRate)} title={detail(r)} /></li>)}</ul>
+            )}
           </section>
         ))}
       </div>
     </div>
 
-    <HeroBuilds lang={lang} slug={hero.slug} />
-
-    <h2 id="items">{m.popularItems}</h2>
-    <p class="sources">
-      {m.source} <a href={meta.source}>api.deadlock-api.com</a>.
-      {m.window} <time datetime={tiers.from}>{tiers.from}</time> {m.to} <time datetime={tiers.to}>{tiers.to}</time>. {m.metaNote}
-    </p>
-    <div class="columns three">
-      {groups.map((g) => (
-        <section>
-          <h3>{g.label}</h3>
-          {g.rows.length === 0 ? <p>{m.noData}</p> : (
-            <ul class="rows">{g.rows.map((r) => (
-              <li><a href={r.href}><img src={r.image} alt="" width="40" height="40" loading="lazy" /><span><strong lang="en">{r.name}</strong><span class="t-meta">{m.winRate}: {percent(lang, r.winRate)} · {m.matches}: {count(lang, r.matches)}</span></span></a></li>
-            ))}</ul>
-          )}
-        </section>
-      ))}
-    </div>
-    <HeroCounters lang={lang} slug={hero.slug} name={hero.name} />
-
-    <div class="columns two">
-      {matchups.map((g, n) => (
-        <section>
-          <h2 id={n ? 'synergies' : 'counters'}>{g.label}</h2>
-          {g.rows.length === 0 ? <p>{m.noData}</p> : (
-            <ul class="rows">{g.rows.map((r) => (
-              <li><a href={r.href}><img src={r.image} alt="" width="40" height="40" loading="lazy" /><span><strong lang="en">{r.name}</strong><span class="t-meta">{m.winRate}: {percent(lang, r.winRate)} · {m.matches}: {count(lang, r.matches)}</span></span></a></li>
-            ))}</ul>
-          )}
-        </section>
-      ))}
-    </div>
+    <div data-tab="builds"><HeroBuilds lang={lang} slug={hero.slug} /></div>
   </article>
   <DataSource lang={lang} />
 </Base>
 
+<script>
+  // Marks the tab of the section being read.
+  const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.tabs a')];
+  const mark = (id: string) => { for (const a of tabs) a.toggleAttribute('data-current', a.hash === `#${id}`); };
+  mark('items');
+  const watch = new IntersectionObserver((seen) => {
+    for (const e of seen) if (e.isIntersecting) mark((e.target as HTMLElement).dataset.tab!);
+  }, { rootMargin: '-30% 0px -69%' });
+  for (const section of document.querySelectorAll('[data-tab]')) watch.observe(section);
+</script>
+
 <style>
   article.hero { max-width: none; }
-  .intro { display: grid; grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); gap: 0 var(--space-4); align-items: center; }
-  .intro .portrait { width: 100%; height: auto; border-radius: var(--radius-panel); background: var(--surface); }
-  .intro h1 { margin-top: 0; }
-  .intro .summary { grid-column: 1 / -1; max-width: var(--article-max); }
-  .chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
-  .chips li { padding: var(--space-1) var(--space-2); font-size: var(--fs-meta); line-height: 1.5; border: 1px solid var(--border); border-radius: var(--radius-control); }
+  /* Rays like a period fight poster, in the hero's own colour */
+  .banner { background: repeating-conic-gradient(from 0deg at 22% 115%, hsl(var(--hue, 217) 40% 25%) 0 7deg, hsl(var(--hue, 217) 40% 21%) 7deg 14deg); }
+  .inner { display: flex; align-items: flex-end; gap: var(--space-4); max-width: calc(var(--content-max) + 2 * var(--gutter)); margin-inline: auto; padding-right: var(--gutter); }
+  .portrait { flex: none; width: 146px; height: auto; margin-top: var(--space-2); }
+  .who { min-width: 0; padding-bottom: var(--space-4); }
+  h1 { margin: 0; font-size: 2.25rem; line-height: 1.1; }
+  .who .back, .who p { color: #fff; }
+  .facts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); margin: var(--space-1) 0; font-size: var(--fs-ui); line-height: 1.45; }
+  .rank { padding: 3px var(--space-3); color: var(--accent-ink); font-weight: 700; text-decoration: none; background: var(--accent); border-radius: var(--radius-pill); }
+  .tags { margin: 0; font-size: var(--fs-ui); line-height: 1.45; }
+  @media (max-width: 22.5rem) { .portrait { width: 108px; } h1 { font-size: 1.75rem; } }
   @media (min-width: 48rem) {
-    .intro { grid-template-columns: 12rem minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 var(--space-6); align-items: start; }
-    .intro .portrait { grid-row: span 2; }
-    .intro .summary { grid-column: 2; }
+    .inner { gap: var(--space-8); padding-inline: var(--gutter); }
+    .portrait { width: 228px; mask: linear-gradient(90deg, #0000, #000 22%); }
+    .who { padding-bottom: var(--space-8); }
+    h1 { font-size: 4rem; }
   }
-  .sections { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
-  /* Sticky only while its wrapper (the abilities) is on screen. */
-  .jump { position: sticky; top: var(--header-h); z-index: 10; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2); padding-block: var(--space-1); background: var(--bg); }
-  .jump a { display: flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: 44px; padding: var(--space-1) var(--space-2); font-size: var(--fs-ui); font-weight: 500; line-height: 1.45; color: var(--text); text-decoration: none; background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-control); }
-  .jump a:hover { border-color: var(--accent); }
-  .jump span { display: none; }
-  @media (min-width: 48rem) { .jump span { display: inline; } }
-  .abilities { display: grid; gap: var(--space-3); }
-  @media (min-width: 48rem) { .abilities { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); } }
-  .abilities .card { margin: 0; scroll-margin-top: 4rem; }
-  h4 { margin-bottom: 0; }
-  .upgrade { padding-block: var(--space-2); border-top: 1px solid var(--border); }
-  .order { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-4); padding: 0; list-style: none; }
-  .order li { display: grid; justify-items: center; gap: var(--space-1); min-width: 44px; padding: var(--space-1); font-size: var(--fs-meta); line-height: 1.4; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-control); }
-  .order img { object-fit: contain; }
-  .columns { display: grid; gap: 0 var(--space-6); align-items: start; }
+  /* The strip runs edge to edge although it lives in the page column. */
+  .tabs { position: sticky; top: var(--header-h); z-index: 10; display: flex; margin-top: calc(-1 * var(--space-4)); background: var(--deep); box-shadow: 0 0 0 100vmax var(--deep); clip-path: inset(0 -100vmax); }
+  .tabs a { flex: 1; display: grid; place-items: center; min-height: 46px; color: var(--muted); font-size: var(--fs-ui); line-height: 1.45; text-decoration: none; border-bottom: 3px solid transparent; }
+  @media (max-width: 22.5rem) { .tabs a { font-size: var(--fs-meta); white-space: nowrap; } }
+  .tabs [data-current] { color: var(--text); font-weight: 700; border-bottom-color: var(--accent); }
+  .tabs a:focus-visible { outline-offset: -4px; }
+  @media (min-width: 48rem) { .tabs a { flex: none; padding-inline: 20px; } }
+  h2 { scroll-margin-top: 52px; }
+  [data-tab='items'] > h2 { margin-top: var(--space-4); margin-bottom: 0; }
+  .phases { display: grid; gap: var(--space-4) var(--space-6); }
+  .phases h3 { margin: 0 0 var(--space-2); }
+  .phases .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (min-width: 62rem) { .phases { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .summary { max-width: var(--article-max); }
+  .order { display: table; width: 100%; margin-bottom: var(--space-4); table-layout: fixed; border-collapse: separate; border-spacing: 2px; }
+  .order th { width: 34px; padding: 0; background: none; border: 0; }
+  .order th span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .order img { display: block; object-fit: contain; }
+  .order td { height: 28px; padding: 0; text-align: center; vertical-align: middle; font-size: var(--fs-meta); font-weight: 700; line-height: 1; background: var(--surface); border: 0; border-radius: 14px; }
+  .order .on { color: var(--accent-ink); background: var(--accent); }
+  @media (min-width: 62rem) {
+    .order th { width: 13rem; font-weight: 400; }
+    .order img { display: inline-block; margin-right: var(--space-3); vertical-align: middle; }
+    .order th span { position: static; clip-path: none; }
+    .order td { height: 36px; border-radius: 18px; }
+  }
+  .ability { border-top: 1px solid var(--border); }
+  .ability > summary { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; line-height: 1.35; }
+  .ability > summary::-webkit-details-marker { display: none; }
+  .ability > summary::after { content: '+'; margin-left: auto; font-size: 1.5rem; color: var(--muted); }
+  .ability[open] > summary::after { content: '−'; }
+  .ability h3 { margin: 0; }
+  .ability summary img { object-fit: contain; }
+  .ability :global(.text) { margin-top: 0; }
+  .upgrade { padding-block: var(--space-2); }
+  .upgrade :global(:is(.text, .stats)) { margin-block: var(--space-1); font-size: var(--fs-ui); line-height: 1.5; }
   @media (min-width: 48rem) {
-    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .numbers, .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--space-8); }
   }
-  .rows { list-style: none; margin: 0; padding: 0; }
-  .rows a { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding-block: var(--space-2); border-bottom: 1px solid var(--border); text-decoration: none; }
-  .rows img { flex: none; object-fit: contain; }
-  .rows strong, .rows .t-meta { display: block; }
-  .rows strong { font-size: var(--fs-ui); line-height: 1.45; }
+  .two .faces { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 </style>

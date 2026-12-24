@@ -3,7 +3,7 @@ import patches from '../data/patches.json';
 import GuideToc from './GuideToc.astro';
 import { base } from './nav';
 import { patchPath } from './PatchPath';
-import type { Lang } from '../i18n';
+import { date, type Lang } from '../i18n';
 import { guideUi } from '../i18n/guide';
 import { metaUi } from '../i18n/meta';
 
@@ -28,15 +28,15 @@ const list = patches.map((p, n) => ({ ...p, href: `${base}/${lang}/${patchPath(p
   <div class="layout">
     <nav class="side" aria-label={t.choosePatch}>
       <p class="t-ui"><strong>{t.choosePatch}</strong></p>
-      <ul>{list.map((p) => <li><a href={p.href} aria-current={p.current ? 'page' : undefined}><time class="t-meta" datetime={p.date}>{p.date}</time><span class="t-ui" lang="en">{p.title}</span></a></li>)}</ul>
+      <ul>{list.map((p) => <li><a href={p.href} aria-current={p.current ? 'page' : undefined}><time class="t-meta" datetime={p.date}>{date(lang, p.date)}</time><span class="t-ui" lang="en">{p.title}</span></a></li>)}</ul>
     </nav>
     <article>
       <details class="picker">
         <summary class="t-ui">{t.choosePatch}</summary>
-        <ul>{list.map((p) => <li><a href={p.href} aria-current={p.current ? 'page' : undefined}><time class="t-meta" datetime={p.date}>{p.date}</time><span class="t-ui" lang="en">{p.title}</span></a></li>)}</ul>
+        <ul>{list.map((p) => <li><a href={p.href} aria-current={p.current ? 'page' : undefined}><time class="t-meta" datetime={p.date}>{date(lang, p.date)}</time><span class="t-ui" lang="en">{p.title}</span></a></li>)}</ul>
       </details>
       <Title lang="en">{patch.title}</Title>
-      <p><time datetime={patch.date}>{patch.date}</time> · <a href={patch.link}>{t.official}</a></p>
+      <p><time datetime={patch.date}>{date(lang, patch.date)}</time> · <a href={patch.link}>{t.official}</a></p>
       <p><span class="badge">{t.originalEn}</span></p>
       {toc.length > 1 && <GuideToc label={guideUi[lang].toc} items={toc} />}
       <div lang="en">

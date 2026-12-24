@@ -3,7 +3,7 @@ import { getCollection, render } from 'astro:content';
 import meta from '../../data/meta.json';
 import Base from '../../layouts/Base.astro';
 import GuideToc from '../../components/GuideToc.astro';
-import { ui, type Lang } from '../../i18n';
+import { date, ui, type Lang } from '../../i18n';
 import { guideUi } from '../../i18n/guide';
 
 export async function getStaticPaths() {
@@ -19,7 +19,6 @@ const { Content, headings } = await render(guide);
 const t = ui[lang];
 const timeline = slug === 'timings';
 const toc = [
-  ...(timeline ? [{ id: 'timeline', text: guideUi[lang].timeline }] : []),
   ...headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, text: h.text })),
   { id: 'sources', text: t.sources },
 ];
@@ -32,12 +31,11 @@ const toc = [
     </header>
     <GuideToc label={guideUi[lang].toc} items={toc} side />
     <article class:list={{ timings: timeline }}>
-      {timeline && <h2 id="timeline">{guideUi[lang].timeline}</h2>}
       <Content />
       <section class="sources">
         <h2 id="sources">{t.sources}</h2>
         <ul>{guide.data.sources.map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
-        <p>{t.checked} {guide.data.checked.toISOString().slice(0, 10)}.</p>
+        <p>{t.checked} {date(lang, guide.data.checked.toISOString())}.</p>
       </section>
     </article>
   </div>
@@ -56,6 +54,7 @@ const toc = [
 
   article :global(h2) { padding-top: var(--space-6); border-top: 1px solid var(--border); }
   @media (max-width: 47.99rem) { article :global(h2) { scroll-margin-top: 3.5rem; } }
+  article :global(h2:first-child) { margin-top: 0; padding-top: 0; border-top: 0; }
   article :global(li) { margin-bottom: var(--space-2); }
   article :global(table) { display: table; width: 100%; }
   article :global(tbody tr:nth-child(even)) { background: var(--surface); }
@@ -68,11 +67,12 @@ const toc = [
   .timings :global(tr) { display: grid; column-gap: var(--space-4); }
   .timings :global(td) { border: 0; min-width: 0; }
   .timings :global(tbody tr:nth-child(even)) { background: none; }
-  .timings :global(td:first-child) { font-weight: 700; color: var(--accent); }
-  .timings :global(table:first-of-type tr) { grid-template-columns: 6rem minmax(0, 1fr); }
+  .timings :global(td:first-child) { font-weight: 700; font-variant-numeric: tabular-nums; }
+  /* The same line as the home page's match clock. */
+  .timings :global(table:first-of-type tr) { grid-template-columns: 4.5rem minmax(0, 1fr); }
   .timings :global(table:first-of-type td) { padding: var(--space-2) 0 var(--space-4); }
-  .timings :global(table:first-of-type td:last-child) { position: relative; border-left: 2px solid var(--border); padding-left: var(--space-4); }
-  .timings :global(table:first-of-type td:last-child::before) { content: ''; position: absolute; left: -7px; top: 1.1rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+  .timings :global(table:first-of-type td:last-child) { position: relative; padding-left: 36px; background: linear-gradient(90deg, #f1cc30 0 4px, #29b1cc 4px 8px, #59b247 8px) 5px 0 / 12px 100% no-repeat; }
+  .timings :global(table:first-of-type td:last-child::before) { content: ''; position: absolute; left: 0; top: .5rem; width: 22px; height: 22px; border-radius: 50%; background: var(--bg); border: 5px solid var(--text); }
   .timings :global(table:last-of-type tr) { margin-bottom: var(--space-2); padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-control); }
   .timings :global(table:last-of-type td) { padding: 0; }
   @media (min-width: 48rem) {

@@ -1,31 +1,16 @@
 ---
-import '@fontsource/be-vietnam-pro/latin-400.css';
-import '@fontsource/be-vietnam-pro/latin-ext-400.css';
-import '@fontsource/be-vietnam-pro/vietnamese-400.css';
-import '@fontsource/be-vietnam-pro/latin-500.css';
-import '@fontsource/be-vietnam-pro/latin-ext-500.css';
-import '@fontsource/be-vietnam-pro/vietnamese-500.css';
-import '@fontsource/be-vietnam-pro/latin-600.css';
-import '@fontsource/be-vietnam-pro/latin-ext-600.css';
-import '@fontsource/be-vietnam-pro/vietnamese-600.css';
-import '@fontsource/be-vietnam-pro/latin-700.css';
-import '@fontsource/be-vietnam-pro/latin-ext-700.css';
-import '@fontsource/be-vietnam-pro/vietnamese-700.css';
+import '../styles/fonts.css';
 import '../styles/global.css';
 import latin400 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-400-normal.woff2?url';
-import latin500 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-500-normal.woff2?url';
-import latin600 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-600-normal.woff2?url';
 import latin700 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-700-normal.woff2?url';
 import vietnamese400 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-400-normal.woff2?url';
-import vietnamese500 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-500-normal.woff2?url';
-import vietnamese600 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-600-normal.woff2?url';
 import vietnamese700 from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-700-normal.woff2?url';
 import Icon from '../components/Icon.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import SearchBox from '../components/SearchBox.astro';
-import { base, navFor } from '../components/nav';
+import { base, navFor, topNav } from '../components/nav';
 import meta from '../data/meta.json';
-import { langs, ui, type Lang } from '../i18n';
+import { date, langs, ui, type Lang } from '../i18n';
 import { seo as seoText, type Seo } from '../i18n/seo';
 
 // altPath: where the language toggle goes when the other language has no page at `path`.
@@ -37,8 +22,11 @@ const seo = Astro.props.seo ?? seoText[lang][path];
 const description = seo?.description ?? Astro.props.description ?? t.tagline;
 const pageTitle = seo?.title ?? `${title} · ${t.siteName}`;
 const nav = navFor(lang);
+const other = lang === 'vi' ? 'en' : 'vi';
+const top = topNav(lang);
+const bottom = top.slice(0, 4);
 // Fonts start loading with the HTML, so the swap does not re-wrap text after the first paint.
-const fonts = [latin400, latin500, latin600, latin700, ...(lang === 'vi' ? [vietnamese400, vietnamese500, vietnamese600, vietnamese700] : [])];
+const fonts = [latin400, latin700, ...(lang === 'vi' ? [vietnamese400, vietnamese700] : [])];
 const section = path.split('/')[0];
 const group = nav.find((g) => g.pages.some((p) => p.key === section));
 const sectionPage = group?.pages.find((p) => p.key === section);
@@ -68,7 +56,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#14120f" />
+    <meta name="theme-color" content="#0d1420" />
     {fonts.map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
@@ -95,14 +83,14 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
       <div class="bar">
         <a class="brand" href={home}><Icon name="logo" /><span>{t.siteName}</span></a>
         <nav class="top-nav" aria-label={t.nav}>
-          {nav.map((g) => g.key === 'updates' ? g.pages.map((p) => (
+          {top.map((p) => !p.pages ? (
             <a class="top-link" href={p.href} aria-current={current(p.key)}>{p.label}</a>
-          )) : (
-            <details class="menu-group" name="nav-group">
-              <summary class="top-link" data-current={g === group ? '' : undefined}>{g.label}<Icon name="chevron" class="chevron" /></summary>
+          ) : (
+            <details class="menu-group">
+              <summary class="top-link" data-current={p.pages.some((x) => x.key === section) ? '' : undefined}>{p.label}<Icon name="chevron" class="chevron" /></summary>
               <ul>
-                {g.pages.map((p) => (
-                  <li><a href={p.href} aria-current={current(p.key)}><Icon name={p.icon} />{p.label}</a></li>
+                {p.pages.map((x) => (
+                  <li><a href={x.href} aria-current={current(x.key)}><Icon name={x.icon} />{x.label}</a></li>
                 ))}
               </ul>
             </details>
@@ -112,27 +100,17 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
           <Icon name="search" /><span>{t.search}</span><kbd aria-hidden="true">/</kbd>
         </button>
         <SearchBox class="header-combo" label={t.search} placeholder={t.search} />
-        <div class="lang" role="group" aria-label={t.language}>
-          {(['vi', 'en'] as const).map((l) => (
-            <a href={`${base}/${l}/${l === lang ? path : altPath}`} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={ui[l].languageName}>{l.toUpperCase()}</a>
-          ))}
-        </div>
-        <button type="button" class="btn menu-button" data-menu aria-label={t.menu} aria-haspopup="dialog"><Icon name="menu" /></button>
+        <a class="lang" href={`${base}/${other}/${altPath}`} hreflang={other} lang={other} data-lang={other} aria-label={ui[other].languageName}>{other.toUpperCase()}</a>
       </div>
     </header>
 
     <main id="main" tabindex="-1">
-      {path && (
-        <nav class="crumbs" aria-label={t.breadcrumb}>
-          <ol>
-            <li><a href={home}>{t.home}</a></li>
-            {group && group.key !== 'updates' && <li>{group.label}</li>}
-            {detail && sectionPage && <li><a href={sectionPage.href}>{sectionPage.label}</a></li>}
-            <li aria-current="page">{!detail && sectionPage ? sectionPage.label : title}</li>
-          </ol>
-        </nav>
-      )}
-      <slot />
+      {/* Full-width artwork above the page column. */}
+      <slot name="band" />
+      <div class="wrap">
+        {detail && sectionPage && !Astro.slots.has('band') && <a class="back" href={sectionPage.href}>{sectionPage.label}</a>}
+        <slot />
+      </div>
     </main>
 
     <footer class="site-footer">
@@ -144,7 +122,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
           </div>
         ))}
       </nav>
-      <p>{t.gameVersion} {meta.game.version} · <time datetime={meta.game.date}>{meta.game.date}</time>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.</p>
+      <p>{t.gameVersion} {meta.game.version} · <time datetime={meta.game.date}>{date(lang, meta.game.date)}</time>. {t.fetched} <time datetime={meta.fetched}>{date(lang, meta.fetched)}</time>.</p>
       <p>{t.license} <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
       <p>{t.feedback} <span id="feedback-mail">kpdvd109 [at] gmail [dot] com</span></p>
       {/* Address is joined in the browser so plain HTML scrapers do not find it. */}
@@ -163,10 +141,8 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
     <a class="btn to-top" href="#top" aria-label={t.backToTop} title={t.backToTop} hidden><Icon name="arrow" /></a>
 
     <nav class="bottom-nav" aria-label={t.quickNav}>
-      <a href={home} aria-current={path === '' ? 'page' : undefined}><Icon name="home" />{t.home}</a>
-      <a href={`${home}heroes/`} aria-current={current('heroes')}><Icon name="heroes" />{t.heroes}</a>
-      <a href={`${home}items/`} aria-current={current('items')}><Icon name="items" />{t.items}</a>
-      <button type="button" data-menu aria-haspopup="dialog" data-current={section && !['heroes', 'items'].includes(section) ? '' : undefined}><Icon name="menu" />{t.more}</button>
+      {bottom.map((p) => <a href={p.href} aria-current={current(p.key)}><Icon name={p.icon} />{p.label}</a>)}
+      <button type="button" data-menu aria-haspopup="dialog" data-current={section && !bottom.some((p) => p.key === section) ? '' : undefined}><Icon name="menu" />{t.more}</button>
     </nav>
 
     <dialog id="menu" class="sheet" aria-label={t.menu}>

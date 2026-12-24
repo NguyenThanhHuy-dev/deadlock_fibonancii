@@ -5,7 +5,7 @@ import { base } from '../../../components/nav';
 import { day, getPosts } from '../../../components/posts';
 import heroes from '../../../data/heroes.json';
 import items from '../../../data/items.json';
-import { langs, ui, type Lang } from '../../../i18n';
+import { date, langs, ui, type Lang } from '../../../i18n';
 import { guideUi } from '../../../i18n/guide';
 import { postUi } from '../../../i18n/posts';
 import Base from '../../../layouts/Base.astro';
@@ -48,8 +48,8 @@ const path = `posts/${slug}/`;
       <h1>{data.title}</h1>
       <p>{data.summary}</p>
       <p class="t-meta">
-        {data.author} · <time datetime={day(data.date)}>{day(data.date)}</time>
-        {data.updated && <> · {p.updated} <time datetime={day(data.updated)}>{day(data.updated)}</time></>}
+        {data.author} · <time datetime={day(data.date)}>{date(lang, day(data.date))}</time>
+        {data.updated && <> · {`${p.updated} `}<time datetime={day(data.updated)}>{date(lang, day(data.updated))}</time></>}
       </p>
     </header>
     {toc.length > 0 && <GuideToc label={guideUi[lang].toc} items={toc} side />}

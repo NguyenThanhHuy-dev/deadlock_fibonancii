@@ -29,7 +29,7 @@ const { label, items, side = false } = Astro.props;
   @media (min-width: 48rem) {
     .has-side { display: none; }
     .side { display: block; position: sticky; top: calc(var(--header-h) + var(--space-4)); max-height: calc(100dvh - var(--header-h) - var(--space-8)); overflow-y: auto; }
-    .side p { margin: 0 0 var(--space-2); }
+    .side p { margin: var(--space-6) 0 var(--space-2); }
     .side ul { border-left: 1px solid var(--border); padding-left: var(--space-3); }
   }
 </style>

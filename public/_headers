@@ -1,3 +1,6 @@
 # Everything under /_astro/ is named by its content.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
+# Fragment loaded by the items page, not a page of its own.
+/*/items/details/
+  X-Robots-Tag: noindex

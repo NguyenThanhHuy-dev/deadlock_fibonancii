@@ -26,13 +26,10 @@ const groups = costs.map((cost) => {
 });
 // Free event gifts get their own group (and price filter value) after the shop.
 if (events.length) groups.push({ cost: 'event', list: [...events].sort((a, b) => a.tier - b.tier || bySlot(a, b)), note: h.eventNote, label: h.eventItems });
-const tabs = [['', t.all, items.length] as const,
-  ...order.map((s) => [s, slots[s], items.filter((i) => i.slot === s).length] as const)];
+const tabs = [['', t.all], ...order.map((s) => [s, slots[s]])];
 ---
 <Base lang={lang} title={t.items} path="items/">
   <h1>{t.items}</h1>
-  <p>{seo[lang]['items/'].description}</p>
-  <DataSource lang={lang} />
   <Filter lang={lang} total={items.length}>
     <form id="filter" role="search">
       <div class="search">
@@ -43,14 +40,15 @@ const tabs = [['', t.all, items.length] as const,
           {events.length > 0 && <option value="event">{h.eventItems}</option>}
         </select>
       </div>
-      <div class="tabs" role="radiogroup" aria-label={t.slot}>
-        {tabs.map(([value, name, total]) => (
-          <label class={value}>
-            <input type="radio" name="slot" value={value} data-chip={name} checked={!value} />
-            <span lang={value ? 'en' : undefined}>{name}</span>
-            <span class="t-meta">{total}</span>
-          </label>
-        ))}
+      <div class="tabs">
+        <div class="seg" role="radiogroup" aria-label={t.slot}>
+          {tabs.map(([value, name]) => (
+            <label class={value}>
+              <input type="radio" name="slot" value={value} data-chip={name} checked={!value} />
+              <span lang={value ? 'en' : undefined}>{name}</span>
+            </label>
+          ))}
+        </div>
       </div>
     </form>
   </Filter>
@@ -58,51 +56,54 @@ const tabs = [['', t.all, items.length] as const,
     <section data-group>
       <h2>{g.label}</h2>
       {g.note && <p class="sources">{g.note}</p>}
-      <ul>
-        {g.list.map((i) => (
-          <li class={i.slot} data-slot={i.slot} data-cost={g.cost}
-            data-q={[i.name, i.description, translate(lang, i.description), ...('extra' in i ? (i.extra as string[]).flatMap((e) => [e, translate(lang, e)]) : []), ...i.stats.map((s) => `${s.label} ${translate(lang, s.label)} ${s.value}`)].join(' ').toLowerCase()}>
-            <a id={i.slug} href={`#${i.slug}`} data-tile aria-haspopup="dialog">
-              <img src={i.image} alt="" width="48" height="48" loading="lazy" />
-              <span class="name" lang="en">{i.name}</span>
-              <span class="slot" lang="en">{slots[i.slot]}</span>
-            </a>
-          </li>
+      <div class="shop">
+        {order.map((slot) => ({ slot, list: g.list.filter((i) => i.slot === slot) })).filter((x) => x.list.length).map(({ slot, list }) => (
+          <section class={`shelf ${slot}`} data-group>
+            <h3 lang="en">{slots[slot]}</h3>
+            <ul class="tiles">
+              {list.map((i) => (
+                <li data-slot={i.slot} data-cost={g.cost}
+                  data-q={[i.name, i.description, translate(lang, i.description), ...('extra' in i ? (i.extra as string[]).flatMap((e) => [e, translate(lang, e)]) : []), ...i.stats.map((s) => `${s.label} ${translate(lang, s.label)} ${s.value}`)].join(' ').toLowerCase()}>
+                  <a class="tile" id={i.slug} href={`#${i.slug}`} data-tile aria-haspopup="dialog">
+                    <img src={i.image} alt="" width="112" height="112" loading="lazy" />
+                    <span lang="en">{i.name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
         ))}
-      </ul>
+      </div>
     </section>
   ))}
+  <p class="sources">{seo[lang]['items/'].description}</p>
+  <DataSource lang={lang} />
   <ItemSheet lang={lang} />
 </Base>
 
 <style>
-  /* Mobile: only the tabs stick (header + bar stay under 120px). Desktop: search and tabs together. */
+  /* Mobile: only the slots stick (header + bar stay under 120px). Desktop: search and slots together. */
   form { display: contents; }
   .search { display: flex; gap: var(--space-2); }
-  .search input, select { min-height: 44px; font: 400 1rem/1.45 var(--font); color: var(--text); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-control); padding: 0 var(--space-2); }
+  .search input, select { min-height: 44px; font: 400 1rem/1.45 var(--font); color: var(--text); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--radius-pill); padding: 0 var(--space-3); }
   .search input { flex: 1; min-width: 0; }
-  select { flex: none; max-width: 50%; }
-  .tabs { position: sticky; top: var(--header-h); z-index: 10; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-1); padding-block: var(--space-1); background: var(--bg); }
-  label { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 44px; font-size: var(--fs-ui); font-weight: 500; line-height: 1.45; background: var(--surface); border: 2px solid var(--border); border-bottom: 4px solid var(--slot, var(--border)); border-radius: var(--radius-control); cursor: pointer; }
-  label .t-meta { line-height: 1.3; font-variant-numeric: tabular-nums; }
-  label input { position: absolute; opacity: 0; pointer-events: none; }
-  label:has(:checked) { border-color: var(--accent); color: var(--accent); font-weight: 700; background: var(--elevated); }
-  label:has(:focus-visible) { outline: 2px solid var(--focus); outline-offset: -2px; }
+  select { flex: none; max-width: 45%; }
+  .tabs { position: sticky; top: var(--header-h); z-index: 10; margin-top: var(--space-1); padding-block: var(--space-1); background: var(--bg); }
   @media (min-width: 48rem) {
     form { position: sticky; top: var(--header-h); z-index: 10; display: flex; gap: var(--space-3); align-items: center; padding-block: var(--space-2); background: var(--bg); }
     .search { flex: 1; min-width: 0; }
-    .tabs { position: static; flex: none; grid-template-columns: repeat(4, minmax(5.5rem, auto)); padding: 0; }
+    .tabs { position: static; margin: 0; padding: 0; }
   }
   h2 { margin-block: var(--space-4) var(--space-2); }
-  /* Three columns, not four: long names such as "Vulnerability" would break mid-word. */
-  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-1); }
-  @media (max-width: 22.4rem) { ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (min-width: 48rem) { ul { grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: var(--space-2); } }
-  a { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); height: 100%; padding: var(--space-2) 2px; text-align: center; color: var(--text); text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-bottom: 3px solid var(--slot); border-radius: var(--radius-control); }
-  a:hover { background: var(--elevated); border-color: var(--accent); }
-  img { object-fit: contain; }
-  .name, .slot { max-width: 100%; font-size: var(--fs-meta); line-height: 1.4; overflow-wrap: anywhere; }
-  .slot { color: var(--slot); }
-  /* The slot name is only needed while slots are mixed. */
-  :global(main:has(#filter input[name='slot']:not([value='']):checked)) .slot { display: none; }
+  /* One shelf per slot, as in the Curiosity Shop. */
+  .shop { display: grid; gap: var(--space-2); align-items: start; }
+  .shelf { padding: var(--space-2); background: var(--shelf); border-radius: var(--radius-panel); }
+  .shelf h3 { margin: 0 0 6px; font-size: var(--fs-ui); color: var(--slot); }
+  /* Three columns on phones: long names such as "Vulnerability" would break mid-word in four. */
+  .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (min-width: 48rem) { .tiles { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); } }
+  @media (min-width: 75rem) {
+    .shop { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .shelf { padding: var(--space-3); }
+  }
 </style>

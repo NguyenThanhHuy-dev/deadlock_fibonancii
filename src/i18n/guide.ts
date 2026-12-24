@@ -1,6 +1,6 @@
 import type { Lang } from '../i18n';
 
 export const guideUi = {
-  en: { toc: 'On this page', timeline: 'Match timeline' },
-  vi: { toc: 'Mục lục', timeline: 'Mốc thời gian trong trận' },
+  en: { toc: 'On this page' },
+  vi: { toc: 'Mục lục' },
 } satisfies Record<Lang, Record<string, string>>;
