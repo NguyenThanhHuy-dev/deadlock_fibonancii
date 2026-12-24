@@ -59,6 +59,8 @@ for (const f of readdirSync('dist', { recursive: true }).filter((f) => f.endsWit
   }
 }
 
+assert.ok(existsSync('dist/og.jpg'), 'preview image missing');
+assert.match(readFileSync('dist/index.html', 'utf8'), /og:image" content="https:\/\/deadlockguide\.pages\.dev\/og\.jpg"/, 'root preview tag');
 const locs = [...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/[^/]+\/([^<]+)<\/loc>/g)].map((m) => m[1]);
 assert.ok(locs.length > 100, 'sitemap too small');
 for (const p of locs) {
