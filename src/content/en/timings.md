@@ -29,7 +29,7 @@ Times are on the in-game clock, standard mode. Valve changes them often.
 | 8:00 | Hard camps, Sinner's Sacrifice |
 | 10:00 | First Soul Urn (York). Permanent buffs get stronger |
 | 11:00 (±1 min) | First Unstable Rift |
-| 12:00 | Guardians lose their damage resistance |
+| 12:00 | Guardians take extra damage (damage resistance falls to -50%) |
 | 18:00 | Walkers lose their damage resistance |
 | 20:00 | Waves every 25s |
 | 30:00 | Permanent buffs reach the top tier |

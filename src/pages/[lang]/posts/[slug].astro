@@ -39,7 +39,8 @@ const toc = [
 ];
 const path = `posts/${slug}/`;
 ---
-<Base lang={lang} title={data.title} description={data.summary} path={path} altPath={translated ? path : 'posts/'}>
+<Base lang={lang} title={data.title} description={data.summary} path={path} altPath={translated ? path : 'posts/'}
+  article={{ datePublished: day(data.date), dateModified: day(data.updated ?? data.date), author: { '@type': 'Person', name: data.author } }}>
   <div class:list={['layout', { 'has-toc': toc.length }]}>
     <header>
       <span class="badge">{p[data.topic]}</span>

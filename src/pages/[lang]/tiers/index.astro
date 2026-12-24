@@ -1,5 +1,6 @@
 ---
 import Icon from '../../../components/Icon.astro';
+import { seo } from '../../../i18n/seo';
 import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import heroes from '../../../data/heroes.json';
@@ -24,6 +25,7 @@ const pct = (v: number) => percent(lang, v);
 ---
 <Base lang={lang} title={t.tiers} path="tiers/">
   <h1>{t.tiers}</h1>
+  <p>{seo[lang]['tiers/'].description}</p>
   <p class="sources data-source">
     {t.source} <a href={meta.source}>api.deadlock-api.com</a>.
     {t.window} <time datetime={tiers.from}>{tiers.from}</time> {t.to} <time datetime={tiers.to}>{tiers.to}</time>.

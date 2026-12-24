@@ -1,4 +1,5 @@
 ---
+import { seo } from '../../../i18n/seo';
 import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import Filter from '../../../layouts/Filter.astro';
@@ -16,6 +17,7 @@ const levels = [...new Set(heroes.map((h) => h.complexity))].sort((a, b) => a - 
 ---
 <Base lang={lang} title={t.heroes} path="heroes/">
   <h1>{t.heroes}</h1>
+  <p>{seo[lang]['heroes/'].description}</p>
   <DataSource lang={lang} />
   <Filter lang={lang} total={heroes.length}>
     <form id="filter" role="search">

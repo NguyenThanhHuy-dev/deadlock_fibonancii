@@ -63,10 +63,18 @@ assert.ok(existsSync('dist/og.jpg'), 'preview image missing');
 assert.match(readFileSync('dist/index.html', 'utf8'), /og:image" content="https:\/\/deadlockguide\.pages\.dev\/og\.jpg"/, 'root preview tag');
 const locs = [...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/[^/]+\/([^<]+)<\/loc>/g)].map((m) => m[1]);
 assert.ok(locs.length > 100, 'sitemap too small');
+const seen = new Set();
 for (const p of locs) {
   const html = readFileSync(`dist/${p}index.html`, 'utf8');
   assert.ok(html.includes(`<link rel="canonical" href="https://deadlockguide.pages.dev/${p}">`), `${p}: canonical`);
-  assert.match(html, /<meta name="description" content="[^"]+">/, `${p}: description`);
+  const title = html.match(/<title>([^<]+)<\/title>/)[1];
+  const description = html.match(/<meta name="description" content="([^"]+)">/)?.[1];
+  assert.ok(description, `${p}: description`);
+  for (const text of [`title ${p.slice(0, 2)} ${title}`, `description ${p.slice(0, 2)} ${description}`]) {
+    assert.ok(!seen.has(text), `${p}: duplicate ${text}`);
+    seen.add(text);
+  }
+  JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
   for (const [, alt] of html.matchAll(/<link rel="alternate" hreflang="\w+" href="https:\/\/[^/]+\/([^"]+)">/g))
     assert.ok(locs.includes(alt), `${p}: hreflang to a missing page ${alt}`);
 }

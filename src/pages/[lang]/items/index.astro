@@ -1,4 +1,5 @@
 ---
+import { seo } from '../../../i18n/seo';
 import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import Filter from '../../../layouts/Filter.astro';
@@ -30,6 +31,7 @@ const tabs = [['', t.all, items.length] as const,
 ---
 <Base lang={lang} title={t.items} path="items/">
   <h1>{t.items}</h1>
+  <p>{seo[lang]['items/'].description}</p>
   <DataSource lang={lang} />
   <Filter lang={lang} total={items.length}>
     <form id="filter" role="search">

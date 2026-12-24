@@ -1,4 +1,5 @@
 ---
+import { heroSeo } from '../../../i18n/seo';
 import Base from '../../../layouts/Base.astro';
 import DataSource from '../../../layouts/DataSource.astro';
 import GameText from '../../../components/GameText.astro';
@@ -45,7 +46,7 @@ const matchups = [
   { label: m.synergies, rows: known(stats?.synergies, heroes, heroHref) },
 ];
 ---
-<Base lang={lang} title={hero.name} path={`heroes/${hero.slug}/`}>
+<Base lang={lang} title={hero.name} path={`heroes/${hero.slug}/`} seo={heroSeo(lang, hero.name)}>
   <article class="hero">
     <div class="intro">
       <img class="portrait" src={hero.image} alt="" width="280" height="380" />

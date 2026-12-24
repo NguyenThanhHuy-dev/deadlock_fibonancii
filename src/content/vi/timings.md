@@ -29,7 +29,7 @@ Thời gian tính theo đồng hồ trong game, chế độ Standard (Thường)
 | 8:00 | Bãi quái khó, Sinner's Sacrifice |
 | 10:00 | Soul Urn đầu tiên (York). Buff chỉ số vĩnh viễn mạnh hơn |
 | 11:00 (±1 phút) | Dấu hiệu xuất hiện Unstable Rift đầu tiên |
-| 12:00 | Guardian mất hiệu ứng giảm sát thương |
+| 12:00 | Guardian chịu thêm sát thương (kháng sát thương xuống -50%) |
 | 18:00 | Walker chịu thêm sát thương so với giai đoạn được bảo vệ trước đó |
 | 20:00 | Lính ra 25 giây một đợt |
 | 30:00 | Buff vĩnh viễn lên bậc cao nhất |
