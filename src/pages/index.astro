@@ -9,6 +9,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <title>Deadlock Guide</title>
+    <!-- Google Search Console ownership check; removing it loses verification. -->
+    <meta name="google-site-verification" content="bI4bFrSsbTDvmSKOHpf6znGaNWfHYzF8qVcWt6NKM_o" />
     <script is:inline define:vars={{ base }}>
       let lang = localStorage.getItem('lang');
       if (lang !== 'en' && lang !== 'vi') lang = navigator.language.startsWith('vi') ? 'vi' : 'en';
