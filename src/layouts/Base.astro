@@ -146,7 +146,17 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': data
       </nav>
       <p>{t.gameVersion} {meta.game.version} · <time datetime={meta.game.date}>{meta.game.date}</time>. {t.fetched} <time datetime={meta.fetched}>{meta.fetched}</time>.</p>
       <p>{t.license} <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
-      <p>{t.feedback} <a href="mailto:kpdvd109@gmail.com?subject=Deadlock%20Guide">kpdvd109@gmail.com</a>.</p>
+      <p>{t.feedback} <span id="feedback-mail">kpdvd109 [at] gmail [dot] com</span></p>
+      {/* Address is joined in the browser so plain HTML scrapers do not find it. */}
+      <script is:inline>
+        (() => {
+          const address = ['kpdvd109', 'gmail.com'].join('@');
+          const link = document.createElement('a');
+          link.href = `mailto:${address}?subject=Deadlock%20Guide`;
+          link.textContent = address;
+          document.getElementById('feedback-mail').replaceWith(link);
+        })();
+      </script>
       <p>{t.disclaimer}</p>
     </footer>
 
