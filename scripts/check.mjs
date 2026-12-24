@@ -50,7 +50,7 @@ for (const { order } of Object.values(read('hero-meta')))
 for (const f of ['heroes', 'items'])
   assert.doesNotMatch(readFileSync(`src/data/${f}.json`, 'utf8'), /[.>] (to|for) |\b[Pp]ress (or|to) |\bor to |charging, to |\.: |Move:|Draw:|\(\s*\)|a b i l i t y/, `${f}: a key hint is missing`);
 
-const base = '/deadlock_fibonancii/';
+const base = '/';
 for (const f of readdirSync('dist', { recursive: true }).filter((f) => f.endsWith('.html'))) {
   for (const [, href] of readFileSync(`dist/${f}`, 'utf8').matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
     assert.ok(href.startsWith(base), `${f}: link outside base: ${href}`);

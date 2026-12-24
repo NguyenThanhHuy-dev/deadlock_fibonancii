@@ -1,6 +1,6 @@
 # Deadlock Guide
 
-Small bilingual (en/vi) Deadlock guide, built with Astro and deployed to GitHub Pages.
+Small bilingual (en/vi) Deadlock guide, built with Astro and deployed to Cloudflare Pages (https://deadlockguide.pages.dev).
 
 ```bash
 npm install
