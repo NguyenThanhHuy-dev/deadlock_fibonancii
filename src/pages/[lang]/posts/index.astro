@@ -1,7 +1,7 @@
 ---
 import { base } from '../../../components/nav';
 import PostCards from '../../../components/PostCards.astro';
-import { getPosts, repo } from '../../../components/posts';
+import { getPosts } from '../../../components/posts';
 import { langs, ui, type Lang } from '../../../i18n';
 import { postUi } from '../../../i18n/posts';
 import Base from '../../../layouts/Base.astro';
@@ -15,30 +15,9 @@ const p = postUi[lang];
 const posts = await getPosts(lang);
 const topics = ['counter', 'guide', 'fact-check'] as const;
 
-// GitHub's "new file" page, prefilled. Optional fields stay commented so an untouched template still builds.
-const template = `---
-title: "${lang === 'vi' ? 'Tiêu đề bài viết' : 'Post title'}"
-summary: "${lang === 'vi' ? 'Tóm tắt một hai câu.' : 'One or two sentences.'}"
-topic: guide        # counter | guide | fact-check
-date: ${new Date().toISOString().slice(0, 10)}
-author: "${lang === 'vi' ? 'Tên bạn' : 'Your name'}"
-# items: [healbane]
-# heroes: [abrams]
-# sources:
-#   - name: "Deadlock Wiki"
-#     url: https://deadlock.wiki
----
-
-## ${lang === 'vi' ? 'Đề mục' : 'Heading'}
-
-${lang === 'vi' ? 'Nội dung bài viết.' : 'Post text.'}
-`;
-const filename = lang === 'vi' ? 'ten-bai-viet.md' : 'post-name.md';
-const write = `${repo}/new/main/src/content/posts/${lang}?${new URLSearchParams({ filename, value: template })}`;
 ---
 <Base lang={lang} title={t.posts} path="posts/">
   <h1>{t.posts}</h1>
-  <p><a class="btn" href={write}>{p.write}</a></p>
   {posts.length === 0 ? <p>{p.none}</p> : (
     <Filter lang={lang} total={posts.length}>
       <form id="filter" role="search" class="filters">
