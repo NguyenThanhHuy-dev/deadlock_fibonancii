@@ -4,11 +4,11 @@
 
 **Lên đồ gì, khắc chế ai, mục tiêu nào sắp ra: chạm một cái là có, ngay khi trận còn đang đánh.**
 
-### [Mở deadlockguide.pages.dev](https://deadlockguide.pages.dev/vi/)
+### [Mở deadlock.nguyenthanhhuy.online](https://deadlock.nguyenthanhhuy.online/vi/)
 
 [English](README.md) · Tiếng Việt
 
-<a href="https://deadlockguide.pages.dev/vi/"><img src="docs/images/vi-home.webp" alt="Trang chủ Cẩm nang Deadlock: ô tìm kiếm, bản cập nhật mới nhất, tướng có tỉ lệ thắng cao nhất và mốc trong trận" width="100%"></a>
+<a href="https://deadlock.nguyenthanhhuy.online/vi/"><img src="docs/images/vi-home.webp" alt="Trang chủ Cẩm nang Deadlock: ô tìm kiếm, bản cập nhật mới nhất, tướng có tỉ lệ thắng cao nhất và mốc trong trận" width="100%"></a>
 
 </div>
 
@@ -16,9 +16,9 @@ Cẩm nang Deadlock là trang tra cứu miễn phí cho game *Deadlock* của Va
 
 ## Hiểu tướng của mình, và cả tướng đối diện
 
-<a href="https://deadlockguide.pages.dev/vi/heroes/abrams/"><img src="docs/images/vi-hero.webp" alt="Trang Abrams: bậc, tỉ lệ thắng và trang bị phổ biến đầu, giữa, cuối trận" width="100%"></a>
+<a href="https://deadlock.nguyenthanhhuy.online/vi/heroes/abrams/"><img src="docs/images/vi-hero.webp" alt="Trang Abrams: bậc, tỉ lệ thắng và trang bị phổ biến đầu, giữa, cuối trận" width="100%"></a>
 
-Mỗi tướng chơi được đều có [trang riêng](https://deadlockguide.pages.dev/vi/heroes/):
+Mỗi tướng chơi được đều có [trang riêng](https://deadlock.nguyenthanhhuy.online/vi/heroes/):
 
 - **Trang bị** người chơi thật sự mua ở đầu, giữa và cuối trận, kèm tỉ lệ thắng từng món.
 - **Thứ tự nâng kỹ năng** dạng biểu đồ, liếc qua là hiểu, cùng số liệu của mọi kỹ năng và bậc nâng.
@@ -27,26 +27,26 @@ Mỗi tướng chơi được đều có [trang riêng](https://deadlockguide.pa
 
 ## Xem bản đồ ở từng phút
 
-<a href="https://deadlockguide.pages.dev/vi/map/?t=8&p=sinner"><img src="docs/images/vi-map.webp" alt="Bản đồ tương tác lúc 8:00, đang chọn Sinner's Sacrifice" width="100%"></a>
+<a href="https://deadlock.nguyenthanhhuy.online/vi/map/?t=8&p=sinner"><img src="docs/images/vi-map.webp" alt="Bản đồ tương tác lúc 8:00, đang chọn Sinner's Sacrifice" width="100%"></a>
 
-Chọn 0:00, 2:00, 5:00, 8:00 hoặc 10:00, [bản đồ](https://deadlockguide.pages.dev/vi/map/) sẽ hiện những gì đã xuất hiện: bãi quái, cửa hàng, Mid-Boss, Soul Urn, Unstable Rift. Bật tắt từng lớp, phóng to, hoặc xoay để căn cứ đội mình nằm phía dưới.
+Chọn 0:00, 2:00, 5:00, 8:00 hoặc 10:00, [bản đồ](https://deadlock.nguyenthanhhuy.online/vi/map/) sẽ hiện những gì đã xuất hiện: bãi quái, cửa hàng, Mid-Boss, Soul Urn, Unstable Rift. Bật tắt từng lớp, phóng to, hoặc xoay để căn cứ đội mình nằm phía dưới.
 
 ## Để điện thoại cạnh bàn phím là đủ
 
-<a href="https://deadlockguide.pages.dev/vi/tiers/"><img src="docs/images/vi-mobile.webp" alt="Màn hình điện thoại: tier list, danh sách tướng, chi tiết trang bị và bản đồ" width="100%"></a>
+<a href="https://deadlock.nguyenthanhhuy.online/vi/tiers/"><img src="docs/images/vi-mobile.webp" alt="Màn hình điện thoại: tier list, danh sách tướng, chi tiết trang bị và bản đồ" width="100%"></a>
 
 ## Có gì trong trang
 
 | | |
 |---|---|
-| [**Tier list**](https://deadlockguide.pages.dev/vi/tiers/) | Xếp bậc tướng theo tỉ lệ thắng ở chế độ Thường, Xếp hạng và Street Brawl; Xếp hạng lọc được theo rank |
-| [**Tướng**](https://deadlockguide.pages.dev/vi/heroes/) | Trang bị, thứ tự nâng kỹ năng, khắc chế, đồng đội và build |
-| [**Trang bị**](https://deadlockguide.pages.dev/vi/items/) | Cả cửa hàng xếp theo giá và nhóm, kèm chỉ số, thành phần và hướng nâng cấp |
-| [**Bản đồ**](https://deadlockguide.pages.dev/vi/map/) | Tương tác, có lớp hiển thị và thời gian trong trận |
-| [**Mốc thời gian**](https://deadlockguide.pages.dev/vi/timings/) | Mọi thứ xuất hiện và tái xuất hiện lúc nào |
-| [**Tra cứu người chơi**](https://deadlockguide.pages.dev/vi/tracker/) | Rank, tỉ lệ thắng, KDA, phong cách chơi, tướng hay dùng và các trận gần đây của người chơi có dữ liệu |
-| [**Hướng dẫn**](https://deadlockguide.pages.dev/vi/basics/) | Cơ bản và [macro](https://deadlockguide.pages.dev/vi/macro/) cho người mới, cùng [bài viết](https://deadlockguide.pages.dev/vi/posts/) về giảm hồi máu, last hit, mục tiêu và nhiều chủ đề khác |
-| [**Bản cập nhật**](https://deadlockguide.pages.dev/vi/patches/) | Patch notes chính thức của Valve, gom về một chỗ |
+| [**Tier list**](https://deadlock.nguyenthanhhuy.online/vi/tiers/) | Xếp bậc tướng theo tỉ lệ thắng ở chế độ Thường, Xếp hạng và Street Brawl; Xếp hạng lọc được theo rank |
+| [**Tướng**](https://deadlock.nguyenthanhhuy.online/vi/heroes/) | Trang bị, thứ tự nâng kỹ năng, khắc chế, đồng đội và build |
+| [**Trang bị**](https://deadlock.nguyenthanhhuy.online/vi/items/) | Cả cửa hàng xếp theo giá và nhóm, kèm chỉ số, thành phần và hướng nâng cấp |
+| [**Bản đồ**](https://deadlock.nguyenthanhhuy.online/vi/map/) | Tương tác, có lớp hiển thị và thời gian trong trận |
+| [**Mốc thời gian**](https://deadlock.nguyenthanhhuy.online/vi/timings/) | Mọi thứ xuất hiện và tái xuất hiện lúc nào |
+| [**Tra cứu người chơi**](https://deadlock.nguyenthanhhuy.online/vi/tracker/) | Rank, tỉ lệ thắng, KDA, phong cách chơi, tướng hay dùng và các trận gần đây của người chơi có dữ liệu |
+| [**Hướng dẫn**](https://deadlock.nguyenthanhhuy.online/vi/basics/) | Cơ bản và [macro](https://deadlock.nguyenthanhhuy.online/vi/macro/) cho người mới, cùng [bài viết](https://deadlock.nguyenthanhhuy.online/vi/posts/) về giảm hồi máu, last hit, mục tiêu và nhiều chủ đề khác |
+| [**Bản cập nhật**](https://deadlock.nguyenthanhhuy.online/vi/patches/) | Patch notes chính thức của Valve, gom về một chỗ |
 
 ## Vì sao nên lưu lại trang này
 
@@ -57,7 +57,7 @@ Chọn 0:00, 2:00, 5:00, 8:00 hoặc 10:00, [bản đồ](https://deadlockguide.
 
 <div align="center">
 
-### [Tìm build cho trận tới](https://deadlockguide.pages.dev/vi/heroes/)
+### [Tìm build cho trận tới](https://deadlock.nguyenthanhhuy.online/vi/heroes/)
 
 </div>
 

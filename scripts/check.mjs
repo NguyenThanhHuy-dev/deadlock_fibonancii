@@ -60,13 +60,13 @@ for (const f of readdirSync('dist', { recursive: true }).filter((f) => f.endsWit
 }
 
 assert.ok(existsSync('dist/og.jpg'), 'preview image missing');
-assert.match(readFileSync('dist/index.html', 'utf8'), /og:image" content="https:\/\/deadlockguide\.pages\.dev\/og\.jpg"/, 'root preview tag');
+assert.match(readFileSync('dist/index.html', 'utf8'), /og:image" content="https:\/\/deadlock\.nguyenthanhhuy\.online\/og\.jpg"/, 'root preview tag');
 const locs = [...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/[^/]+\/([^<]+)<\/loc>/g)].map((m) => m[1]);
 assert.ok(locs.length > 100, 'sitemap too small');
 const seen = new Set();
 for (const p of locs) {
   const html = readFileSync(`dist/${p}index.html`, 'utf8');
-  assert.ok(html.includes(`<link rel="canonical" href="https://deadlockguide.pages.dev/${p}">`), `${p}: canonical`);
+  assert.ok(html.includes(`<link rel="canonical" href="https://deadlock.nguyenthanhhuy.online/${p}">`), `${p}: canonical`);
   const title = html.match(/<title>([^<]+)<\/title>/)[1];
   const description = html.match(/<meta name="description" content="([^"]+)">/)?.[1];
   assert.ok(description, `${p}: description`);
