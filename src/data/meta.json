@@ -1,8 +1,8 @@
 {
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-26",
   "source": "https://api.deadlock-api.com",
   "game": {
-    "version": 6961,
+    "version": 6965,
     "date": "2026-12-25"
   },
   "patch": {
