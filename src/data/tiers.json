@@ -1,317 +1,317 @@
 {
-  "from": "2026-12-13",
-  "to": "2026-12-27",
+  "from": "2026-12-14",
+  "to": "2026-12-28",
   "minMatches": 200,
   "brackets": [
     {
       "mode": "standard",
       "rank": "all",
-      "matches": 2484740,
+      "matches": 2467169,
       "heroes": [
         {
           "slug": "graves",
-          "matches": 1042384,
+          "matches": 1033939,
           "winRate": 0.571,
-          "pickRate": 0.42,
+          "pickRate": 0.419,
           "tier": "S"
         },
         {
           "slug": "paige",
-          "matches": 727119,
+          "matches": 722566,
           "winRate": 0.568,
           "pickRate": 0.293,
           "tier": "S"
         },
         {
           "slug": "seven",
-          "matches": 952924,
+          "matches": 944808,
           "winRate": 0.566,
-          "pickRate": 0.384,
+          "pickRate": 0.383,
           "tier": "S"
         },
         {
           "slug": "rat-king",
-          "matches": 967153,
+          "matches": 956146,
           "winRate": 0.56,
-          "pickRate": 0.389,
+          "pickRate": 0.388,
           "tier": "S"
         },
         {
           "slug": "haze",
-          "matches": 1068207,
-          "winRate": 0.547,
+          "matches": 1061887,
+          "winRate": 0.546,
           "pickRate": 0.43,
           "tier": "S"
         },
         {
           "slug": "baba",
-          "matches": 216857,
-          "winRate": 0.533,
-          "pickRate": 0.087,
+          "matches": 217485,
+          "winRate": 0.534,
+          "pickRate": 0.088,
           "tier": "S"
         },
         {
           "slug": "lady-geist",
-          "matches": 614954,
+          "matches": 609734,
           "winRate": 0.531,
           "pickRate": 0.247,
           "tier": "S"
         },
         {
           "slug": "victor",
-          "matches": 687574,
+          "matches": 679090,
           "winRate": 0.531,
-          "pickRate": 0.277,
+          "pickRate": 0.275,
           "tier": "S"
         },
         {
           "slug": "dynamo",
-          "matches": 702564,
+          "matches": 696961,
           "winRate": 0.525,
-          "pickRate": 0.283,
+          "pickRate": 0.282,
           "tier": "A"
         },
         {
           "slug": "lash",
-          "matches": 916126,
-          "winRate": 0.523,
-          "pickRate": 0.369,
+          "matches": 908153,
+          "winRate": 0.524,
+          "pickRate": 0.368,
           "tier": "A"
         },
         {
           "slug": "drifter",
-          "matches": 1198107,
+          "matches": 1189691,
           "winRate": 0.52,
           "pickRate": 0.482,
           "tier": "A"
         },
         {
           "slug": "abrams",
-          "matches": 837118,
+          "matches": 831733,
           "winRate": 0.517,
           "pickRate": 0.337,
           "tier": "A"
         },
         {
           "slug": "ivy",
-          "matches": 476950,
+          "matches": 472430,
           "winRate": 0.514,
-          "pickRate": 0.192,
+          "pickRate": 0.191,
           "tier": "A"
         },
         {
           "slug": "deadman-danny",
-          "matches": 480720,
+          "matches": 476537,
           "winRate": 0.513,
           "pickRate": 0.193,
           "tier": "A"
         },
         {
           "slug": "nurse-harrow",
-          "matches": 547936,
+          "matches": 544613,
           "winRate": 0.513,
           "pickRate": 0.221,
           "tier": "A"
         },
         {
           "slug": "warden",
-          "matches": 533137,
+          "matches": 525155,
           "winRate": 0.512,
-          "pickRate": 0.215,
+          "pickRate": 0.213,
           "tier": "A"
         },
         {
           "slug": "mcginnis",
-          "matches": 399088,
+          "matches": 396774,
           "winRate": 0.51,
           "pickRate": 0.161,
           "tier": "A"
         },
         {
           "slug": "apollo",
-          "matches": 687622,
-          "winRate": 0.5,
-          "pickRate": 0.277,
+          "matches": 686346,
+          "winRate": 0.501,
+          "pickRate": 0.278,
           "tier": "B"
         },
         {
           "slug": "infernus",
-          "matches": 860997,
+          "matches": 856224,
           "winRate": 0.497,
           "pickRate": 0.347,
           "tier": "B"
         },
         {
           "slug": "kelvin",
-          "matches": 209698,
+          "matches": 205805,
           "winRate": 0.497,
-          "pickRate": 0.084,
+          "pickRate": 0.083,
           "tier": "B"
         },
         {
           "slug": "violet",
-          "matches": 520695,
+          "matches": 514976,
           "winRate": 0.494,
-          "pickRate": 0.21,
+          "pickRate": 0.209,
           "tier": "B"
         },
         {
           "slug": "calico",
-          "matches": 481088,
+          "matches": 475178,
           "winRate": 0.491,
-          "pickRate": 0.194,
+          "pickRate": 0.193,
           "tier": "B"
         },
         {
           "slug": "vindicta",
-          "matches": 737335,
+          "matches": 735104,
           "winRate": 0.49,
-          "pickRate": 0.297,
+          "pickRate": 0.298,
           "tier": "B"
         },
         {
           "slug": "celeste",
-          "matches": 839912,
+          "matches": 835389,
           "winRate": 0.489,
-          "pickRate": 0.338,
+          "pickRate": 0.339,
           "tier": "C"
         },
         {
           "slug": "billy",
-          "matches": 937018,
+          "matches": 927811,
           "winRate": 0.488,
-          "pickRate": 0.377,
+          "pickRate": 0.376,
           "tier": "C"
         },
         {
           "slug": "mo-krill",
-          "matches": 386245,
-          "winRate": 0.485,
+          "matches": 382072,
+          "winRate": 0.486,
           "pickRate": 0.155,
           "tier": "C"
         },
         {
           "slug": "solomon",
-          "matches": 320680,
+          "matches": 313526,
           "winRate": 0.485,
-          "pickRate": 0.129,
+          "pickRate": 0.127,
           "tier": "C"
         },
         {
           "slug": "bebop",
-          "matches": 1125813,
+          "matches": 1115343,
           "winRate": 0.484,
-          "pickRate": 0.453,
+          "pickRate": 0.452,
           "tier": "C"
         },
         {
           "slug": "grey-talon",
-          "matches": 443360,
+          "matches": 438308,
           "winRate": 0.481,
           "pickRate": 0.178,
           "tier": "C"
         },
         {
           "slug": "vyper",
-          "matches": 424706,
+          "matches": 420743,
           "winRate": 0.477,
           "pickRate": 0.171,
           "tier": "C"
         },
         {
           "slug": "yamato",
-          "matches": 601068,
+          "matches": 593599,
           "winRate": 0.477,
-          "pickRate": 0.242,
+          "pickRate": 0.241,
           "tier": "C"
         },
         {
           "slug": "silver",
-          "matches": 883732,
-          "winRate": 0.474,
-          "pickRate": 0.356,
+          "matches": 876407,
+          "winRate": 0.473,
+          "pickRate": 0.355,
           "tier": "C"
         },
         {
           "slug": "rem",
-          "matches": 936609,
+          "matches": 934179,
           "winRate": 0.469,
-          "pickRate": 0.377,
-          "tier": "D"
-        },
-        {
-          "slug": "shiv",
-          "matches": 1367876,
-          "winRate": 0.467,
-          "pickRate": 0.551,
+          "pickRate": 0.379,
           "tier": "D"
         },
         {
           "slug": "wraith",
-          "matches": 500508,
+          "matches": 495732,
           "winRate": 0.467,
           "pickRate": 0.201,
           "tier": "D"
         },
         {
           "slug": "paradox",
-          "matches": 659373,
+          "matches": 658987,
           "winRate": 0.466,
-          "pickRate": 0.265,
+          "pickRate": 0.267,
+          "tier": "D"
+        },
+        {
+          "slug": "shiv",
+          "matches": 1381314,
+          "winRate": 0.466,
+          "pickRate": 0.56,
           "tier": "D"
         },
         {
           "slug": "holliday",
-          "matches": 482524,
+          "matches": 479678,
           "winRate": 0.464,
           "pickRate": 0.194,
           "tier": "D"
         },
         {
           "slug": "viscous",
-          "matches": 375080,
+          "matches": 369229,
           "winRate": 0.464,
-          "pickRate": 0.151,
+          "pickRate": 0.15,
           "tier": "D"
         },
         {
           "slug": "sinclair",
-          "matches": 318769,
+          "matches": 314032,
           "winRate": 0.46,
-          "pickRate": 0.128,
+          "pickRate": 0.127,
           "tier": "D"
         },
         {
           "slug": "the-doorman",
-          "matches": 534793,
+          "matches": 531145,
           "winRate": 0.455,
           "pickRate": 0.215,
           "tier": "D"
         },
         {
           "slug": "venator",
-          "matches": 1105124,
+          "matches": 1100055,
           "winRate": 0.451,
-          "pickRate": 0.445,
+          "pickRate": 0.446,
           "tier": "D"
         },
         {
           "slug": "mina",
-          "matches": 868120,
+          "matches": 862908,
           "winRate": 0.447,
-          "pickRate": 0.349,
+          "pickRate": 0.35,
           "tier": "D"
         },
         {
           "slug": "mirage",
-          "matches": 386141,
+          "matches": 384629,
           "winRate": 0.446,
-          "pickRate": 0.155,
+          "pickRate": 0.156,
           "tier": "D"
         },
         {
           "slug": "pocket",
-          "matches": 453072,
+          "matches": 449608,
           "winRate": 0.442,
           "pickRate": 0.182,
           "tier": "D"
@@ -321,313 +321,313 @@
     {
       "mode": "ranked",
       "rank": "all",
-      "matches": 539696,
+      "matches": 538687,
       "heroes": [
         {
           "slug": "baba",
-          "matches": 33111,
+          "matches": 33602,
           "winRate": 0.557,
-          "pickRate": 0.061,
+          "pickRate": 0.062,
           "tier": "S"
         },
         {
           "slug": "seven",
-          "matches": 249398,
-          "winRate": 0.556,
-          "pickRate": 0.462,
-          "tier": "S"
-        },
-        {
-          "slug": "graves",
-          "matches": 209399,
-          "winRate": 0.547,
-          "pickRate": 0.388,
+          "matches": 249279,
+          "winRate": 0.555,
+          "pickRate": 0.463,
           "tier": "S"
         },
         {
           "slug": "paige",
-          "matches": 219695,
+          "matches": 219216,
           "winRate": 0.547,
           "pickRate": 0.407,
           "tier": "S"
         },
         {
+          "slug": "graves",
+          "matches": 208910,
+          "winRate": 0.546,
+          "pickRate": 0.388,
+          "tier": "S"
+        },
+        {
           "slug": "rat-king",
-          "matches": 140301,
+          "matches": 140369,
           "winRate": 0.544,
-          "pickRate": 0.26,
+          "pickRate": 0.261,
           "tier": "S"
         },
         {
           "slug": "haze",
-          "matches": 290491,
+          "matches": 289935,
           "winRate": 0.533,
           "pickRate": 0.538,
           "tier": "S"
         },
         {
           "slug": "lash",
-          "matches": 256374,
-          "winRate": 0.532,
-          "pickRate": 0.475,
+          "matches": 255533,
+          "winRate": 0.531,
+          "pickRate": 0.474,
           "tier": "S"
         },
         {
           "slug": "victor",
-          "matches": 135895,
-          "winRate": 0.532,
-          "pickRate": 0.252,
+          "matches": 135302,
+          "winRate": 0.531,
+          "pickRate": 0.251,
           "tier": "S"
         },
         {
           "slug": "dynamo",
-          "matches": 172230,
+          "matches": 172204,
           "winRate": 0.525,
-          "pickRate": 0.319,
+          "pickRate": 0.32,
           "tier": "A"
         },
         {
           "slug": "lady-geist",
-          "matches": 160981,
+          "matches": 160406,
           "winRate": 0.523,
           "pickRate": 0.298,
           "tier": "A"
         },
         {
           "slug": "abrams",
-          "matches": 193146,
-          "winRate": 0.521,
-          "pickRate": 0.358,
+          "matches": 192303,
+          "winRate": 0.522,
+          "pickRate": 0.357,
           "tier": "A"
         },
         {
           "slug": "apollo",
-          "matches": 123255,
+          "matches": 123544,
           "winRate": 0.519,
-          "pickRate": 0.228,
-          "tier": "A"
-        },
-        {
-          "slug": "mcginnis",
-          "matches": 86301,
-          "winRate": 0.517,
-          "pickRate": 0.16,
+          "pickRate": 0.229,
           "tier": "A"
         },
         {
           "slug": "drifter",
-          "matches": 270039,
+          "matches": 270667,
+          "winRate": 0.517,
+          "pickRate": 0.502,
+          "tier": "A"
+        },
+        {
+          "slug": "mcginnis",
+          "matches": 86497,
           "winRate": 0.516,
-          "pickRate": 0.5,
+          "pickRate": 0.161,
           "tier": "A"
         },
         {
           "slug": "vyper",
-          "matches": 81764,
-          "winRate": 0.515,
-          "pickRate": 0.152,
+          "matches": 81501,
+          "winRate": 0.516,
+          "pickRate": 0.151,
           "tier": "A"
         },
         {
           "slug": "solomon",
-          "matches": 46955,
-          "winRate": 0.51,
-          "pickRate": 0.087,
+          "matches": 46533,
+          "winRate": 0.511,
+          "pickRate": 0.086,
           "tier": "A"
         },
         {
           "slug": "ivy",
-          "matches": 111051,
+          "matches": 110367,
           "winRate": 0.509,
-          "pickRate": 0.206,
+          "pickRate": 0.205,
           "tier": "B"
         },
         {
           "slug": "warden",
-          "matches": 130496,
-          "winRate": 0.507,
-          "pickRate": 0.242,
+          "matches": 129978,
+          "winRate": 0.508,
+          "pickRate": 0.241,
           "tier": "B"
         },
         {
           "slug": "nurse-harrow",
-          "matches": 100170,
+          "matches": 99952,
           "winRate": 0.505,
           "pickRate": 0.186,
           "tier": "B"
         },
         {
           "slug": "calico",
-          "matches": 117541,
+          "matches": 116763,
           "winRate": 0.504,
-          "pickRate": 0.218,
+          "pickRate": 0.217,
           "tier": "B"
         },
         {
           "slug": "deadman-danny",
-          "matches": 66196,
-          "winRate": 0.502,
-          "pickRate": 0.123,
+          "matches": 65634,
+          "winRate": 0.5,
+          "pickRate": 0.122,
           "tier": "B"
         },
         {
           "slug": "violet",
-          "matches": 84978,
+          "matches": 84581,
           "winRate": 0.497,
           "pickRate": 0.157,
           "tier": "B"
         },
         {
           "slug": "vindicta",
-          "matches": 179427,
+          "matches": 179506,
           "winRate": 0.495,
-          "pickRate": 0.332,
-          "tier": "B"
-        },
-        {
-          "slug": "billy",
-          "matches": 179757,
-          "winRate": 0.494,
           "pickRate": 0.333,
           "tier": "B"
         },
         {
-          "slug": "silver",
-          "matches": 149457,
-          "winRate": 0.49,
-          "pickRate": 0.277,
+          "slug": "billy",
+          "matches": 178672,
+          "winRate": 0.493,
+          "pickRate": 0.332,
           "tier": "B"
         },
         {
-          "slug": "yamato",
-          "matches": 126405,
-          "winRate": 0.486,
-          "pickRate": 0.234,
+          "slug": "silver",
+          "matches": 149435,
+          "winRate": 0.489,
+          "pickRate": 0.277,
           "tier": "C"
         },
         {
-          "slug": "celeste",
-          "matches": 138923,
-          "winRate": 0.484,
-          "pickRate": 0.257,
+          "slug": "yamato",
+          "matches": 125601,
+          "winRate": 0.486,
+          "pickRate": 0.233,
           "tier": "C"
         },
         {
           "slug": "infernus",
-          "matches": 243109,
-          "winRate": 0.484,
-          "pickRate": 0.45,
+          "matches": 243129,
+          "winRate": 0.485,
+          "pickRate": 0.451,
           "tier": "C"
         },
         {
-          "slug": "mo-krill",
-          "matches": 88660,
-          "winRate": 0.483,
-          "pickRate": 0.164,
+          "slug": "celeste",
+          "matches": 139638,
+          "winRate": 0.484,
+          "pickRate": 0.259,
           "tier": "C"
         },
         {
           "slug": "kelvin",
-          "matches": 50923,
-          "winRate": 0.481,
-          "pickRate": 0.094,
+          "matches": 50066,
+          "winRate": 0.482,
+          "pickRate": 0.093,
+          "tier": "C"
+        },
+        {
+          "slug": "mo-krill",
+          "matches": 88243,
+          "winRate": 0.482,
+          "pickRate": 0.164,
           "tier": "C"
         },
         {
           "slug": "holliday",
-          "matches": 130812,
-          "winRate": 0.478,
+          "matches": 130459,
+          "winRate": 0.479,
           "pickRate": 0.242,
           "tier": "C"
         },
         {
           "slug": "shiv",
-          "matches": 271627,
+          "matches": 272970,
           "winRate": 0.478,
-          "pickRate": 0.503,
+          "pickRate": 0.507,
           "tier": "C"
         },
         {
           "slug": "sinclair",
-          "matches": 62303,
-          "winRate": 0.474,
+          "matches": 61863,
+          "winRate": 0.473,
           "pickRate": 0.115,
           "tier": "C"
         },
         {
           "slug": "viscous",
-          "matches": 74527,
-          "winRate": 0.471,
-          "pickRate": 0.138,
+          "matches": 73792,
+          "winRate": 0.472,
+          "pickRate": 0.137,
           "tier": "C"
         },
         {
           "slug": "bebop",
-          "matches": 258959,
-          "winRate": 0.47,
+          "matches": 258350,
+          "winRate": 0.471,
           "pickRate": 0.48,
           "tier": "C"
         },
         {
           "slug": "paradox",
-          "matches": 165500,
+          "matches": 166065,
           "winRate": 0.467,
-          "pickRate": 0.307,
+          "pickRate": 0.308,
           "tier": "D"
         },
         {
           "slug": "wraith",
-          "matches": 134299,
+          "matches": 133222,
           "winRate": 0.466,
-          "pickRate": 0.249,
+          "pickRate": 0.247,
           "tier": "D"
         },
         {
           "slug": "rem",
-          "matches": 167530,
+          "matches": 167640,
           "winRate": 0.465,
-          "pickRate": 0.31,
+          "pickRate": 0.311,
           "tier": "D"
         },
         {
           "slug": "grey-talon",
-          "matches": 103989,
-          "winRate": 0.463,
-          "pickRate": 0.193,
+          "matches": 103391,
+          "winRate": 0.462,
+          "pickRate": 0.192,
           "tier": "D"
         },
         {
           "slug": "the-doorman",
-          "matches": 97762,
-          "winRate": 0.455,
+          "matches": 97664,
+          "winRate": 0.457,
           "pickRate": 0.181,
           "tier": "D"
         },
         {
           "slug": "venator",
-          "matches": 214896,
-          "winRate": 0.45,
-          "pickRate": 0.398,
+          "matches": 215328,
+          "winRate": 0.451,
+          "pickRate": 0.4,
           "tier": "D"
         },
         {
           "slug": "pocket",
-          "matches": 118133,
-          "winRate": 0.448,
-          "pickRate": 0.219,
+          "matches": 117470,
+          "winRate": 0.449,
+          "pickRate": 0.218,
           "tier": "D"
         },
         {
           "slug": "mina",
-          "matches": 184222,
+          "matches": 183337,
           "winRate": 0.443,
-          "pickRate": 0.341,
+          "pickRate": 0.34,
           "tier": "D"
         },
         {
           "slug": "mirage",
-          "matches": 55363,
-          "winRate": 0.44,
+          "matches": 55326,
+          "winRate": 0.439,
           "pickRate": 0.103,
           "tier": "D"
         }
@@ -636,314 +636,314 @@
     {
       "mode": "ranked",
       "rank": "low",
-      "matches": 251760,
+      "matches": 251009,
       "heroes": [
         {
           "slug": "seven",
-          "matches": 117647,
-          "winRate": 0.558,
-          "pickRate": 0.467,
+          "matches": 117460,
+          "winRate": 0.557,
+          "pickRate": 0.468,
           "tier": "S"
         },
         {
           "slug": "baba",
-          "matches": 14098,
+          "matches": 14328,
           "winRate": 0.556,
-          "pickRate": 0.056,
+          "pickRate": 0.057,
           "tier": "S"
         },
         {
           "slug": "paige",
-          "matches": 107929,
-          "winRate": 0.555,
+          "matches": 107619,
+          "winRate": 0.556,
           "pickRate": 0.429,
           "tier": "S"
         },
         {
           "slug": "graves",
-          "matches": 117888,
-          "winRate": 0.553,
+          "matches": 117582,
+          "winRate": 0.552,
           "pickRate": 0.468,
           "tier": "S"
         },
         {
           "slug": "rat-king",
-          "matches": 83289,
+          "matches": 83312,
           "winRate": 0.549,
-          "pickRate": 0.331,
+          "pickRate": 0.332,
           "tier": "S"
         },
         {
           "slug": "haze",
-          "matches": 127005,
+          "matches": 126534,
           "winRate": 0.538,
           "pickRate": 0.504,
           "tier": "S"
         },
         {
           "slug": "victor",
-          "matches": 74863,
-          "winRate": 0.534,
-          "pickRate": 0.297,
+          "matches": 74366,
+          "winRate": 0.535,
+          "pickRate": 0.296,
           "tier": "S"
         },
         {
           "slug": "lady-geist",
-          "matches": 81499,
-          "winRate": 0.528,
-          "pickRate": 0.324,
+          "matches": 81033,
+          "winRate": 0.527,
+          "pickRate": 0.323,
           "tier": "A"
         },
         {
           "slug": "lash",
-          "matches": 102339,
+          "matches": 101669,
           "winRate": 0.527,
-          "pickRate": 0.406,
+          "pickRate": 0.405,
           "tier": "A"
         },
         {
           "slug": "abrams",
-          "matches": 80081,
-          "winRate": 0.523,
-          "pickRate": 0.318,
+          "matches": 79627,
+          "winRate": 0.525,
+          "pickRate": 0.317,
           "tier": "A"
         },
         {
           "slug": "drifter",
-          "matches": 121454,
-          "winRate": 0.519,
-          "pickRate": 0.482,
+          "matches": 121494,
+          "winRate": 0.52,
+          "pickRate": 0.484,
           "tier": "A"
         },
         {
           "slug": "apollo",
-          "matches": 60971,
+          "matches": 61099,
           "winRate": 0.515,
-          "pickRate": 0.242,
+          "pickRate": 0.243,
           "tier": "A"
         },
         {
           "slug": "dynamo",
-          "matches": 79079,
+          "matches": 78772,
           "winRate": 0.515,
           "pickRate": 0.314,
           "tier": "A"
         },
         {
           "slug": "deadman-danny",
-          "matches": 35114,
-          "winRate": 0.514,
+          "matches": 34893,
+          "winRate": 0.513,
           "pickRate": 0.139,
           "tier": "A"
         },
         {
           "slug": "warden",
-          "matches": 54468,
+          "matches": 54411,
           "winRate": 0.51,
-          "pickRate": 0.216,
+          "pickRate": 0.217,
           "tier": "A"
         },
         {
           "slug": "mcginnis",
-          "matches": 42374,
+          "matches": 42490,
           "winRate": 0.508,
-          "pickRate": 0.168,
+          "pickRate": 0.169,
           "tier": "B"
         },
         {
           "slug": "solomon",
-          "matches": 23416,
-          "winRate": 0.506,
-          "pickRate": 0.093,
+          "matches": 23176,
+          "winRate": 0.508,
+          "pickRate": 0.092,
           "tier": "B"
         },
         {
           "slug": "ivy",
-          "matches": 46930,
+          "matches": 46608,
           "winRate": 0.504,
           "pickRate": 0.186,
           "tier": "B"
         },
         {
           "slug": "vyper",
-          "matches": 35820,
+          "matches": 35593,
           "winRate": 0.503,
           "pickRate": 0.142,
           "tier": "B"
         },
         {
           "slug": "calico",
-          "matches": 45620,
-          "winRate": 0.501,
-          "pickRate": 0.181,
+          "matches": 45176,
+          "winRate": 0.502,
+          "pickRate": 0.18,
           "tier": "B"
         },
         {
           "slug": "nurse-harrow",
-          "matches": 46461,
-          "winRate": 0.5,
-          "pickRate": 0.185,
+          "matches": 46225,
+          "winRate": 0.499,
+          "pickRate": 0.184,
           "tier": "B"
         },
         {
           "slug": "vindicta",
-          "matches": 79231,
+          "matches": 79340,
           "winRate": 0.495,
-          "pickRate": 0.315,
+          "pickRate": 0.316,
           "tier": "B"
         },
         {
           "slug": "billy",
-          "matches": 91433,
-          "winRate": 0.493,
+          "matches": 91019,
+          "winRate": 0.492,
           "pickRate": 0.363,
           "tier": "B"
         },
         {
-          "slug": "violet",
-          "matches": 41929,
+          "slug": "infernus",
+          "matches": 121746,
           "winRate": 0.49,
-          "pickRate": 0.167,
+          "pickRate": 0.485,
           "tier": "B"
         },
         {
-          "slug": "infernus",
-          "matches": 121802,
-          "winRate": 0.489,
-          "pickRate": 0.484,
-          "tier": "C"
+          "slug": "violet",
+          "matches": 41746,
+          "winRate": 0.49,
+          "pickRate": 0.166,
+          "tier": "B"
         },
         {
           "slug": "mo-krill",
-          "matches": 39772,
-          "winRate": 0.489,
-          "pickRate": 0.158,
+          "matches": 39448,
+          "winRate": 0.488,
+          "pickRate": 0.157,
           "tier": "C"
         },
         {
           "slug": "kelvin",
-          "matches": 22612,
-          "winRate": 0.481,
-          "pickRate": 0.09,
+          "matches": 22230,
+          "winRate": 0.483,
+          "pickRate": 0.089,
           "tier": "C"
         },
         {
           "slug": "silver",
-          "matches": 69663,
+          "matches": 69546,
           "winRate": 0.481,
           "pickRate": 0.277,
           "tier": "C"
         },
         {
           "slug": "yamato",
-          "matches": 60936,
+          "matches": 60452,
           "winRate": 0.48,
-          "pickRate": 0.242,
-          "tier": "C"
-        },
-        {
-          "slug": "sinclair",
-          "matches": 29143,
-          "winRate": 0.478,
-          "pickRate": 0.116,
+          "pickRate": 0.241,
           "tier": "C"
         },
         {
           "slug": "celeste",
-          "matches": 74697,
+          "matches": 74723,
+          "winRate": 0.476,
+          "pickRate": 0.298,
+          "tier": "C"
+        },
+        {
+          "slug": "sinclair",
+          "matches": 28783,
           "winRate": 0.475,
-          "pickRate": 0.297,
+          "pickRate": 0.115,
           "tier": "C"
         },
         {
           "slug": "grey-talon",
-          "matches": 45442,
+          "matches": 45048,
           "winRate": 0.473,
-          "pickRate": 0.18,
+          "pickRate": 0.179,
           "tier": "C"
         },
         {
           "slug": "shiv",
-          "matches": 116781,
-          "winRate": 0.473,
-          "pickRate": 0.464,
+          "matches": 117638,
+          "winRate": 0.472,
+          "pickRate": 0.469,
           "tier": "C"
         },
         {
           "slug": "bebop",
-          "matches": 107989,
-          "winRate": 0.47,
+          "matches": 107569,
+          "winRate": 0.471,
           "pickRate": 0.429,
           "tier": "C"
         },
         {
           "slug": "holliday",
-          "matches": 53951,
-          "winRate": 0.468,
+          "matches": 53753,
+          "winRate": 0.469,
           "pickRate": 0.214,
           "tier": "D"
         },
         {
           "slug": "viscous",
-          "matches": 31182,
+          "matches": 30707,
           "winRate": 0.467,
-          "pickRate": 0.124,
+          "pickRate": 0.122,
           "tier": "D"
         },
         {
           "slug": "wraith",
-          "matches": 63702,
+          "matches": 63275,
           "winRate": 0.465,
-          "pickRate": 0.253,
+          "pickRate": 0.252,
           "tier": "D"
         },
         {
           "slug": "rem",
-          "matches": 94981,
+          "matches": 94842,
           "winRate": 0.463,
-          "pickRate": 0.377,
+          "pickRate": 0.378,
           "tier": "D"
         },
         {
           "slug": "paradox",
-          "matches": 65477,
+          "matches": 65639,
           "winRate": 0.46,
-          "pickRate": 0.26,
+          "pickRate": 0.262,
           "tier": "D"
         },
         {
           "slug": "the-doorman",
-          "matches": 49747,
-          "winRate": 0.459,
-          "pickRate": 0.198,
+          "matches": 49828,
+          "winRate": 0.46,
+          "pickRate": 0.199,
           "tier": "D"
         },
         {
           "slug": "pocket",
-          "matches": 48676,
-          "winRate": 0.447,
+          "matches": 48325,
+          "winRate": 0.448,
           "pickRate": 0.193,
           "tier": "D"
         },
         {
           "slug": "venator",
-          "matches": 97191,
+          "matches": 97074,
           "winRate": 0.446,
-          "pickRate": 0.386,
+          "pickRate": 0.387,
           "tier": "D"
         },
         {
           "slug": "mirage",
-          "matches": 25844,
-          "winRate": 0.443,
+          "matches": 25780,
+          "winRate": 0.441,
           "pickRate": 0.103,
           "tier": "D"
         },
         {
           "slug": "mina",
-          "matches": 90594,
+          "matches": 90131,
           "winRate": 0.437,
-          "pickRate": 0.36,
+          "pickRate": 0.359,
           "tier": "D"
         }
       ]
@@ -951,314 +951,314 @@
     {
       "mode": "ranked",
       "rank": "mid",
-      "matches": 215382,
+      "matches": 214764,
       "heroes": [
         {
           "slug": "baba",
-          "matches": 12862,
-          "winRate": 0.563,
+          "matches": 12924,
+          "winRate": 0.562,
           "pickRate": 0.06,
           "tier": "S"
         },
         {
           "slug": "seven",
-          "matches": 101232,
+          "matches": 101080,
           "winRate": 0.555,
-          "pickRate": 0.47,
+          "pickRate": 0.471,
           "tier": "S"
         },
         {
           "slug": "graves",
-          "matches": 74785,
+          "matches": 74517,
           "winRate": 0.543,
           "pickRate": 0.347,
           "tier": "S"
         },
         {
           "slug": "paige",
-          "matches": 87004,
+          "matches": 86823,
           "winRate": 0.542,
           "pickRate": 0.404,
           "tier": "S"
         },
         {
           "slug": "rat-king",
-          "matches": 47674,
-          "winRate": 0.54,
-          "pickRate": 0.221,
+          "matches": 47614,
+          "winRate": 0.539,
+          "pickRate": 0.222,
           "tier": "S"
         },
         {
           "slug": "dynamo",
-          "matches": 71314,
+          "matches": 71399,
           "winRate": 0.532,
-          "pickRate": 0.331,
-          "tier": "S"
-        },
-        {
-          "slug": "haze",
-          "matches": 120667,
-          "winRate": 0.532,
-          "pickRate": 0.56,
+          "pickRate": 0.332,
           "tier": "S"
         },
         {
           "slug": "lash",
-          "matches": 111894,
+          "matches": 111482,
           "winRate": 0.532,
-          "pickRate": 0.52,
+          "pickRate": 0.519,
           "tier": "S"
         },
         {
           "slug": "victor",
-          "matches": 49436,
+          "matches": 49254,
           "winRate": 0.531,
-          "pickRate": 0.23,
+          "pickRate": 0.229,
+          "tier": "S"
+        },
+        {
+          "slug": "haze",
+          "matches": 120343,
+          "winRate": 0.53,
+          "pickRate": 0.56,
           "tier": "S"
         },
         {
           "slug": "apollo",
-          "matches": 46611,
+          "matches": 46743,
           "winRate": 0.525,
-          "pickRate": 0.216,
+          "pickRate": 0.218,
           "tier": "A"
         },
         {
           "slug": "mcginnis",
-          "matches": 32191,
+          "matches": 32208,
           "winRate": 0.523,
-          "pickRate": 0.149,
+          "pickRate": 0.15,
           "tier": "A"
         },
         {
           "slug": "abrams",
-          "matches": 83022,
-          "winRate": 0.52,
-          "pickRate": 0.385,
+          "matches": 82443,
+          "winRate": 0.521,
+          "pickRate": 0.384,
           "tier": "A"
         },
         {
           "slug": "vyper",
-          "matches": 32790,
-          "winRate": 0.52,
+          "matches": 32749,
+          "winRate": 0.521,
           "pickRate": 0.152,
           "tier": "A"
         },
         {
           "slug": "lady-geist",
-          "matches": 61826,
-          "winRate": 0.518,
+          "matches": 61603,
+          "winRate": 0.519,
           "pickRate": 0.287,
           "tier": "A"
         },
         {
           "slug": "drifter",
-          "matches": 109440,
-          "winRate": 0.515,
-          "pickRate": 0.508,
-          "tier": "A"
-        },
-        {
-          "slug": "ivy",
-          "matches": 46860,
-          "winRate": 0.514,
-          "pickRate": 0.218,
+          "matches": 109693,
+          "winRate": 0.516,
+          "pickRate": 0.511,
           "tier": "A"
         },
         {
           "slug": "solomon",
-          "matches": 16893,
-          "winRate": 0.511,
+          "matches": 16738,
+          "winRate": 0.514,
           "pickRate": 0.078,
           "tier": "A"
         },
         {
+          "slug": "ivy",
+          "matches": 46382,
+          "winRate": 0.513,
+          "pickRate": 0.216,
+          "tier": "A"
+        },
+        {
           "slug": "calico",
-          "matches": 51055,
+          "matches": 50680,
           "winRate": 0.509,
-          "pickRate": 0.237,
+          "pickRate": 0.236,
           "tier": "B"
         },
         {
           "slug": "nurse-harrow",
-          "matches": 40319,
+          "matches": 40167,
           "winRate": 0.509,
           "pickRate": 0.187,
           "tier": "B"
         },
         {
           "slug": "warden",
-          "matches": 53505,
-          "winRate": 0.504,
-          "pickRate": 0.248,
+          "matches": 52991,
+          "winRate": 0.505,
+          "pickRate": 0.247,
           "tier": "B"
         },
         {
           "slug": "violet",
-          "matches": 31619,
-          "winRate": 0.501,
-          "pickRate": 0.147,
+          "matches": 31293,
+          "winRate": 0.5,
+          "pickRate": 0.146,
           "tier": "B"
         },
         {
           "slug": "silver",
-          "matches": 57763,
-          "winRate": 0.498,
-          "pickRate": 0.268,
+          "matches": 57677,
+          "winRate": 0.497,
+          "pickRate": 0.269,
           "tier": "B"
         },
         {
           "slug": "vindicta",
-          "matches": 74459,
+          "matches": 74284,
           "winRate": 0.496,
           "pickRate": 0.346,
           "tier": "B"
         },
         {
           "slug": "billy",
-          "matches": 67194,
+          "matches": 66563,
           "winRate": 0.495,
-          "pickRate": 0.312,
+          "pickRate": 0.31,
           "tier": "B"
         },
         {
           "slug": "deadman-danny",
-          "matches": 23138,
-          "winRate": 0.493,
+          "matches": 22874,
+          "winRate": 0.491,
           "pickRate": 0.107,
           "tier": "B"
         },
         {
           "slug": "yamato",
-          "matches": 48125,
+          "matches": 47789,
           "winRate": 0.491,
           "pickRate": 0.223,
           "tier": "B"
         },
         {
           "slug": "celeste",
-          "matches": 48030,
-          "winRate": 0.488,
-          "pickRate": 0.223,
-          "tier": "C"
-        },
-        {
-          "slug": "holliday",
-          "matches": 57223,
-          "winRate": 0.482,
-          "pickRate": 0.266,
+          "matches": 48398,
+          "winRate": 0.489,
+          "pickRate": 0.225,
           "tier": "C"
         },
         {
           "slug": "kelvin",
-          "matches": 21477,
+          "matches": 20988,
+          "winRate": 0.483,
+          "pickRate": 0.098,
+          "tier": "C"
+        },
+        {
+          "slug": "holliday",
+          "matches": 56926,
           "winRate": 0.482,
-          "pickRate": 0.1,
+          "pickRate": 0.265,
           "tier": "C"
         },
         {
           "slug": "mo-krill",
-          "matches": 36994,
-          "winRate": 0.48,
-          "pickRate": 0.172,
+          "matches": 36810,
+          "winRate": 0.479,
+          "pickRate": 0.171,
           "tier": "C"
         },
         {
           "slug": "infernus",
-          "matches": 95364,
-          "winRate": 0.479,
-          "pickRate": 0.443,
+          "matches": 95254,
+          "winRate": 0.478,
+          "pickRate": 0.444,
           "tier": "C"
         },
         {
           "slug": "shiv",
-          "matches": 113613,
-          "winRate": 0.479,
-          "pickRate": 0.527,
+          "matches": 113963,
+          "winRate": 0.478,
+          "pickRate": 0.531,
           "tier": "C"
         },
         {
           "slug": "viscous",
-          "matches": 31663,
-          "winRate": 0.475,
+          "matches": 31506,
+          "winRate": 0.477,
           "pickRate": 0.147,
           "tier": "C"
         },
         {
           "slug": "paradox",
-          "matches": 69933,
-          "winRate": 0.468,
-          "pickRate": 0.325,
+          "matches": 70086,
+          "winRate": 0.469,
+          "pickRate": 0.326,
           "tier": "D"
         },
         {
           "slug": "sinclair",
-          "matches": 23533,
+          "matches": 23422,
           "winRate": 0.468,
           "pickRate": 0.109,
           "tier": "D"
         },
         {
           "slug": "bebop",
-          "matches": 111300,
+          "matches": 110930,
           "winRate": 0.467,
           "pickRate": 0.517,
           "tier": "D"
         },
         {
           "slug": "wraith",
-          "matches": 55314,
-          "winRate": 0.466,
-          "pickRate": 0.257,
+          "matches": 54738,
+          "winRate": 0.467,
+          "pickRate": 0.255,
           "tier": "D"
         },
         {
           "slug": "rem",
-          "matches": 57457,
-          "winRate": 0.465,
-          "pickRate": 0.267,
-          "tier": "D"
-        },
-        {
-          "slug": "grey-talon",
-          "matches": 42768,
-          "winRate": 0.456,
-          "pickRate": 0.199,
+          "matches": 57581,
+          "winRate": 0.464,
+          "pickRate": 0.268,
           "tier": "D"
         },
         {
           "slug": "venator",
-          "matches": 87416,
-          "winRate": 0.453,
-          "pickRate": 0.406,
+          "matches": 87669,
+          "winRate": 0.455,
+          "pickRate": 0.408,
+          "tier": "D"
+        },
+        {
+          "slug": "grey-talon",
+          "matches": 42654,
+          "winRate": 0.454,
+          "pickRate": 0.199,
           "tier": "D"
         },
         {
           "slug": "the-doorman",
-          "matches": 37434,
-          "winRate": 0.45,
+          "matches": 37328,
+          "winRate": 0.454,
           "pickRate": 0.174,
           "tier": "D"
         },
         {
           "slug": "pocket",
-          "matches": 49759,
-          "winRate": 0.447,
-          "pickRate": 0.231,
+          "matches": 49352,
+          "winRate": 0.448,
+          "pickRate": 0.23,
           "tier": "D"
         },
         {
           "slug": "mina",
-          "matches": 69439,
-          "winRate": 0.446,
-          "pickRate": 0.322,
+          "matches": 69020,
+          "winRate": 0.447,
+          "pickRate": 0.321,
           "tier": "D"
         },
         {
           "slug": "mirage",
-          "matches": 22188,
-          "winRate": 0.436,
-          "pickRate": 0.103,
+          "matches": 22229,
+          "winRate": 0.435,
+          "pickRate": 0.104,
           "tier": "D"
         }
       ]
@@ -1266,314 +1266,314 @@
     {
       "mode": "ranked",
       "rank": "high",
-      "matches": 72542,
+      "matches": 72903,
       "heroes": [
         {
           "slug": "baba",
-          "matches": 6151,
+          "matches": 6350,
           "winRate": 0.55,
-          "pickRate": 0.085,
+          "pickRate": 0.087,
           "tier": "S"
         },
         {
           "slug": "seven",
-          "matches": 30510,
+          "matches": 30731,
           "winRate": 0.547,
-          "pickRate": 0.421,
+          "pickRate": 0.422,
           "tier": "S"
         },
         {
           "slug": "lash",
-          "matches": 42136,
-          "winRate": 0.541,
+          "matches": 42377,
+          "winRate": 0.54,
           "pickRate": 0.581,
           "tier": "S"
         },
         {
-          "slug": "dynamo",
-          "matches": 21836,
-          "winRate": 0.539,
-          "pickRate": 0.301,
-          "tier": "S"
-        },
-        {
           "slug": "vyper",
-          "matches": 13151,
-          "winRate": 0.537,
-          "pickRate": 0.181,
+          "matches": 13156,
+          "winRate": 0.539,
+          "pickRate": 0.18,
           "tier": "S"
         },
         {
-          "slug": "paige",
-          "matches": 24758,
-          "winRate": 0.531,
-          "pickRate": 0.341,
+          "slug": "dynamo",
+          "matches": 22032,
+          "winRate": 0.537,
+          "pickRate": 0.302,
           "tier": "S"
         },
         {
           "slug": "mcginnis",
-          "matches": 11734,
-          "winRate": 0.53,
+          "matches": 11797,
+          "winRate": 0.528,
           "pickRate": 0.162,
-          "tier": "S"
+          "tier": "A"
+        },
+        {
+          "slug": "paige",
+          "matches": 24771,
+          "winRate": 0.528,
+          "pickRate": 0.34,
+          "tier": "A"
         },
         {
           "slug": "graves",
-          "matches": 16720,
-          "winRate": 0.522,
-          "pickRate": 0.23,
+          "matches": 16805,
+          "winRate": 0.523,
+          "pickRate": 0.231,
           "tier": "A"
         },
         {
           "slug": "haze",
-          "matches": 42812,
-          "winRate": 0.522,
-          "pickRate": 0.59,
-          "tier": "A"
-        },
-        {
-          "slug": "solomon",
-          "matches": 6646,
-          "winRate": 0.521,
-          "pickRate": 0.092,
+          "matches": 43052,
+          "winRate": 0.523,
+          "pickRate": 0.591,
           "tier": "A"
         },
         {
           "slug": "rat-king",
-          "matches": 9334,
-          "winRate": 0.518,
+          "matches": 9440,
+          "winRate": 0.521,
           "pickRate": 0.129,
           "tier": "A"
         },
         {
-          "slug": "victor",
-          "matches": 11594,
-          "winRate": 0.518,
-          "pickRate": 0.16,
-          "tier": "A"
-        },
-        {
-          "slug": "abrams",
-          "matches": 30039,
-          "winRate": 0.515,
-          "pickRate": 0.414,
+          "slug": "solomon",
+          "matches": 6619,
+          "winRate": 0.519,
+          "pickRate": 0.091,
           "tier": "A"
         },
         {
           "slug": "apollo",
-          "matches": 15669,
+          "matches": 15698,
+          "winRate": 0.516,
+          "pickRate": 0.215,
+          "tier": "A"
+        },
+        {
+          "slug": "abrams",
+          "matches": 30229,
           "winRate": 0.515,
-          "pickRate": 0.216,
+          "pickRate": 0.415,
           "tier": "A"
         },
         {
           "slug": "lady-geist",
-          "matches": 17653,
-          "winRate": 0.514,
-          "pickRate": 0.243,
+          "matches": 17768,
+          "winRate": 0.515,
+          "pickRate": 0.244,
           "tier": "A"
         },
         {
-          "slug": "violet",
-          "matches": 11429,
-          "winRate": 0.513,
-          "pickRate": 0.158,
+          "slug": "victor",
+          "matches": 11680,
+          "winRate": 0.514,
+          "pickRate": 0.16,
           "tier": "A"
         },
         {
           "slug": "nurse-harrow",
-          "matches": 13386,
-          "winRate": 0.512,
-          "pickRate": 0.185,
+          "matches": 13556,
+          "winRate": 0.513,
+          "pickRate": 0.186,
           "tier": "A"
         },
         {
           "slug": "drifter",
-          "matches": 39143,
+          "matches": 39478,
           "winRate": 0.511,
-          "pickRate": 0.54,
+          "pickRate": 0.542,
+          "tier": "A"
+        },
+        {
+          "slug": "violet",
+          "matches": 11541,
+          "winRate": 0.511,
+          "pickRate": 0.158,
+          "tier": "A"
+        },
+        {
+          "slug": "ivy",
+          "matches": 17373,
+          "winRate": 0.51,
+          "pickRate": 0.238,
           "tier": "A"
         },
         {
           "slug": "celeste",
-          "matches": 16193,
+          "matches": 16514,
           "winRate": 0.509,
-          "pickRate": 0.223,
-          "tier": "B"
-        },
-        {
-          "slug": "ivy",
-          "matches": 17257,
-          "winRate": 0.509,
-          "pickRate": 0.238,
+          "pickRate": 0.227,
           "tier": "B"
         },
         {
           "slug": "warden",
-          "matches": 22520,
-          "winRate": 0.507,
+          "matches": 22574,
+          "winRate": 0.508,
           "pickRate": 0.31,
           "tier": "B"
         },
         {
           "slug": "calico",
-          "matches": 20863,
-          "winRate": 0.5,
-          "pickRate": 0.288,
+          "matches": 20905,
+          "winRate": 0.498,
+          "pickRate": 0.287,
           "tier": "B"
         },
         {
           "slug": "yamato",
-          "matches": 17341,
+          "matches": 17357,
           "winRate": 0.497,
-          "pickRate": 0.239,
-          "tier": "B"
-        },
-        {
-          "slug": "billy",
-          "matches": 21128,
-          "winRate": 0.495,
-          "pickRate": 0.291,
-          "tier": "B"
-        },
-        {
-          "slug": "silver",
-          "matches": 22027,
-          "winRate": 0.495,
-          "pickRate": 0.304,
+          "pickRate": 0.238,
           "tier": "B"
         },
         {
           "slug": "holliday",
-          "matches": 19635,
-          "winRate": 0.493,
+          "matches": 19777,
+          "winRate": 0.496,
           "pickRate": 0.271,
           "tier": "B"
         },
         {
-          "slug": "vindicta",
-          "matches": 25732,
-          "winRate": 0.492,
-          "pickRate": 0.355,
+          "slug": "billy",
+          "matches": 21088,
+          "winRate": 0.495,
+          "pickRate": 0.289,
           "tier": "B"
         },
         {
           "slug": "shiv",
-          "matches": 41224,
+          "matches": 41361,
+          "winRate": 0.493,
+          "pickRate": 0.567,
+          "tier": "B"
+        },
+        {
+          "slug": "silver",
+          "matches": 22208,
+          "winRate": 0.493,
+          "pickRate": 0.305,
+          "tier": "B"
+        },
+        {
+          "slug": "vindicta",
+          "matches": 25878,
           "winRate": 0.491,
-          "pickRate": 0.568,
+          "pickRate": 0.355,
           "tier": "B"
         },
         {
           "slug": "infernus",
-          "matches": 25937,
-          "winRate": 0.482,
+          "matches": 26123,
+          "winRate": 0.483,
           "pickRate": 0.358,
           "tier": "C"
         },
         {
           "slug": "bebop",
-          "matches": 39664,
-          "winRate": 0.481,
+          "matches": 39845,
+          "winRate": 0.48,
           "pickRate": 0.547,
           "tier": "C"
         },
         {
           "slug": "paradox",
-          "matches": 30086,
+          "matches": 30336,
           "winRate": 0.48,
-          "pickRate": 0.415,
-          "tier": "C"
-        },
-        {
-          "slug": "rem",
-          "matches": 15088,
-          "winRate": 0.478,
-          "pickRate": 0.208,
+          "pickRate": 0.416,
           "tier": "C"
         },
         {
           "slug": "sinclair",
-          "matches": 9626,
-          "winRate": 0.478,
-          "pickRate": 0.133,
+          "matches": 9658,
+          "winRate": 0.48,
+          "pickRate": 0.132,
           "tier": "C"
         },
         {
           "slug": "kelvin",
-          "matches": 6834,
-          "winRate": 0.475,
+          "matches": 6848,
+          "winRate": 0.479,
           "pickRate": 0.094,
           "tier": "C"
         },
         {
+          "slug": "rem",
+          "matches": 15213,
+          "winRate": 0.478,
+          "pickRate": 0.209,
+          "tier": "C"
+        },
+        {
           "slug": "deadman-danny",
-          "matches": 7943,
-          "winRate": 0.472,
-          "pickRate": 0.109,
+          "matches": 7866,
+          "winRate": 0.475,
+          "pickRate": 0.108,
           "tier": "C"
         },
         {
           "slug": "viscous",
-          "matches": 11681,
-          "winRate": 0.472,
-          "pickRate": 0.161,
+          "matches": 11578,
+          "winRate": 0.471,
+          "pickRate": 0.159,
           "tier": "C"
         },
         {
           "slug": "mo-krill",
-          "matches": 11893,
-          "winRate": 0.468,
+          "matches": 11984,
+          "winRate": 0.47,
           "pickRate": 0.164,
-          "tier": "D"
+          "tier": "C"
         },
         {
           "slug": "wraith",
-          "matches": 15278,
+          "matches": 15204,
           "winRate": 0.468,
-          "pickRate": 0.211,
+          "pickRate": 0.209,
           "tier": "D"
         },
         {
           "slug": "the-doorman",
-          "matches": 10580,
-          "winRate": 0.458,
-          "pickRate": 0.146,
+          "matches": 10508,
+          "winRate": 0.459,
+          "pickRate": 0.144,
           "tier": "D"
         },
         {
           "slug": "mina",
-          "matches": 24186,
+          "matches": 24183,
           "winRate": 0.455,
-          "pickRate": 0.333,
+          "pickRate": 0.332,
           "tier": "D"
         },
         {
           "slug": "venator",
-          "matches": 30284,
+          "matches": 30580,
           "winRate": 0.455,
-          "pickRate": 0.417,
+          "pickRate": 0.419,
           "tier": "D"
         },
         {
           "slug": "grey-talon",
-          "matches": 15775,
-          "winRate": 0.454,
-          "pickRate": 0.217,
+          "matches": 15685,
+          "winRate": 0.452,
+          "pickRate": 0.215,
           "tier": "D"
         },
         {
           "slug": "pocket",
-          "matches": 19698,
-          "winRate": 0.453,
-          "pickRate": 0.272,
+          "matches": 19793,
+          "winRate": 0.452,
+          "pickRate": 0.271,
           "tier": "D"
         },
         {
           "slug": "mirage",
-          "matches": 7329,
-          "winRate": 0.443,
-          "pickRate": 0.101,
+          "matches": 7316,
+          "winRate": 0.445,
+          "pickRate": 0.1,
           "tier": "D"
         }
       ]
@@ -1581,314 +1581,314 @@
     {
       "mode": "street_brawl",
       "rank": "all",
-      "matches": 1234004,
+      "matches": 1229760,
       "heroes": [
         {
           "slug": "paige",
-          "matches": 442174,
-          "winRate": 0.604,
-          "pickRate": 0.358,
+          "matches": 438031,
+          "winRate": 0.601,
+          "pickRate": 0.356,
           "tier": "S"
         },
         {
           "slug": "graves",
-          "matches": 398501,
+          "matches": 396684,
           "winRate": 0.592,
           "pickRate": 0.323,
           "tier": "S"
         },
         {
           "slug": "mcginnis",
-          "matches": 232634,
+          "matches": 231086,
           "winRate": 0.561,
-          "pickRate": 0.189,
+          "pickRate": 0.188,
           "tier": "S"
         },
         {
           "slug": "rat-king",
-          "matches": 313236,
-          "winRate": 0.559,
-          "pickRate": 0.254,
+          "matches": 310732,
+          "winRate": 0.558,
+          "pickRate": 0.253,
           "tier": "S"
         },
         {
           "slug": "abrams",
-          "matches": 274086,
+          "matches": 273814,
           "winRate": 0.544,
-          "pickRate": 0.222,
-          "tier": "S"
-        },
-        {
-          "slug": "seven",
-          "matches": 348133,
-          "winRate": 0.54,
-          "pickRate": 0.282,
+          "pickRate": 0.223,
           "tier": "S"
         },
         {
           "slug": "ivy",
-          "matches": 189245,
-          "winRate": 0.539,
-          "pickRate": 0.153,
+          "matches": 189007,
+          "winRate": 0.54,
+          "pickRate": 0.154,
+          "tier": "S"
+        },
+        {
+          "slug": "seven",
+          "matches": 346019,
+          "winRate": 0.54,
+          "pickRate": 0.281,
           "tier": "S"
         },
         {
           "slug": "solomon",
-          "matches": 162277,
-          "winRate": 0.533,
-          "pickRate": 0.132,
-          "tier": "S"
+          "matches": 157568,
+          "winRate": 0.528,
+          "pickRate": 0.128,
+          "tier": "A"
         },
         {
           "slug": "vindicta",
-          "matches": 247243,
+          "matches": 247369,
           "winRate": 0.527,
-          "pickRate": 0.2,
+          "pickRate": 0.201,
           "tier": "A"
         },
         {
           "slug": "haze",
-          "matches": 344419,
+          "matches": 344753,
           "winRate": 0.526,
-          "pickRate": 0.279,
+          "pickRate": 0.28,
           "tier": "A"
         },
         {
           "slug": "victor",
-          "matches": 251812,
+          "matches": 249602,
           "winRate": 0.523,
-          "pickRate": 0.204,
+          "pickRate": 0.203,
           "tier": "A"
         },
         {
           "slug": "infernus",
-          "matches": 309670,
-          "winRate": 0.517,
+          "matches": 309159,
+          "winRate": 0.518,
           "pickRate": 0.251,
           "tier": "A"
         },
         {
           "slug": "baba",
-          "matches": 94975,
-          "winRate": 0.512,
+          "matches": 94990,
+          "winRate": 0.514,
           "pickRate": 0.077,
           "tier": "A"
         },
         {
           "slug": "dynamo",
-          "matches": 303520,
+          "matches": 302784,
           "winRate": 0.512,
           "pickRate": 0.246,
           "tier": "A"
         },
         {
           "slug": "wraith",
-          "matches": 176805,
-          "winRate": 0.504,
-          "pickRate": 0.143,
-          "tier": "B"
-        },
-        {
-          "slug": "lady-geist",
-          "matches": 199381,
-          "winRate": 0.502,
-          "pickRate": 0.162,
+          "matches": 176649,
+          "winRate": 0.505,
+          "pickRate": 0.144,
           "tier": "B"
         },
         {
           "slug": "nurse-harrow",
-          "matches": 172063,
-          "winRate": 0.502,
-          "pickRate": 0.139,
+          "matches": 172007,
+          "winRate": 0.503,
+          "pickRate": 0.14,
+          "tier": "B"
+        },
+        {
+          "slug": "lady-geist",
+          "matches": 198388,
+          "winRate": 0.501,
+          "pickRate": 0.161,
           "tier": "B"
         },
         {
           "slug": "deadman-danny",
-          "matches": 213823,
+          "matches": 211888,
           "winRate": 0.499,
-          "pickRate": 0.173,
+          "pickRate": 0.172,
           "tier": "B"
         },
         {
           "slug": "drifter",
-          "matches": 240020,
+          "matches": 239413,
           "winRate": 0.498,
           "pickRate": 0.195,
           "tier": "B"
         },
         {
           "slug": "billy",
-          "matches": 255082,
+          "matches": 253723,
           "winRate": 0.494,
-          "pickRate": 0.207,
+          "pickRate": 0.206,
           "tier": "B"
         },
         {
           "slug": "warden",
-          "matches": 146910,
-          "winRate": 0.489,
-          "pickRate": 0.119,
+          "matches": 144973,
+          "winRate": 0.488,
+          "pickRate": 0.118,
           "tier": "C"
         },
         {
           "slug": "celeste",
-          "matches": 282722,
-          "winRate": 0.485,
-          "pickRate": 0.229,
+          "matches": 282789,
+          "winRate": 0.486,
+          "pickRate": 0.23,
           "tier": "C"
         },
         {
           "slug": "venator",
-          "matches": 349361,
+          "matches": 349781,
           "winRate": 0.485,
-          "pickRate": 0.283,
+          "pickRate": 0.284,
           "tier": "C"
         },
         {
           "slug": "shiv",
-          "matches": 430832,
-          "winRate": 0.483,
-          "pickRate": 0.349,
+          "matches": 435839,
+          "winRate": 0.484,
+          "pickRate": 0.354,
           "tier": "C"
         },
         {
           "slug": "grey-talon",
-          "matches": 146237,
-          "winRate": 0.474,
-          "pickRate": 0.119,
+          "matches": 145251,
+          "winRate": 0.475,
+          "pickRate": 0.118,
           "tier": "C"
         },
         {
           "slug": "rem",
-          "matches": 257132,
+          "matches": 256921,
           "winRate": 0.474,
-          "pickRate": 0.208,
+          "pickRate": 0.209,
           "tier": "C"
         },
         {
           "slug": "pocket",
-          "matches": 142660,
+          "matches": 142241,
           "winRate": 0.472,
           "pickRate": 0.116,
           "tier": "C"
         },
         {
           "slug": "violet",
-          "matches": 166521,
+          "matches": 165940,
           "winRate": 0.472,
           "pickRate": 0.135,
           "tier": "C"
         },
         {
           "slug": "vyper",
-          "matches": 149978,
-          "winRate": 0.472,
-          "pickRate": 0.122,
+          "matches": 148873,
+          "winRate": 0.471,
+          "pickRate": 0.121,
           "tier": "C"
         },
         {
           "slug": "apollo",
-          "matches": 158816,
+          "matches": 158478,
           "winRate": 0.469,
           "pickRate": 0.129,
           "tier": "D"
         },
         {
           "slug": "silver",
-          "matches": 214700,
+          "matches": 214077,
           "winRate": 0.465,
           "pickRate": 0.174,
           "tier": "D"
         },
         {
           "slug": "kelvin",
-          "matches": 92733,
+          "matches": 91922,
           "winRate": 0.462,
           "pickRate": 0.075,
           "tier": "D"
         },
         {
           "slug": "lash",
-          "matches": 287201,
-          "winRate": 0.46,
-          "pickRate": 0.233,
+          "matches": 285287,
+          "winRate": 0.461,
+          "pickRate": 0.232,
           "tier": "D"
         },
         {
           "slug": "sinclair",
-          "matches": 134309,
-          "winRate": 0.459,
-          "pickRate": 0.109,
+          "matches": 132723,
+          "winRate": 0.461,
+          "pickRate": 0.108,
           "tier": "D"
         },
         {
           "slug": "mirage",
-          "matches": 125923,
-          "winRate": 0.452,
+          "matches": 125738,
+          "winRate": 0.451,
           "pickRate": 0.102,
           "tier": "D"
         },
         {
-          "slug": "yamato",
-          "matches": 137846,
+          "slug": "paradox",
+          "matches": 231507,
           "winRate": 0.451,
-          "pickRate": 0.112,
+          "pickRate": 0.188,
           "tier": "D"
         },
         {
-          "slug": "paradox",
-          "matches": 230577,
-          "winRate": 0.45,
-          "pickRate": 0.187,
+          "slug": "yamato",
+          "matches": 136797,
+          "winRate": 0.451,
+          "pickRate": 0.111,
           "tier": "D"
         },
         {
           "slug": "mo-krill",
-          "matches": 117023,
-          "winRate": 0.445,
+          "matches": 116268,
+          "winRate": 0.447,
           "pickRate": 0.095,
           "tier": "D"
         },
         {
           "slug": "calico",
-          "matches": 87164,
-          "winRate": 0.443,
-          "pickRate": 0.071,
+          "matches": 86530,
+          "winRate": 0.444,
+          "pickRate": 0.07,
           "tier": "D"
         },
         {
           "slug": "viscous",
-          "matches": 144115,
+          "matches": 142873,
           "winRate": 0.442,
-          "pickRate": 0.117,
+          "pickRate": 0.116,
           "tier": "D"
         },
         {
           "slug": "bebop",
-          "matches": 359322,
-          "winRate": 0.439,
-          "pickRate": 0.291,
+          "matches": 359317,
+          "winRate": 0.441,
+          "pickRate": 0.292,
           "tier": "D"
         },
         {
           "slug": "holliday",
-          "matches": 134269,
-          "winRate": 0.424,
+          "matches": 133820,
+          "winRate": 0.425,
           "pickRate": 0.109,
           "tier": "D"
         },
         {
           "slug": "the-doorman",
-          "matches": 179424,
-          "winRate": 0.423,
-          "pickRate": 0.145,
+          "matches": 179034,
+          "winRate": 0.424,
+          "pickRate": 0.146,
           "tier": "D"
         },
         {
           "slug": "mina",
-          "matches": 227160,
-          "winRate": 0.413,
-          "pickRate": 0.184,
+          "matches": 227437,
+          "winRate": 0.414,
+          "pickRate": 0.185,
           "tier": "D"
         }
       ]
