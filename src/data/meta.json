@@ -1,9 +1,9 @@
 {
-  "fetched": "2026-12-31",
+  "fetched": "2027-01-01",
   "source": "https://api.deadlock-api.com",
   "game": {
-    "version": 6965,
-    "date": "2026-12-25"
+    "version": 6968,
+    "date": "2026-12-30"
   },
   "patch": {
     "title": "The Broker Arrives for the Holidays...",
